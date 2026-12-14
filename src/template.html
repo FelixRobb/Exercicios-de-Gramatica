@@ -171,27 +171,44 @@
   .keys { margin-top: 12px; color: var(--faint); font-size: .8rem; }
 
   /* Matéria */
-  .mat-intro { color: var(--ink); margin: 8px 0 24px; max-width: 70ch; }
-  .sec-head { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); margin: 28px 0 8px; }
+  .mat-intro { color: var(--muted); margin: 4px 0 20px; max-width: 68ch; font-size: .95rem; }
+  .sec-head {
+    display: flex; align-items: center; gap: 12px;
+    font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
+    color: var(--faint); margin: 26px 0 10px;
+  }
+  .sec-head::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .mat-intro + .sec-head { margin-top: 2px; }
   .sec {
     background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
-    padding: 20px 24px; margin-bottom: 12px; scroll-margin-top: 16px;
+    padding: 16px 20px 14px; margin-bottom: 10px; scroll-margin-top: 16px;
     transition: border-color .6s, box-shadow .6s;
   }
   .sec.flash { border-color: var(--accent); box-shadow: 0 0 0 3px #dbe5f0; }
-  .sec h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 12px; }
-  .def { margin: 0 0 10px; }
-  .def blockquote {
-    margin: 0; padding: 2px 0 2px 14px; border-left: 3px solid #c9d5e3;
-    font-size: .93rem; color: #3a3f45;
+  .sec-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .sec h3 { font-size: 1.02rem; font-weight: 600; margin: 0; }
+  .practice {
+    flex: none; margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 999px;
+    padding: 3px 11px; font-size: .8rem; color: var(--accent); white-space: nowrap;
   }
-  .def cite { display: block; font-style: normal; font-size: .78rem; color: var(--faint); margin: 3px 0 0 17px; }
-  .note { font-size: .85rem; color: var(--muted); background: #f6f6f4; border-radius: 6px; padding: 6px 10px; margin: 0 0 10px; }
-  .lbl { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); margin: 14px 0 2px; }
-  .ex { font-size: 1.08rem; margin: 0; }
-  .exp { margin: 4px 0 0; font-size: .95rem; }
-  .tip { margin: 10px 0 0; font-size: .9rem; color: var(--muted); }
-  .sec-foot { margin-top: 14px; }
+  .practice:hover { border-color: #b7c6d8; background: var(--accent-bg); }
+  .sec-body { display: grid; grid-template-columns: minmax(200px, 5fr) minmax(0, 7fr); gap: 8px 28px; align-items: start; }
+  .ex-box { background: #f4f7fb; border-radius: 8px; padding: 10px 14px; }
+  .ex { font-size: 1.05rem; line-height: 1.45; margin: 0; }
+  .ex + .ex { margin-top: 8px; padding-top: 8px; border-top: 1px solid #e3e9f0; }
+  .note { margin: 0 0 6px; font-size: .84rem; color: var(--muted); }
+  .exp { margin: 0; font-size: .95rem; line-height: 1.55; }
+  .tip { margin: 10px 0 0; font-size: .86rem; color: var(--muted); line-height: 1.5; }
+  .quote { margin-top: 10px; }
+  .quote summary { font-size: .8rem; color: var(--faint); width: fit-content; }
+  .quote summary:hover { color: var(--muted); }
+  .quote[open] summary { margin-bottom: 8px; }
+  .def + .def { margin-top: 10px; }
+  .def blockquote {
+    margin: 0; padding: 0 0 0 12px; border-left: 2px solid #d5dee8;
+    font-size: .84rem; line-height: 1.5; color: var(--muted);
+  }
+  .def cite { display: block; font-style: normal; font-size: .75rem; color: var(--faint); margin: 3px 0 0 14px; }
   .sc { font-variant: small-caps; letter-spacing: .02em; }
 
   /* Painel lateral */
@@ -207,12 +224,14 @@
   .panel-head select { border: 1px solid var(--line); border-radius: 6px; background: var(--paper); padding: 4px 8px; font-size: .9rem; max-width: 70%; }
   .close { background: none; border: 0; font-size: 1.3rem; line-height: 1; color: var(--muted); padding: 2px 6px; border-radius: 6px; }
   .close:hover { background: var(--hover); color: var(--ink); }
-  #panel .sec { padding: 16px 18px; }
-  #panel .sec h3 { font-size: 1rem; }
-  #panel .ex { font-size: 1rem; }
-  #panel .exp, #panel .def blockquote { font-size: .9rem; }
-  #panel .mat-intro { font-size: .92rem; margin: 6px 0 12px; }
-  #panel .sec-head { margin-top: 18px; }
+  #panel .sec { padding: 13px 14px 11px; }
+  #panel .sec-body { grid-template-columns: 1fr; gap: 8px; }
+  #panel .sec h3 { font-size: .98rem; }
+  #panel .ex { font-size: .98rem; }
+  #panel .exp { font-size: .9rem; }
+  #panel .mat-intro { font-size: .88rem; margin: 4px 0 12px; }
+  #panel .sec-head { margin-top: 16px; }
+  #panel .panel-head + .mat-intro + .sec-head, #panel .mat-intro + .sec-head { margin-top: 2px; }
 
   details.notes { margin-top: 32px; color: var(--muted); font-size: .88rem; }
   summary { cursor: pointer; }
@@ -238,7 +257,8 @@
     .layout, body.split .layout { grid-template-columns: 1fr; gap: 20px; }
     nav { position: static; max-height: none; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
     .card { padding: 20px 18px; }
-    .sec { padding: 16px 16px; }
+    .sec { padding: 14px 14px 12px; }
+    .sec-body { grid-template-columns: 1fr; gap: 8px; }
     .sentence { font-size: 1.12rem; }
     .keys { display: none; }
   }
@@ -619,15 +639,18 @@ function practiceCount(topicId, secId) {
 }
 
 function sectionHTML(s, topicId, prefix) {
-  let h = '<article class="sec" id="' + prefix + s.id + '"><h3>' + esc(s.t) + "</h3>";
-  for (const d of s.def) h += '<div class="def"><blockquote>' + esc(d.txt) + "</blockquote><cite>" + esc(d.src) + "</cite></div>";
-  if (s.note) h += '<p class="note">' + esc(s.note) + "</p>";
-  h += '<span class="lbl">Exemplo</span><p class="ex">' + s.ex + "</p>";
-  h += '<span class="lbl">Explicação</span><p class="exp">' + s.exp + "</p>";
-  if (s.tip) h += '<p class="tip">' + s.tip + "</p>";
   const n = practiceCount(topicId, s.id);
-  if (n) h += '<div class="sec-foot"><button class="link accent" data-practice="' + s.id + '">Praticar · ' + n + (n === 1 ? " questão" : " questões") + "</button></div>";
-  return h + "</article>";
+  const sources = [...new Set(s.def.map((d) => d.src.split(",")[0]))];
+  let h = '<article class="sec" id="' + prefix + s.id + '"><div class="sec-top"><h3>' + esc(s.t) + "</h3>";
+  if (n) h += '<button class="practice" data-practice="' + s.id + '">Praticar · ' + n + "</button>";
+  h += '</div><div class="sec-body"><div class="ex-box">' +
+    s.ex.split(" · ").map((p) => '<p class="ex">' + p + "</p>").join("") + "</div><div>";
+  if (s.note) h += '<p class="note">' + esc(s.note) + "</p>";
+  h += '<p class="exp">' + s.exp + "</p>";
+  if (s.tip) h += '<p class="tip">' + s.tip + "</p>";
+  h += '</div></div><details class="quote"><summary>' + (s.def.length > 1 ? "Definições" : "Definição") + " · " + esc(sources.join(", ")) + "</summary>";
+  for (const d of s.def) h += '<div class="def"><blockquote>' + esc(d.txt) + "</blockquote><cite>" + esc(d.src) + "</cite></div>";
+  return h + "</details></article>";
 }
 
 function materiaHTML(m, prefix) {
