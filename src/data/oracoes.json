@@ -1,0 +1,991 @@
+{
+  "id": "oracoes",
+  "title": "Orações subordinadas",
+  "desc": "Classe da oração, função sintática e função do pronome relativo.",
+  "groups": [
+    "Subordinadas substantivas completivas",
+    "Substantivas relativas e função do relativo",
+    "Adjetivas relativas restritivas",
+    "Adjetivas relativas explicativas",
+    "Adverbiais e relações sintáticas"
+  ],
+  "questions": [
+    {
+      "id": "1qtp410",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "O padre alimentava a esperança <b>de que a experiência resultasse</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada adverbial final",
+        "Subordinada substantiva completiva",
+        "Subordinada substantiva relativa"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A oração completa o nome «esperança», introduzida pela preposição «de».",
+      "explain": "É uma subordinada substantiva completiva, que funciona como complemento do nome «esperança».",
+      "relation": "Função na frase: complemento do nome."
+    },
+    {
+      "id": "1fxn3fs",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "O padre afirmou <b>que precisava de mais tempo</b>.",
+      "ask": "O que distingue esta oração de uma subordinada adjetiva relativa?",
+      "options": [
+        "Indica uma condição",
+        "Completa o verbo «afirmou» e não modifica um nome antecedente",
+        "Retoma o nome «padre»",
+        "Está entre vírgulas"
+      ],
+      "correct": "Completa o verbo «afirmou» e não modifica um nome antecedente",
+      "hint": "Uma completiva integra o conteúdo selecionado pelo verbo; uma adjetiva relativa modifica um antecedente nominal.",
+      "explain": "A oração «que precisava de mais tempo» apresenta o conteúdo afirmado e é complemento direto de «afirmou». Não há nome antecedente retomado por «que».",
+      "relation": "Função na frase: complemento direto."
+    },
+    {
+      "id": "e52s0x",
+      "g": 1,
+      "refs": [
+        "o-subst-relativa",
+        "f-obliquo"
+      ],
+      "sentence": "O padre foi <b>onde lhe tinham indicado</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento indireto",
+        "Sujeito",
+        "Modificador do grupo verbal",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "O verbo «ir», nesta aceção de movimento para um destino, seleciona uma expressão locativa. A oração introduzida por «onde» não tem antecedente nominal e não pode ser substituída por «lhe».",
+      "explain": "«Onde lhe tinham indicado» é uma oração subordinada substantiva relativa sem antecedente, introduzida pelo advérbio relativo «onde». Na frase, completa a construção do verbo «ir» indicando o destino; desempenha a função de complemento oblíquo. Não se deve confundir «onde» com uma oração adjetiva relativa: não há um nome antecedente que a oração esteja a modificar.",
+      "relation": "Função na frase: complemento oblíquo."
+    },
+    {
+      "id": "v8vvp3",
+      "g": 3,
+      "refs": [
+        "o-explicativa"
+      ],
+      "sentence": "Bartolomeu, <b>que estudava os ventos</b>, preparou uma nova experiência.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa explicativa",
+        "Subordinada substantiva completiva",
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada adverbial causal"
+      ],
+      "correct": "Subordinada adjetiva relativa explicativa",
+      "hint": "A informação aparece entre vírgulas e acrescenta um dado sobre um antecedente já identificado.",
+      "explain": "É uma subordinada adjetiva relativa explicativa. Acrescenta informação sobre «Bartolomeu» e desempenha a função de modificador apositivo do nome.",
+      "relation": "Função sintática da oração: modificador apositivo do nome «Bartolomeu»."
+    },
+    {
+      "id": "neecao",
+      "g": 3,
+      "refs": [
+        "o-relativo-funcao",
+        "f-ci"
+      ],
+      "sentence": "D. João V, <b>a quem os ministros prestavam contas</b>, acompanhava a obra.",
+      "ask": "Qual é a função sintática de «a quem» dentro da subordinada?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento direto",
+        "Sujeito",
+        "Complemento indireto"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "Reconstrói: «Os ministros prestavam contas ao rei». Testa a substituição por «lhe».",
+      "explain": "«A quem» representa o destinatário e pode ser substituído por «lhe». É complemento indireto. A oração completa é explicativa e está isolada por vírgulas.",
+      "relation": "Função da oração: modificador apositivo do nome «D. João V»."
+    },
+    {
+      "id": "267lav",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-mod-gv"
+      ],
+      "sentence": "Os gestos <b>com que executava a tarefa</b> revelavam cuidado.",
+      "ask": "Qual é a função sintática de «com que» na subordinada?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Complemento direto"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "Reconstrói a ideia: «Executava a tarefa com gestos cuidadosos». O constituinte acrescenta o modo como a ação era feita.",
+      "explain": "«Com que» introduz uma expressão que modifica o grupo verbal, indicando o modo como executava a tarefa. A oração relativa modifica restritivamente «gestos».",
+      "relation": "Função da oração: modificador restritivo do nome «gestos»."
+    },
+    {
+      "id": "1rc0nma",
+      "g": 3,
+      "refs": [
+        "o-explicativa"
+      ],
+      "sentence": "O primeiro voo foi bem-sucedido, <b>o que surpreendeu os habitantes</b>.",
+      "ask": "A que se refere a oração relativa e que função sintática desempenha?",
+      "options": [
+        "É complemento direto de «foi»",
+        "É sujeito da frase anterior",
+        "Retoma toda a ideia anterior e funciona como modificador da frase",
+        "Retoma apenas «voo» e funciona como modificador restritivo do nome"
+      ],
+      "correct": "Retoma toda a ideia anterior e funciona como modificador da frase",
+      "hint": "O relativo «o que» pode retomar o conteúdo da oração subordinante na sua totalidade, e não apenas um nome.",
+      "explain": "«O que surpreendeu os habitantes» retoma o facto de o primeiro voo ter sido bem-sucedido. Neste caso, a relativa explicativa funciona como modificador da frase.",
+      "relation": "Função sintática da oração: modificador da frase."
+    },
+    {
+      "id": "1h3ymit",
+      "g": 4,
+      "refs": [
+        "o-adverbial-funcao",
+        "f-mod-gv"
+      ],
+      "sentence": "<b>Logo que a experiência terminou</b>, todos se aproximaram da máquina.",
+      "ask": "Além da classificação temporal, qual é a função sintática da oração?",
+      "options": [
+        "Modificador da frase",
+        "Complemento direto",
+        "Sujeito",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A oração situa temporalmente a aproximação. Os apontamentos associam expressamente as temporais ao modificador do grupo verbal.",
+      "explain": "É uma subordinada adverbial temporal e desempenha a função de modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "cho6ui",
+      "g": 4,
+      "refs": [
+        "o-causal",
+        "o-nao-finitas"
+      ],
+      "sentence": "<b>Por estar exausto</b>, Baltasar descansou junto à oficina.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial final não finita",
+        "Subordinada adverbial concessiva não finita",
+        "Subordinada adverbial causal não finita"
+      ],
+      "correct": "Subordinada adverbial causal não finita",
+      "hint": "A expressão no infinitivo explica o motivo do descanso; equivale a «porque estava exausto».",
+      "explain": "É uma subordinada adverbial causal não finita. Explica a causa do descanso e funciona como modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "104ujau",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-sujeito"
+      ],
+      "sentence": "O homem <b>que segurava a corda</b> pediu auxílio.",
+      "ask": "Qual é a função sintática do pronome relativo «que» na oração?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Sujeito",
+      "hint": "Na oração «que segurava a corda», pergunta quem segurava a corda. O pronome retoma «o homem».",
+      "explain": "«Que» é sujeito de «segurava», pois é quem pratica a ação. A oração relativa restritiva modifica o nome «homem».",
+      "relation": "Função da oração: modificador restritivo do nome."
+    },
+    {
+      "id": "1cxtbiq",
+      "g": 4,
+      "refs": [
+        "o-condicional",
+        "o-nao-finitas"
+      ],
+      "sentence": "<b>A acreditar no padre Bartolomeu</b>, a máquina poderá voar.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial condicional não finita",
+        "Subordinada adverbial concessiva não finita",
+        "Subordinada adverbial causal não finita",
+        "Subordinada adverbial temporal não finita"
+      ],
+      "correct": "Subordinada adverbial condicional não finita",
+      "hint": "A construção infinitiva «a acreditar em...» apresenta a condição ou pressuposto sob o qual se aceita a informação da oração principal.",
+      "explain": "É uma oração subordinada adverbial condicional não finita, de forma infinitiva. Apresenta a condição/pressuposto para se aceitar que a máquina poderá voar. O Dicionário Terminológico da DGE reconhece construções condicionais não finitas infinitivas, incluindo o padrão «A acreditar no que ele diz...».",
+      "relation": "Função sintática: modificador da frase, de acordo com a classificação das condicionais apresentada nos materiais de apoio."
+    },
+    {
+      "id": "16vdra9",
+      "g": 3,
+      "refs": [
+        "o-relativo-funcao",
+        "f-obliquo"
+      ],
+      "sentence": "A máquina, <b>de que todos falavam</b>, tornou-se conhecida em Mafra.",
+      "ask": "Qual é a função sintática de «de que» dentro da subordinada?",
+      "options": [
+        "Complemento indireto",
+        "Complemento oblíquo",
+        "Complemento agente da passiva",
+        "Complemento direto"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "Reconstrói: «Todos falavam da máquina». O verbo «falar» seleciona a preposição «de» nesta construção.",
+      "explain": "«De que» é complemento oblíquo de «falavam». A oração relativa explicativa acrescenta informação sobre «A máquina» e funciona como modificador apositivo do nome.",
+      "relation": "Função da oração: modificador apositivo do nome."
+    },
+    {
+      "id": "60i1ho",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-pred-sujeito"
+      ],
+      "sentence": "O homem <b>que Baltasar se tornou</b> já não era o mesmo.",
+      "ask": "Qual é a função sintática do pronome relativo «que» dentro da subordinada?",
+      "options": [
+        "Predicativo do sujeito",
+        "Complemento oblíquo",
+        "Sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Predicativo do sujeito",
+      "hint": "Reconstrói: «Baltasar tornou-se o homem». O verbo «tornar-se» é copulativo.",
+      "explain": "«Que» retoma «o homem» e, na oração «Baltasar se tornou o homem», funciona como predicativo do sujeito.",
+      "relation": "Função da oração: modificador restritivo do nome «homem»."
+    },
+    {
+      "id": "3akioa",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-ci"
+      ],
+      "sentence": "O aprendiz <b>a quem Blimunda entregou a chave</b> agradeceu.",
+      "ask": "Qual é a função sintática de «a quem» dentro da subordinada?",
+      "options": [
+        "Complemento direto",
+        "Complemento agente da passiva",
+        "Complemento oblíquo",
+        "Complemento indireto"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "Reconstrói: «Blimunda entregou a chave ao aprendiz». Podes substituir «ao aprendiz» por «lhe».",
+      "explain": "«A quem» é complemento indireto de «entregou», pois indica o destinatário e admite a substituição por «lhe».",
+      "relation": "Função da oração: modificador restritivo do nome «aprendiz»."
+    },
+    {
+      "id": "d52zj2",
+      "g": 4,
+      "refs": [
+        "o-consecutiva",
+        "o-nao-finitas"
+      ],
+      "sentence": "A notícia provocou tamanho espanto <b>a ponto de ninguém conseguir falar</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial causal",
+        "Subordinada adverbial consecutiva não finita",
+        "Subordinada adverbial final não finita",
+        "Subordinada substantiva completiva não finita"
+      ],
+      "correct": "Subordinada adverbial consecutiva não finita",
+      "hint": "A expressão «a ponto de» apresenta a consequência atingida. O verbo está no infinitivo.",
+      "explain": "É uma subordinada adverbial consecutiva não finita. Exprime o resultado do espanto; a ficha descreve o valor consecutivo, sem indicar uma função sintática específica.",
+      "relation": "Correlação sintática: o Dicionário Terminológico inclui as orações adverbiais entre os modificadores da frase ou do grupo verbal. Nas comparativas e consecutivas, a oração pode relacionar-se especificamente com um elemento de grau da subordinante; não se deve atribuir automaticamente a função de modificador do grupo verbal."
+    },
+    {
+      "id": "1nfc0ai",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-cd"
+      ],
+      "sentence": "A máquina <b>que Baltasar construiu</b> foi testada no terreiro.",
+      "ask": "Qual é a função sintática do pronome relativo «que» dentro da subordinada?",
+      "options": [
+        "Sujeito",
+        "Predicativo do sujeito",
+        "Complemento direto",
+        "Complemento indireto"
+      ],
+      "correct": "Complemento direto",
+      "hint": "Reconstrói: «Baltasar construiu a máquina». O relativo substitui o objeto direto.",
+      "explain": "«Que» retoma «a máquina» e é complemento direto do verbo «construiu». A oração completa é adjetiva relativa restritiva e modifica «máquina».",
+      "relation": "Função da oração: modificador restritivo do nome."
+    },
+    {
+      "id": "gs6p1p",
+      "g": 1,
+      "refs": [
+        "o-subst-relativa",
+        "f-ci"
+      ],
+      "sentence": "O rei prometeu uma recompensa <b>a quem concluísse a tarefa</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento indireto",
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento direto"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "Aplica o teste «a quem?» e a substituição por «lhe»: «O rei prometeu-lhe uma recompensa».",
+      "explain": "A oração substantiva relativa «a quem concluísse a tarefa» é complemento indireto, pois representa o destinatário da recompensa e pode ser substituída por «lhe».",
+      "relation": "Função na frase: complemento indireto."
+    },
+    {
+      "id": "1kw0wzq",
+      "g": 4,
+      "refs": [
+        "o-concessiva"
+      ],
+      "sentence": "<b>Embora estivesse cansada</b>, Blimunda continuou a procurar Baltasar.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial causal",
+        "Subordinada adverbial condicional",
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial concessiva"
+      ],
+      "correct": "Subordinada adverbial concessiva",
+      "hint": "A oração apresenta um obstáculo — o cansaço — que não impede a ação da subordinante.",
+      "explain": "É uma subordinada adverbial concessiva. Os documentos indicam que as concessivas desempenham a função de modificador da frase.",
+      "relation": "Função sintática indicada nos documentos: modificador da frase."
+    },
+    {
+      "id": "1oso0v",
+      "g": 2,
+      "refs": [
+        "o-relativo-funcao",
+        "f-obliquo"
+      ],
+      "sentence": "O mecanismo <b>de que o padre falou</b> foi redesenhado.",
+      "ask": "Qual é a função sintática de «de que» dentro da subordinada?",
+      "options": [
+        "Complemento indireto",
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento direto"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "Reconstrói: «O padre falou do mecanismo». A preposição «de» é selecionada por «falar de».",
+      "explain": "«De que» é complemento oblíquo do verbo «falou». Não pode ser substituído por «lhe» neste contexto.",
+      "relation": "Função da oração: modificador restritivo do nome «mecanismo»."
+    },
+    {
+      "id": "8d412z",
+      "g": 4,
+      "refs": [
+        "o-temporal",
+        "o-nao-finitas"
+      ],
+      "sentence": "<b>Ao terminar a jornada</b>, os artífices arrumaram as ferramentas.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial final não finita",
+        "Subordinada adverbial temporal não finita",
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial causal não finita"
+      ],
+      "correct": "Subordinada adverbial temporal não finita",
+      "hint": "A construção «ao + infinitivo» localiza a ação no tempo: equivale a «quando terminaram».",
+      "explain": "É uma subordinada adverbial temporal não finita. Indica o momento em que os artífices arrumaram as ferramentas e funciona como modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "ii2g9k",
+      "g": 4,
+      "refs": [
+        "o-causal"
+      ],
+      "sentence": "<b>Como a chuva não parava</b>, os trabalhadores abrigaram-se.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial concessiva",
+        "Subordinada adverbial causal",
+        "Subordinada adverbial temporal"
+      ],
+      "correct": "Subordinada adverbial causal",
+      "hint": "A oração responde à pergunta «Por que motivo se abrigaram?». Aqui, «como» tem valor de causa.",
+      "explain": "É uma subordinada adverbial causal: apresenta a causa do abrigo. A função sintática indicada nos documentos é modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "1q8ro7n",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "É importante <b>que os trabalhadores descansem</b> depois da jornada.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada substantiva relativa",
+        "Subordinada adjetiva explicativa",
+        "Subordinada adverbial temporal",
+        "Subordinada substantiva completiva"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "Pergunta «O que é importante?». A oração não retoma um nome anterior.",
+      "explain": "É uma subordinada substantiva completiva com função de sujeito: «Que os trabalhadores descansem» é aquilo que é importante.",
+      "relation": "Função na frase: sujeito."
+    },
+    {
+      "id": "100ei8p",
+      "g": 0,
+      "refs": [
+        "o-completiva",
+        "o-nao-finitas"
+      ],
+      "sentence": "Os artífices prometeram <b>não revelar o segredo</b> da máquina.",
+      "ask": "Que tipo de oração é a destacada?",
+      "options": [
+        "Subordinada adverbial final não finita",
+        "Subordinada substantiva completiva não finita",
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada substantiva relativa"
+      ],
+      "correct": "Subordinada substantiva completiva não finita",
+      "hint": "O infinitivo «revelar» completa o sentido do verbo «prometeram»; não exprime a finalidade de outra ação.",
+      "explain": "É uma subordinada substantiva completiva não finita, com função de complemento direto de «prometeram».",
+      "relation": "Função na frase: complemento direto."
+    },
+    {
+      "id": "1c4794l",
+      "g": 4,
+      "refs": [
+        "o-consecutiva"
+      ],
+      "sentence": "O padre insistiu tanto <b>que todos aceitaram repetir a experiência</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial causal",
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial comparativa"
+      ],
+      "correct": "Subordinada adverbial consecutiva",
+      "hint": "A oração exprime o resultado/consequência da intensidade indicada por «tanto».",
+      "explain": "É uma subordinada adverbial consecutiva: exprime a consequência da insistência do padre. O material fornecido descreve o valor consecutivo, mas não especifica uma função sintática para esta classe.",
+      "relation": "Correlação sintática: o Dicionário Terminológico inclui as orações adverbiais entre os modificadores da frase ou do grupo verbal. Nas comparativas e consecutivas, a oração pode relacionar-se especificamente com um elemento de grau da subordinante; não se deve atribuir automaticamente a função de modificador do grupo verbal."
+    },
+    {
+      "id": "1ggj2o0",
+      "g": 2,
+      "refs": [
+        "o-restritiva"
+      ],
+      "sentence": "Os trabalhadores <b>que conheciam o plano</b> guardaram segredo.",
+      "ask": "O que aconteceria ao sentido se retirássemos a oração?",
+      "options": [
+        "A oração tornar-se-ia substantiva completiva",
+        "A oração passaria a indicar uma causa",
+        "A frase passaria a conter uma explicação entre vírgulas",
+        "Deixaria de se identificar que trabalhadores guardaram segredo"
+      ],
+      "correct": "Deixaria de se identificar que trabalhadores guardaram segredo",
+      "hint": "Uma relativa restritiva seleciona um subconjunto do antecedente; a informação é necessária para delimitar a referência.",
+      "explain": "Sem a oração, «os trabalhadores» pode referir-se ao grupo inteiro. Com ela, a frase identifica apenas os trabalhadores que conheciam o plano. É restritiva e não se separa por vírgulas.",
+      "relation": "Função da oração: modificador restritivo do nome."
+    },
+    {
+      "id": "1blg8lp",
+      "g": 1,
+      "refs": [
+        "o-subst-relativa",
+        "f-cd"
+      ],
+      "sentence": "Blimunda protege <b>quem precisa de ajuda</b>.",
+      "ask": "Que função sintática desempenha a oração subordinada substantiva relativa?",
+      "options": [
+        "Complemento direto",
+        "Complemento indireto",
+        "Sujeito",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento direto",
+      "hint": "Pergunta «Blimunda protege quem?». A oração é o elemento diretamente afetado pela ação.",
+      "explain": "«Quem precisa de ajuda» é uma subordinada substantiva relativa sem antecedente e funciona como complemento direto de «protege».",
+      "relation": "Função na frase: complemento direto."
+    },
+    {
+      "id": "19krzzh",
+      "g": 1,
+      "refs": [
+        "o-subst-relativa"
+      ],
+      "sentence": "<b>Quem conhece o segredo</b> compreende o silêncio de Blimunda.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada substantiva relativa",
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada adverbial causal",
+        "Subordinada substantiva completiva"
+      ],
+      "correct": "Subordinada substantiva relativa",
+      "hint": "É introduzida por «quem» e não existe um nome antecedente a que esse pronome retome.",
+      "explain": "É uma subordinada substantiva relativa sem antecedente. A oração inteira funciona como sujeito de «compreende».",
+      "relation": "Função na frase: sujeito."
+    },
+    {
+      "id": "2f83nh",
+      "g": 2,
+      "refs": [
+        "o-restritiva"
+      ],
+      "sentence": "O padre <b>que aprovou o plano</b> ficou satisfeito.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada adjetiva relativa explicativa",
+        "Subordinada substantiva relativa",
+        "Subordinada adverbial causal"
+      ],
+      "correct": "Subordinada adjetiva relativa restritiva",
+      "hint": "A oração identifica qual dos padres ficou satisfeito. Não está separada do antecedente por vírgulas.",
+      "explain": "É uma oração subordinada adjetiva relativa restritiva: restringe a referência do nome «padre», identificando aquele que aprovou o plano. Desempenha a função sintática de modificador restritivo do nome.",
+      "relation": "Função sintática da oração: modificador restritivo do nome «padre»."
+    },
+    {
+      "id": "1xwqa3b",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "Blimunda estava certa <b>de que Baltasar regressaria</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa explicativa",
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial causal",
+        "Subordinada substantiva relativa"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A oração completa o adjetivo «certa», não modifica um nome antecedente.",
+      "explain": "É uma subordinada substantiva completiva que desempenha a função de complemento do adjetivo «certa».",
+      "relation": "Função na frase: complemento do adjetivo."
+    },
+    {
+      "id": "vzszyq",
+      "g": 1,
+      "refs": [
+        "o-relativo-funcao",
+        "f-cd"
+      ],
+      "sentence": "A oficina recebeu o desenho <b>que Baltasar preparou</b>.",
+      "ask": "Qual é a função sintática do pronome relativo «que» dentro da oração subordinada?",
+      "options": [
+        "Sujeito",
+        "Complemento indireto",
+        "Complemento direto",
+        "Complemento agente da passiva"
+      ],
+      "correct": "Complemento direto",
+      "hint": "Reconstrói a oração sem o antecedente: «Baltasar preparou o desenho». O pronome substitui «o desenho».",
+      "explain": "Dentro da oração relativa, «que» é complemento direto de «preparou». A oração completa «que Baltasar preparou» é adjetiva relativa restritiva e modifica «desenho».",
+      "relation": "Função da oração: modificador restritivo do nome «desenho»."
+    },
+    {
+      "id": "lrzzpk",
+      "g": 4,
+      "refs": [
+        "o-condicional"
+      ],
+      "sentence": "<b>Se o vento abrandar</b>, a máquina poderá levantar voo.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial concessiva",
+        "Subordinada adverbial temporal",
+        "Subordinada adverbial condicional",
+        "Subordinada adverbial causal"
+      ],
+      "correct": "Subordinada adverbial condicional",
+      "hint": "A oração apresenta uma condição necessária para a possibilidade indicada na subordinante.",
+      "explain": "É uma subordinada adverbial condicional. Segundo os documentos, as condicionais desempenham a função de modificador da frase.",
+      "relation": "Função sintática indicada nos documentos: modificador da frase."
+    },
+    {
+      "id": "1mf8vjb",
+      "g": 4,
+      "refs": [
+        "o-concessiva",
+        "o-nao-finitas"
+      ],
+      "sentence": "<b>Apesar de estar exausto</b>, Baltasar voltou ao trabalho.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial condicional não finita",
+        "Subordinada adverbial concessiva não finita",
+        "Subordinada adverbial causal não finita",
+        "Subordinada substantiva completiva"
+      ],
+      "correct": "Subordinada adverbial concessiva não finita",
+      "hint": "A expressão «apesar de» introduz um obstáculo que não impede o regresso ao trabalho.",
+      "explain": "É uma subordinada adverbial concessiva não finita. A oração funciona como modificador da frase.",
+      "relation": "Função sintática indicada nos documentos: modificador da frase."
+    },
+    {
+      "id": "nev0nr",
+      "g": 0,
+      "refs": [
+        "o-completiva",
+        "o-nao-finitas"
+      ],
+      "sentence": "Os trabalhadores desejavam <b>terminar a estrutura antes do inverno</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada substantiva completiva não finita",
+        "Subordinada adverbial final não finita",
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada substantiva relativa"
+      ],
+      "correct": "Subordinada substantiva completiva não finita",
+      "hint": "O verbo está no infinitivo. Pergunta o que os trabalhadores desejavam; a oração completa o verbo «desejavam».",
+      "explain": "É uma subordinada substantiva completiva não finita, com função de complemento direto de «desejavam».",
+      "relation": "Função na frase: complemento direto."
+    },
+    {
+      "id": "gxxcda",
+      "g": 4,
+      "refs": [
+        "o-temporal"
+      ],
+      "sentence": "<b>Quando o sino tocou</b>, os trabalhadores terminaram a jornada.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial causal",
+        "Subordinada adverbial final",
+        "Subordinada adverbial temporal",
+        "Subordinada adverbial concessiva"
+      ],
+      "correct": "Subordinada adverbial temporal",
+      "hint": "A oração situa no tempo a ação da subordinante. A pista é a relação «em que momento?».",
+      "explain": "É uma subordinada adverbial temporal: indica quando os trabalhadores terminaram a jornada. Nos apontamentos, as temporais desempenham a função de modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "uuay78",
+      "g": 4,
+      "refs": [
+        "o-comparativa"
+      ],
+      "sentence": "Os artífices trabalhavam tão depressa <b>como os capatazes exigiam</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial causal",
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada adverbial comparativa"
+      ],
+      "correct": "Subordinada adverbial comparativa",
+      "hint": "A oração estabelece uma comparação entre a rapidez do trabalho e o modo exigido pelos capatazes.",
+      "explain": "É uma subordinada adverbial comparativa: apresenta o segundo termo da comparação. Os documentos descrevem este valor, mas não explicitam uma função sintática específica para a oração comparativa.",
+      "relation": "Correlação sintática: o Dicionário Terminológico inclui as orações adverbiais entre os modificadores da frase ou do grupo verbal. Nas comparativas e consecutivas, a oração pode relacionar-se especificamente com um elemento de grau da subordinante; não se deve atribuir automaticamente a função de modificador do grupo verbal."
+    },
+    {
+      "id": "kqwt78",
+      "g": 1,
+      "refs": [
+        "o-subst-relativa",
+        "f-mod-gv"
+      ],
+      "sentence": "Os artífices descansavam <b>onde encontravam abrigo</b>.",
+      "ask": "Que função sintática desempenha a oração subordinada substantiva relativa?",
+      "options": [
+        "Sujeito",
+        "Complemento direto",
+        "Modificador do grupo verbal",
+        "Complemento oblíquo"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "«Onde» não retoma um nome anterior. A oração acrescenta uma indicação de lugar à ação de descansar.",
+      "explain": "É uma subordinada substantiva relativa sem antecedente, introduzida pelo advérbio relativo «onde». Neste contexto, acrescenta uma circunstância de lugar ao grupo verbal «descansavam» e funciona como modificador do grupo verbal.",
+      "relation": "Função na frase: modificador do grupo verbal."
+    },
+    {
+      "id": "1wxys1s",
+      "g": 1,
+      "refs": [
+        "o-relativo-funcao",
+        "f-agente"
+      ],
+      "sentence": "O engenheiro, <b>por quem o plano foi aprovado</b>, regressou a Lisboa.",
+      "ask": "Qual é a função sintática do constituinte relativo «por quem»?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento agente da passiva",
+        "Complemento indireto",
+        "Complemento direto"
+      ],
+      "correct": "Complemento agente da passiva",
+      "hint": "A oração está na voz passiva: «o plano foi aprovado por alguém». Pergunta quem desempenha o papel de agente e identifica a função do grupo preposicional «por quem».",
+      "explain": "«Por quem» identifica o agente da ação na oração passiva («o plano foi aprovado pelo engenheiro»). Dentro da oração relativa, desempenha a função de complemento agente da passiva. A oração completa é adjetiva relativa explicativa, pois está separada do antecedente «O engenheiro» por vírgulas.",
+      "relation": "Função do constituinte relativo: complemento agente da passiva. Função da oração completa: modificador apositivo do nome «engenheiro»."
+    },
+    {
+      "id": "7gc99f",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "A verdade é <b>que o primeiro voo exigiria coragem</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva explicativa",
+        "Subordinada substantiva completiva",
+        "Subordinada substantiva relativa",
+        "Subordinada adverbial consecutiva"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A oração não tem antecedente introduzido por pronome relativo; completa a estrutura com o verbo copulativo «é».",
+      "explain": "É uma subordinada substantiva completiva com função de predicativo do sujeito: «A verdade» é o sujeito e a oração identifica o seu conteúdo.",
+      "relation": "Função na frase: predicativo do sujeito."
+    },
+    {
+      "id": "1bsd03y",
+      "g": 4,
+      "refs": [
+        "o-adverbial-funcao",
+        "f-mod-gv"
+      ],
+      "sentence": "Os homens regressaram cedo <b>porque a chuva se intensificou</b>.",
+      "ask": "Além da classificação causal, qual é a função sintática da oração?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento do nome",
+        "Complemento oblíquo",
+        "Modificador da frase"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A oração indica a causa do regresso. No material, as causais desempenham a função de modificador do grupo verbal.",
+      "explain": "É uma subordinada adverbial causal e funciona como modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "1yxj4lv",
+      "g": 4,
+      "refs": [
+        "o-final",
+        "o-nao-finitas"
+      ],
+      "sentence": "Baltasar guardou as ferramentas <b>para evitar acidentes</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial causal não finita",
+        "Subordinada adverbial final não finita",
+        "Subordinada substantiva completiva não finita"
+      ],
+      "correct": "Subordinada adverbial final não finita",
+      "hint": "O infinitivo indica a intenção com que Baltasar guardou as ferramentas; equivale a «para que não houvesse acidentes».",
+      "explain": "É uma subordinada adverbial final não finita: expressa a finalidade de guardar as ferramentas. Funciona como modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "1y4gc01",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "O padre insistiu <b>em que todos aguardassem</b> a sua indicação.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada substantiva completiva",
+        "Subordinada substantiva relativa",
+        "Subordinada adverbial final"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A oração completa o verbo «insistir» na construção «insistir em alguma coisa».",
+      "explain": "É uma subordinada substantiva completiva selecionada pelo verbo «insistiu». Neste contexto, a oração desempenha a função de complemento oblíquo.",
+      "relation": "Função na frase: complemento oblíquo do verbo «insistiu»."
+    },
+    {
+      "id": "1tljvr3",
+      "g": 3,
+      "refs": [
+        "o-explicativa",
+        "f-mod-apositivo"
+      ],
+      "sentence": "Blimunda, <b>cuja visão era extraordinária</b>, observava o que os outros não viam.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador da frase",
+        "Modificador restritivo do nome",
+        "Complemento do nome",
+        "Modificador apositivo do nome"
+      ],
+      "correct": "Modificador apositivo do nome",
+      "hint": "A oração relativa está isolada por vírgulas e acrescenta uma informação sobre Blimunda.",
+      "explain": "É uma subordinada adjetiva relativa explicativa e funciona como modificador apositivo do nome «Blimunda».",
+      "relation": "Função sintática da oração: modificador apositivo do nome."
+    },
+    {
+      "id": "kygxyw",
+      "g": 4,
+      "refs": [
+        "o-final"
+      ],
+      "sentence": "Os artífices trabalharam durante a noite <b>para que a estrutura ficasse pronta</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial causal",
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial final",
+        "Subordinada adjetiva relativa restritiva"
+      ],
+      "correct": "Subordinada adverbial final",
+      "hint": "Pergunta qual era o objetivo do trabalho durante a noite. A locução «para que» introduz uma finalidade.",
+      "explain": "É uma subordinada adverbial final: indica o objetivo da ação. Os documentos associam as finais ao modificador do grupo verbal.",
+      "relation": "Função sintática indicada nos documentos: modificador do grupo verbal."
+    },
+    {
+      "id": "19uicns",
+      "g": 1,
+      "refs": [
+        "o-relativo-funcao",
+        "f-ci"
+      ],
+      "sentence": "O aprendiz <b>a quem Baltasar explicou o mecanismo</b> ficou atento.",
+      "ask": "Qual é a função sintática do pronome relativo «a quem» dentro da oração?",
+      "options": [
+        "Complemento direto",
+        "Sujeito",
+        "Complemento indireto",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "Reconstrói: «Baltasar explicou o mecanismo ao aprendiz». Testa «Baltasar explicou-lhe o mecanismo».",
+      "explain": "«A quem» representa o destinatário da explicação e pode ser substituído por «lhe». Dentro da subordinada, é complemento indireto.",
+      "relation": "Função da oração: modificador restritivo do nome «aprendiz»."
+    },
+    {
+      "id": "f2qwob",
+      "g": 4,
+      "refs": [
+        "o-comparativa"
+      ],
+      "sentence": "A máquina era mais leve <b>do que a primeira</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada substantiva relativa",
+        "Subordinada adverbial consecutiva",
+        "Subordinada adverbial final",
+        "Subordinada adverbial comparativa"
+      ],
+      "correct": "Subordinada adverbial comparativa",
+      "hint": "«Mais ... do que» constrói uma comparação. Na segunda parte, o verbo «era» está subentendido: «do que a primeira [era]».",
+      "explain": "É uma subordinada adverbial comparativa com elipse do verbo na segunda oração. O exemplo corresponde ao padrão apresentado nos documentos.",
+      "relation": "Correlação sintática: o Dicionário Terminológico inclui as orações adverbiais entre os modificadores da frase ou do grupo verbal. Nas comparativas e consecutivas, a oração pode relacionar-se especificamente com um elemento de grau da subordinante; não se deve atribuir automaticamente a função de modificador do grupo verbal."
+    },
+    {
+      "id": "yg5cg1",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "O padre acreditava <b>que a passarola conseguiria voar</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa restritiva",
+        "Subordinada substantiva completiva",
+        "Subordinada adverbial causal",
+        "Subordinada substantiva relativa"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A oração é introduzida por «que», mas não tem antecedente nominal. Completa o sentido do verbo «acreditava».",
+      "explain": "É uma subordinada substantiva completiva: completa o verbo «acreditava» e desempenha a função de complemento direto.",
+      "relation": "Função na frase: complemento direto do verbo «acreditava»."
+    },
+    {
+      "id": "nbtnl1",
+      "g": 1,
+      "refs": [
+        "o-relativo-funcao",
+        "f-obliquo"
+      ],
+      "sentence": "O plano <b>em que todos confiavam</b> foi aprovado.",
+      "ask": "Qual é a função sintática do pronome relativo «em que» dentro da oração?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Complemento direto",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "Reconstrói: «Todos confiavam no plano». A preposição exigida pelo verbo é mantida antes do relativo.",
+      "explain": "«Em que» é complemento oblíquo de «confiavam», porque o verbo seleciona a preposição «em» e o constituinte não é substituível por «lhe».",
+      "relation": "Função da oração: modificador restritivo do nome «plano»."
+    },
+    {
+      "id": "1a7zuwg",
+      "g": 0,
+      "refs": [
+        "o-completiva"
+      ],
+      "sentence": "Blimunda quis saber <b>se o padre já tinha regressado</b>.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adverbial condicional",
+        "Subordinada adjetiva explicativa",
+        "Subordinada substantiva relativa",
+        "Subordinada substantiva completiva"
+      ],
+      "correct": "Subordinada substantiva completiva",
+      "hint": "A conjunção «se» introduz uma pergunta indireta que completa «quis saber»; não exprime uma condição.",
+      "explain": "É uma subordinada substantiva completiva interrogativa indireta, com função de complemento direto de «quis saber».",
+      "relation": "Função na frase: complemento direto."
+    },
+    {
+      "id": "190j0bp",
+      "g": 2,
+      "refs": [
+        "o-restritiva"
+      ],
+      "sentence": "Os operários <b>que trabalhavam na fundição</b> prepararam as peças.",
+      "ask": "Como se classifica a oração destacada?",
+      "options": [
+        "Subordinada adjetiva relativa explicativa",
+        "Subordinada substantiva relativa",
+        "Subordinada substantiva completiva",
+        "Subordinada adjetiva relativa restritiva"
+      ],
+      "correct": "Subordinada adjetiva relativa restritiva",
+      "hint": "A oração identifica quais são os operários. Não está separada do antecedente por vírgulas.",
+      "explain": "É uma subordinada adjetiva relativa restritiva: limita a referência de «operários» e desempenha a função de modificador restritivo do nome.",
+      "relation": "Função sintática da oração: modificador restritivo do nome «operários»."
+    },
+    {
+      "id": "kxfzxm",
+      "g": 3,
+      "refs": [
+        "o-explicativa"
+      ],
+      "sentence": "Os trabalhadores, <b>que tinham terminado a tarefa</b>, regressaram às barracas.",
+      "ask": "Por que motivo a oração é explicativa e não restritiva?",
+      "options": [
+        "É introduzida por uma conjunção causal",
+        "Está entre vírgulas e acrescenta informação sobre o grupo já identificado",
+        "Completa o sentido do verbo «regressaram»",
+        "Seleciona apenas alguns trabalhadores"
+      ],
+      "correct": "Está entre vírgulas e acrescenta informação sobre o grupo já identificado",
+      "hint": "Compara a frase com «Os trabalhadores que tinham terminado a tarefa regressaram». A pontuação altera a relação com o antecedente.",
+      "explain": "As vírgulas mostram que a oração acrescenta uma informação adicional sobre «os trabalhadores», sem restringir o referente. É uma relativa explicativa, com função de modificador apositivo do nome.",
+      "relation": "Função sintática da oração: modificador apositivo do nome."
+    }
+  ]
+}

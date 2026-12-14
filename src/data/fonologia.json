@@ -1,0 +1,1489 @@
+{
+  "id": "fonologia",
+  "title": "Processos fonológicos",
+  "desc": "Inserção, supressão e alteração de segmentos.",
+  "groups": [
+    "Definições (DT)",
+    "Inserção",
+    "Supressão",
+    "Alteração",
+    "Sonorização, palatalização, vocalização e sinérese",
+    "Evoluções com vários processos"
+  ],
+  "questions": [
+    {
+      "id": "181r4n2",
+      "g": 4,
+      "refs": [
+        "p-palatalizacao"
+      ],
+      "sentence": "<b>PL</b>UVIA- (lat.) > <b>ch</b>uva",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Vocalização",
+        "Palatalização",
+        "Sonorização",
+        "Aférese"
+      ],
+      "correct": "Palatalização",
+      "hint": "Considera só o grupo inicial.",
+      "explain": "O grupo «pl» dá o som palatal «ch»: palatalização."
+    },
+    {
+      "id": "1cxggh1",
+      "g": 1,
+      "refs": [
+        "p-epentese"
+      ],
+      "sentence": "HUMILE- (lat.) > humil<b>d</b>e",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Paragoge",
+        "Prótese",
+        "Síncope",
+        "Epêntese"
+      ],
+      "correct": "Epêntese",
+      "hint": "O «d» surge no interior da palavra.",
+      "explain": "Inserção de uma consoante no interior da palavra: epêntese."
+    },
+    {
+      "id": "1cmasbe",
+      "g": 3,
+      "refs": [
+        "p-assimilacao"
+      ],
+      "sentence": "SE<b>PT</b>E (lat.) > se<b>tt</b>e > sete",
+      "ask": "Que processo explica a passagem de «pt» a «tt»?",
+      "options": [
+        "Epêntese",
+        "Dissimilação",
+        "Assimilação",
+        "Metátese"
+      ],
+      "correct": "Assimilação",
+      "hint": "Um som copia o som vizinho.",
+      "explain": "O «p» assimila-se ao «t» seguinte: assimilação."
+    },
+    {
+      "id": "1w40ipr",
+      "g": 2,
+      "refs": [
+        "p-aferese"
+      ],
+      "sentence": "<b>o</b>bispo (português antigo) > bispo",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Síncope",
+        "Apócope",
+        "Aférese",
+        "Prótese"
+      ],
+      "correct": "Aférese",
+      "hint": "O segmento perdido está no início.",
+      "explain": "Supressão de um segmento no início da palavra: aférese."
+    },
+    {
+      "id": "kurfq5",
+      "g": 4,
+      "refs": [
+        "p-vocalizacao"
+      ],
+      "sentence": "NO<b>C</b>TE- (lat.) > no<b>i</b>te",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Epêntese",
+        "Palatalização",
+        "Sonorização",
+        "Vocalização"
+      ],
+      "correct": "Vocalização",
+      "hint": "Uma consoante passou a semivogal.",
+      "explain": "O «c» do grupo «ct» transforma-se na semivogal «i»: vocalização. Não é epêntese: o «i» não foi acrescentado, resulta da consoante."
+    },
+    {
+      "id": "1px50xx",
+      "g": 0,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "«Processo fonológico em que um segmento deixa de ser articulado em posição medial de palavra.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Apócope",
+        "Aférese",
+        "Epêntese",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "Supressão + meio da palavra.",
+      "explain": "A supressão de segmentos pode ser inicial (aférese), medial (síncope) ou final (apócope)."
+    },
+    {
+      "id": "kmfqbt",
+      "g": 0,
+      "refs": [
+        "p-nasalizacao"
+      ],
+      "sentence": "«Processo fonológico em que uma vogal oral adquire nasalidade, por influência de outro som nasal. É um caso particular de assimilação.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Palatalização",
+        "Dissimilação",
+        "Nasalização",
+        "Ditongação"
+      ],
+      "correct": "Nasalização",
+      "hint": "A vogal passa a ser nasal.",
+      "explain": "Nasalização. Exemplo do DT: MANU- > mãnu > mão."
+    },
+    {
+      "id": "1pyehe5",
+      "g": 1,
+      "refs": [
+        "p-protese"
+      ],
+      "sentence": "levantar > <b>a</b>levantar (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Apócope",
+        "Prótese",
+        "Paragoge",
+        "Epêntese"
+      ],
+      "correct": "Prótese",
+      "hint": "O segmento aparece antes da primeira sílaba original.",
+      "explain": "Inserção em posição inicial: prótese."
+    },
+    {
+      "id": "1jbn8df",
+      "g": 3,
+      "refs": [
+        "p-nasalizacao"
+      ],
+      "sentence": "MANU- (lat.) > m<b>ã</b>nu > mão",
+      "ask": "Que processo explica o aparecimento da vogal «ã»?",
+      "options": [
+        "Dissimilação",
+        "Crase",
+        "Ditongação",
+        "Nasalização"
+      ],
+      "correct": "Nasalização",
+      "hint": "A vogal oral passou a nasal por estar junto de consoantes nasais.",
+      "explain": "Exemplo do DT: a vogal oral adquire nasalidade por influência do som nasal vizinho: nasalização."
+    },
+    {
+      "id": "13vy4sy",
+      "g": 2,
+      "refs": [
+        "p-aferese"
+      ],
+      "sentence": "<b>es</b>tar > «tar» (registo informal)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Síncope",
+        "Metátese",
+        "Apócope"
+      ],
+      "correct": "Aférese",
+      "hint": "Exemplo do DT/Ciberdúvidas para o registo informal.",
+      "explain": "Supressão de segmentos no início da palavra: aférese."
+    },
+    {
+      "id": "6jx9e",
+      "g": 4,
+      "refs": [
+        "p-vocalizacao"
+      ],
+      "sentence": "MU<b>L</b>TU- (lat.) > mu<b>i</b>to",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Palatalização",
+        "Dissimilação",
+        "Vocalização",
+        "Sonorização"
+      ],
+      "correct": "Vocalização",
+      "hint": "A consoante «l» deu lugar a uma semivogal.",
+      "explain": "O «l» transforma-se na semivogal «i»: vocalização (solução da Leya, «Entre Nós e as Palavras 10»)."
+    },
+    {
+      "id": "1aruvmp",
+      "g": 2,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "MA<b>L</b>U- (lat.) > mau",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Epêntese",
+        "Apócope",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "O «l» estava entre duas vogais.",
+      "explain": "Queda de uma consoante no interior da palavra: síncope. A queda do «l» intervocálico é muito frequente na passagem do latim ao português."
+    },
+    {
+      "id": "kulkeo",
+      "g": 0,
+      "refs": [
+        "p-crase"
+      ],
+      "sentence": "«Contração ou fusão de duas vogais em uma só.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Sinérese",
+        "Síncope",
+        "Crase",
+        "Ditongação"
+      ],
+      "correct": "Crase",
+      "hint": "Duas vogais dão uma única vogal.",
+      "explain": "Crase. Exemplo do DT: a fusão da preposição «a» com o artigo «a» em «à». Na sinérese, as duas vogais formam um ditongo."
+    },
+    {
+      "id": "1e3am1b",
+      "g": 3,
+      "refs": [
+        "p-ditongacao"
+      ],
+      "sentence": "CANTANT (lat.) > cantã > cant<b>am</b> [ɐ̃w̃]",
+      "ask": "Que processo explica a passagem da vogal nasal final «ã» ao ditongo nasal?",
+      "options": [
+        "Dissimilação",
+        "Ditongação",
+        "Metátese",
+        "Crase"
+      ],
+      "correct": "Ditongação",
+      "hint": "O DT dá como exemplo a 3.ª pessoa do plural dos verbos.",
+      "explain": "DT: na 3.ª pessoa do plural dos verbos, a vogal nasal final desdobrou-se num ditongo: ditongação."
+    },
+    {
+      "id": "1fc9krw",
+      "g": 4,
+      "refs": [
+        "p-palatalizacao"
+      ],
+      "sentence": "VI<b>NE</b>A- (lat.) > vi<b>nh</b>a",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Vocalização",
+        "Metátese",
+        "Sonorização",
+        "Palatalização"
+      ],
+      "correct": "Palatalização",
+      "hint": "«nh» é uma consoante palatal.",
+      "explain": "A sequência «ne» + vogal origina o som palatal «nh»: palatalização."
+    },
+    {
+      "id": "1dcz30x",
+      "g": 2,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "SA<b>L</b>IRE (lat.) > sair",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Apócope",
+        "Aférese",
+        "Epêntese",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "Onde estava o «l»?",
+      "explain": "Queda do «l» intervocálico: síncope."
+    },
+    {
+      "id": "17hyv6k",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-sinerese"
+      ],
+      "sentence": "MALU- (lat.) > mao > mau",
+      "ask": "Seleciona os processos que ocorrem nesta evolução.",
+      "options": [
+        "Sinérese",
+        "Crase",
+        "Apócope",
+        "Prótese",
+        "Síncope"
+      ],
+      "correct": [
+        "Síncope",
+        "Sinérese"
+      ],
+      "multi": true,
+      "hint": "Cai uma consoante; depois, duas vogais formam um ditongo.",
+      "explain": "Queda do «l» intervocálico (síncope) e passagem do hiato «ao» ao ditongo «au» (sinérese)."
+    },
+    {
+      "id": "t7xla5",
+      "g": 1,
+      "refs": [
+        "p-protese"
+      ],
+      "sentence": "mandar > <b>a</b>mandar (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Prótese",
+        "Paragoge",
+        "Epêntese"
+      ],
+      "correct": "Prótese",
+      "hint": "O exemplo vem do DT/Ciberdúvidas para variedades populares do português europeu.",
+      "explain": "Inserção de «a» em posição inicial: prótese."
+    },
+    {
+      "id": "1mnlwqg",
+      "g": 2,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "E<b>T</b> (lat.) > e",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Sonorização",
+        "Síncope",
+        "Apócope",
+        "Aférese"
+      ],
+      "correct": "Apócope",
+      "hint": "O «t» era o último som.",
+      "explain": "Queda da consoante final: apócope."
+    },
+    {
+      "id": "vksx66",
+      "g": 4,
+      "refs": [
+        "p-sonorizacao"
+      ],
+      "sentence": "AMI<b>C</b>U- (lat.) > ami<b>g</b>o",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Palatalização",
+        "Vocalização",
+        "Síncope",
+        "Sonorização"
+      ],
+      "correct": "Sonorização",
+      "hint": "Repara na posição da consoante: entre vogais.",
+      "explain": "O «c» [k] intervocálico passa a «g»: sonorização."
+    },
+    {
+      "id": "71oxhf",
+      "g": 5,
+      "refs": [
+        "p-protese",
+        "p-sonorizacao"
+      ],
+      "sentence": "SCUTU- (lat.) > escudo",
+      "ask": "Seleciona os processos que ocorrem nesta evolução.",
+      "options": [
+        "Prótese",
+        "Sonorização",
+        "Síncope",
+        "Palatalização",
+        "Paragoge"
+      ],
+      "correct": [
+        "Prótese",
+        "Sonorização"
+      ],
+      "multi": true,
+      "hint": "Compara o início da palavra e a consoante entre vogais.",
+      "explain": "Inserção do «e» inicial (prótese) e passagem do «t» surdo ao «d» sonoro (sonorização)."
+    },
+    {
+      "id": "a7xgy4",
+      "g": 1,
+      "refs": [
+        "p-protese"
+      ],
+      "sentence": "SPIRITU- (lat.) > <b>e</b>spírito",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Prótese",
+        "Epêntese",
+        "Paragoge"
+      ],
+      "correct": "Prótese",
+      "hint": "Onde foi inserida a vogal?",
+      "explain": "Inserção de um segmento no início da palavra: prótese. O português não admite «s» + consoante no início da palavra."
+    },
+    {
+      "id": "nixp2s",
+      "g": 3,
+      "refs": [
+        "p-assimilacao"
+      ],
+      "sentence": "I<b>PS</b>E (lat.) > e<b>ss</b>e",
+      "ask": "Que processo explica a passagem de «ps» a «ss»?",
+      "options": [
+        "Síncope",
+        "Metátese",
+        "Assimilação",
+        "Dissimilação"
+      ],
+      "correct": "Assimilação",
+      "hint": "O «p» tornou-se igual ao «s».",
+      "explain": "O «p» iguala-se ao «s» vizinho: assimilação."
+    },
+    {
+      "id": "19ioz59",
+      "g": 4,
+      "refs": [
+        "p-sonorizacao"
+      ],
+      "sentence": "LU<b>P</b>U- (lat.) > lo<b>b</b>o",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Dissimilação",
+        "Vocalização",
+        "Palatalização",
+        "Sonorização"
+      ],
+      "correct": "Sonorização",
+      "hint": "[p] é surdo; [b] é sonoro.",
+      "explain": "A oclusiva surda intervocálica «p» passa à sonora «b»: sonorização."
+    },
+    {
+      "id": "16f5x9n",
+      "g": 3,
+      "refs": [
+        "p-crase"
+      ],
+      "sentence": "a (preposição) + a (artigo) > <b>à</b>",
+      "ask": "Que processo explica a forma «à»?",
+      "options": [
+        "Sinérese",
+        "Assimilação",
+        "Síncope",
+        "Crase"
+      ],
+      "correct": "Crase",
+      "hint": "Duas vogais iguais fundem-se.",
+      "explain": "Exemplo do próprio DT para a crase: fusão de duas vogais numa só."
+    },
+    {
+      "id": "14pxm9b",
+      "g": 5,
+      "refs": [
+        "p-sonorizacao"
+      ],
+      "sentence": "",
+      "ask": "Qual das evoluções NÃO apresenta sonorização?",
+      "options": [
+        "LUPU- > lobo",
+        "VITA- > vida",
+        "CLAVE- > chave",
+        "AMICU- > amigo"
+      ],
+      "correct": "CLAVE- > chave",
+      "hint": "A sonorização transforma uma consoante surda na sonora correspondente.",
+      "explain": "Em CLAVE- > chave há palatalização («cl» > «ch»). Nos outros casos, p > b, t > d e c > g são sonorizações."
+    },
+    {
+      "id": "wvu967",
+      "g": 2,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "VO<b>L</b>ARE (lat.) > voar",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Apócope",
+        "Aférese",
+        "Metátese",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "Considera só o «l».",
+      "explain": "Queda do «l» intervocálico, no interior da palavra: síncope. (A queda do «e» final é uma apócope.)"
+    },
+    {
+      "id": "9avxan",
+      "g": 4,
+      "refs": [
+        "p-palatalizacao"
+      ],
+      "sentence": "<b>CL</b>AVE- (lat.) > <b>ch</b>ave",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Vocalização",
+        "Sonorização",
+        "Palatalização",
+        "Metátese"
+      ],
+      "correct": "Palatalização",
+      "hint": "O som resultante é produzido no palato.",
+      "explain": "O grupo «cl» transforma-se num som palatal («ch»): palatalização."
+    },
+    {
+      "id": "1vdxmtt",
+      "g": 3,
+      "refs": [
+        "p-assimilacao"
+      ],
+      "sentence": "PE<b>RS</b>ONA- (lat.) > pe<b>ss</b>ona > pessoa",
+      "ask": "Que processo explica a passagem de «rs» a «ss»?",
+      "options": [
+        "Dissimilação",
+        "Assimilação",
+        "Metátese",
+        "Crase"
+      ],
+      "correct": "Assimilação",
+      "hint": "O «r» tornou-se igual ao som vizinho.",
+      "explain": "O «r» adquire os traços do «s» vizinho e iguala-se a ele: assimilação."
+    },
+    {
+      "id": "1xe9q0o",
+      "g": 3,
+      "refs": [
+        "p-nasalizacao"
+      ],
+      "sentence": "MIHI (lat.) > mi > mi<b>m</b>",
+      "ask": "Que processo explica a passagem de «mi» a «mim»?",
+      "options": [
+        "Metátese",
+        "Crase",
+        "Redução vocálica",
+        "Nasalização"
+      ],
+      "correct": "Nasalização",
+      "hint": "A vogal «i» tornou-se nasal por influência do «m» inicial.",
+      "explain": "A vogal adquire nasalidade por influência da consoante nasal inicial: nasalização. O «m» final é a forma gráfica da vogal nasal."
+    },
+    {
+      "id": "1lk3iq2",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-sinerese"
+      ],
+      "sentence": "LEGE- (lat.) > lee > lei",
+      "ask": "Que processos ocorrem, respetivamente, em cada passagem?",
+      "options": [
+        "Apócope e sinérese",
+        "Síncope e sinérese",
+        "Síncope e ditongação",
+        "Síncope e crase"
+      ],
+      "correct": "Síncope e sinérese",
+      "hint": "As duas vogais finais formam um ditongo.",
+      "explain": "Queda do «g» intervocálico (síncope) e passagem do hiato «ee» ao ditongo «ei» (sinérese)."
+    },
+    {
+      "id": "1qjc30i",
+      "g": 2,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "lum<b>e</b> > [lúm] (pronúncia)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Síncope",
+        "Apócope",
+        "Redução vocálica"
+      ],
+      "correct": "Apócope",
+      "hint": "Exemplo do próprio DT para a supressão de segmentos.",
+      "explain": "A vogal final deixa de ser articulada: apócope."
+    },
+    {
+      "id": "1qeegx0",
+      "g": 1,
+      "refs": [
+        "p-protese"
+      ],
+      "sentence": "SCHOLA- (lat.) > <b>e</b>scola",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Paragoge",
+        "Síncope",
+        "Prótese",
+        "Epêntese"
+      ],
+      "correct": "Prótese",
+      "hint": "Compara o início das duas palavras.",
+      "explain": "A vogal «e» foi acrescentada no início: prótese."
+    },
+    {
+      "id": "lx7bmt",
+      "g": 3,
+      "refs": [
+        "p-dissimilacao"
+      ],
+      "sentence": "ROTUNDA- (lat.) > r<b>o</b>donda > r<b>e</b>donda",
+      "ask": "Que processo explica a passagem do primeiro «o» a «e»?",
+      "options": [
+        "Assimilação",
+        "Dissimilação",
+        "Metátese",
+        "Redução vocálica"
+      ],
+      "correct": "Dissimilação",
+      "hint": "Havia dois «o» seguidos; um deles diferenciou-se.",
+      "explain": "Exemplo do DT: o primeiro «o» perde traços que partilhava com o vizinho e passa a «e»: dissimilação."
+    },
+    {
+      "id": "jmdr15",
+      "g": 2,
+      "refs": [
+        "p-aferese"
+      ],
+      "sentence": "<b>a</b>vantagem > vantagem",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Apócope",
+        "Síncope",
+        "Paragoge"
+      ],
+      "correct": "Aférese",
+      "hint": "Que parte da palavra desapareceu?",
+      "explain": "Queda da vogal inicial: aférese."
+    },
+    {
+      "id": "8pd2jb",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-crase"
+      ],
+      "sentence": "PEDE- (lat.) > pee > pé",
+      "ask": "Que processos ocorrem, respetivamente, em cada passagem?",
+      "options": [
+        "Apócope e crase",
+        "Síncope e sinérese",
+        "Síncope e crase",
+        "Aférese e crase"
+      ],
+      "correct": "Síncope e crase",
+      "hint": "Primeiro cai uma consoante do meio; depois, duas vogais fundem-se.",
+      "explain": "Queda do «d» intervocálico (síncope) e fusão de «ee» em «é» (crase)."
+    },
+    {
+      "id": "1xp0e9z",
+      "g": 4,
+      "refs": [
+        "p-vocalizacao"
+      ],
+      "sentence": "O<b>C</b>TO (lat.) > o<b>i</b>to",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Sonorização",
+        "Síncope",
+        "Palatalização",
+        "Vocalização"
+      ],
+      "correct": "Vocalização",
+      "hint": "O «c» não desapareceu: transformou-se.",
+      "explain": "O «c» do grupo «ct» passa a semivogal: vocalização."
+    },
+    {
+      "id": "1rikp7z",
+      "g": 2,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "mui<b>to</b> > mui",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Crase",
+        "Aférese",
+        "Apócope",
+        "Síncope"
+      ],
+      "correct": "Apócope",
+      "hint": "A forma «mui» perdeu o final.",
+      "explain": "Supressão de segmentos no final da palavra: apócope."
+    },
+    {
+      "id": "66cwpo",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-crase"
+      ],
+      "sentence": "LANA- (lat.) > lãa > lã",
+      "ask": "A queda do «n» e a fusão das vogais correspondem, respetivamente, a",
+      "options": [
+        "aférese e crase",
+        "síncope e sinérese",
+        "síncope e crase",
+        "apócope e sinérese"
+      ],
+      "correct": "síncope e crase",
+      "hint": "O «n» estava no meio da palavra; as vogais deram uma só.",
+      "explain": "Queda do «n» intervocálico (síncope), que deixa a nasalidade na vogal anterior, e fusão de «ãa» em «ã» (crase)."
+    },
+    {
+      "id": "ojuye3",
+      "g": 1,
+      "refs": [
+        "p-epentese"
+      ],
+      "sentence": "STELLA- (lat.) > estela > est<b>r</b>ela",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Epêntese",
+        "Metátese",
+        "Paragoge",
+        "Prótese"
+      ],
+      "correct": "Epêntese",
+      "hint": "Considera só a passagem de «estela» a «estrela».",
+      "explain": "Um «r» passa a ser articulado no meio da palavra: epêntese. (O «e» inicial resulta de prótese, mas não é o segmento destacado.)"
+    },
+    {
+      "id": "kcqlw3",
+      "g": 3,
+      "refs": [
+        "p-reducao"
+      ],
+      "sentence": "s<b>o</b>no > s<b>o</b>ninho (pronunciado «suninho»)",
+      "ask": "Que processo afeta a vogal destacada?",
+      "options": [
+        "Síncope",
+        "Redução vocálica",
+        "Ditongação",
+        "Assimilação"
+      ],
+      "correct": "Redução vocálica",
+      "hint": "A vogal fica em posição átona.",
+      "explain": "Exemplo do Ciberdúvidas, com base no DT: a vogal átona enfraquece: redução vocálica."
+    },
+    {
+      "id": "cqe2k1",
+      "g": 4,
+      "refs": [
+        "p-sonorizacao"
+      ],
+      "sentence": "VI<b>T</b>A- (lat.) > vi<b>d</b>a",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Palatalização",
+        "Metátese",
+        "Vocalização",
+        "Sonorização"
+      ],
+      "correct": "Sonorização",
+      "hint": "[t] surdo, [d] sonoro.",
+      "explain": "O «t» intervocálico passa a «d»: sonorização."
+    },
+    {
+      "id": "1ln2yy3",
+      "g": 2,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "LE<b>G</b>ALE- (lat.) > leal",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Apócope",
+        "Aférese",
+        "Sonorização",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "Considera só o «g».",
+      "explain": "Queda do «g» intervocálico: síncope."
+    },
+    {
+      "id": "1drbupc",
+      "g": 5,
+      "refs": [
+        "p-epentese",
+        "p-sincope",
+        "p-sonorizacao"
+      ],
+      "sentence": "CATENA- (lat.) > cadea > cadeia",
+      "ask": "Seleciona os processos que ocorrem nesta evolução.",
+      "options": [
+        "Aférese",
+        "Sonorização",
+        "Palatalização",
+        "Síncope",
+        "Epêntese"
+      ],
+      "correct": [
+        "Sonorização",
+        "Síncope",
+        "Epêntese"
+      ],
+      "multi": true,
+      "hint": "Observa o «t», o «n» e o «i».",
+      "explain": "O «t» passa a «d» (sonorização), o «n» intervocálico cai (síncope) e surge o «i» (epêntese). Esta é a solução da Leya, «Entre Nós e as Palavras 10»."
+    },
+    {
+      "id": "1d4m3s9",
+      "g": 3,
+      "refs": [
+        "p-dissimilacao"
+      ],
+      "sentence": "LI<b>L</b>IU- (lat.) > li<b>r</b>io",
+      "ask": "Que processo explica a passagem do segundo «l» a «r»?",
+      "options": [
+        "Metátese",
+        "Dissimilação",
+        "Epêntese",
+        "Assimilação"
+      ],
+      "correct": "Dissimilação",
+      "hint": "Dois «l» próximos; um deles mudou.",
+      "explain": "Para evitar dois «l» próximos, um deles diferencia-se e passa a «r»: dissimilação."
+    },
+    {
+      "id": "pvu9g4",
+      "g": 2,
+      "refs": [
+        "p-sincope"
+      ],
+      "sentence": "c<b>o</b>roa > «c'roa» (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Apócope",
+        "Crase",
+        "Aférese",
+        "Síncope"
+      ],
+      "correct": "Síncope",
+      "hint": "Exemplo do DT/Ciberdúvidas para variedades do português europeu.",
+      "explain": "A vogal do interior da palavra deixa de ser articulada: síncope."
+    },
+    {
+      "id": "zd7awz",
+      "g": 0,
+      "refs": [
+        "p-assimilacao"
+      ],
+      "sentence": "«Processo fonológico em que um segmento fonético se identifica com um segmento vizinho ou dele se aproxima, ao adquirir um traço ou traços fonéticos desse segmento vizinho.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Crase",
+        "Assimilação",
+        "Metátese",
+        "Dissimilação"
+      ],
+      "correct": "Assimilação",
+      "hint": "Dois sons tornam-se mais parecidos.",
+      "explain": "É a definição de assimilação. A dissimilação é o processo inverso: um segmento perde traços que partilhava com o vizinho."
+    },
+    {
+      "id": "1utz10l",
+      "g": 3,
+      "refs": [
+        "p-dissimilacao"
+      ],
+      "sentence": "F<b>i</b>lipe > F<b>e</b>lipe (popular)",
+      "ask": "Que processo explica a passagem do primeiro «i» a «e»?",
+      "options": [
+        "Redução vocálica",
+        "Dissimilação",
+        "Metátese",
+        "Assimilação"
+      ],
+      "correct": "Dissimilação",
+      "hint": "Havia dois «i» seguidos.",
+      "explain": "O primeiro «i» diferencia-se do «i» seguinte: dissimilação (exemplo do Ciberdúvidas, com base no DT)."
+    },
+    {
+      "id": "1i0gw54",
+      "g": 4,
+      "refs": [
+        "p-sinerese"
+      ],
+      "sentence": "LEGE- (lat.) > lee > l<b>ei</b>",
+      "ask": "Que processo explica a passagem de «lee» a «lei»?",
+      "options": [
+        "Ditongação",
+        "Crase",
+        "Sinérese",
+        "Síncope"
+      ],
+      "correct": "Sinérese",
+      "hint": "As duas vogais em hiato não se fundem: formam um ditongo.",
+      "explain": "As duas vogais em hiato passam a ditongo, porque uma delas se torna semivogal: sinérese."
+    },
+    {
+      "id": "ncbkg",
+      "g": 4,
+      "refs": [
+        "p-palatalizacao"
+      ],
+      "sentence": "FI<b>LI</b>U- (lat.) > fi<b>lh</b>o",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Sinérese",
+        "Sonorização",
+        "Vocalização",
+        "Palatalização"
+      ],
+      "correct": "Palatalização",
+      "hint": "«lh» é uma consoante palatal.",
+      "explain": "A sequência «li» + vogal origina o som palatal «lh»: palatalização."
+    },
+    {
+      "id": "11x3zfs",
+      "g": 3,
+      "refs": [
+        "p-assimilacao"
+      ],
+      "sentence": "«muito», pronunciado com o ditongo nasal [mũjtu]",
+      "ask": "Segundo o DT, que processo explica a nasalidade do ditongo?",
+      "options": [
+        "Dissimilação",
+        "Assimilação",
+        "Metátese",
+        "Redução vocálica"
+      ],
+      "correct": "Assimilação",
+      "hint": "A nasalidade vem da consoante inicial «m».",
+      "explain": "Exemplo do DT para assimilação: o ditongo assimila a nasalidade da consoante inicial."
+    },
+    {
+      "id": "lubv5e",
+      "g": 4,
+      "refs": [
+        "p-sinerese"
+      ],
+      "sentence": "REGE- (lat.) > ree > r<b>ei</b>",
+      "ask": "Que processo explica a passagem de «ree» a «rei»?",
+      "options": [
+        "Ditongação",
+        "Crase",
+        "Sinérese",
+        "Apócope"
+      ],
+      "correct": "Sinérese",
+      "hint": "Compara com LEGE- > lee > lei.",
+      "explain": "O hiato «ee» passa ao ditongo «ei»: sinérese."
+    },
+    {
+      "id": "4jot66",
+      "g": 5,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "",
+      "ask": "Qual das evoluções apresenta uma apócope?",
+      "options": [
+        "SPIRITU- > espírito",
+        "MALU- > mau",
+        "MARE > mar",
+        "LACU- > lago"
+      ],
+      "correct": "MARE > mar",
+      "hint": "Procura a queda de um som no fim da palavra.",
+      "explain": "Em MARE > mar cai a vogal final (apócope). Os outros casos são prótese, síncope e sonorização."
+    },
+    {
+      "id": "3i4ijk",
+      "g": 5,
+      "refs": [
+        "p-epentese",
+        "p-sincope"
+      ],
+      "sentence": "ARENA- (lat.) > area > areia",
+      "ask": "Que processos ocorrem, respetivamente, em cada passagem?",
+      "options": [
+        "Apócope e prótese",
+        "Síncope e epêntese",
+        "Aférese e epêntese",
+        "Síncope e paragoge"
+      ],
+      "correct": "Síncope e epêntese",
+      "hint": "Primeiro perde-se um som; depois, ganha-se outro no meio.",
+      "explain": "Queda do «n» intervocálico (síncope) e inserção da semivogal «i» (epêntese), segundo a Leya."
+    },
+    {
+      "id": "1mpkv51",
+      "g": 4,
+      "refs": [
+        "p-vocalizacao"
+      ],
+      "sentence": "LA<b>C</b>TE- (lat.) > le<b>i</b>te",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Palatalização",
+        "Epêntese",
+        "Sonorização",
+        "Vocalização"
+      ],
+      "correct": "Vocalização",
+      "hint": "Compara com NOCTE- > noite.",
+      "explain": "O «c» do grupo «ct» vocaliza-se em «i»: vocalização."
+    },
+    {
+      "id": "1yvtmgd",
+      "g": 0,
+      "refs": [
+        "p-reducao"
+      ],
+      "sentence": "«Processo fonológico que consiste no enfraquecimento de uma vogal em posição átona.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Síncope",
+        "Assimilação",
+        "Redução vocálica",
+        "Crase"
+      ],
+      "correct": "Redução vocálica",
+      "hint": "A vogal não desaparece; muda de timbre por deixar de ser tónica.",
+      "explain": "Redução vocálica. Exemplo do DT: a primeira vogal de «bolo» reduz-se em «bolinho»."
+    },
+    {
+      "id": "wvmga9",
+      "g": 3,
+      "refs": [
+        "p-metatese"
+      ],
+      "sentence": "p<b>ra</b>teleira > «p<b>ar</b>teleira» (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Dissimilação",
+        "Metátese",
+        "Epêntese",
+        "Síncope"
+      ],
+      "correct": "Metátese",
+      "hint": "Exemplo do DT. O «r» mudou de posição.",
+      "explain": "Transposição de segmentos no interior da palavra: metátese."
+    },
+    {
+      "id": "12k23y6",
+      "g": 3,
+      "refs": [
+        "p-metatese"
+      ],
+      "sentence": "SEMP<b>ER</b> (lat.) > semp<b>re</b>",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Paragoge",
+        "Epêntese",
+        "Assimilação",
+        "Metátese"
+      ],
+      "correct": "Metátese",
+      "hint": "Compara a ordem de «e» e «r».",
+      "explain": "O «r» e o «e» trocam de posição: metátese."
+    },
+    {
+      "id": "1truzj8",
+      "g": 4,
+      "refs": [
+        "p-sonorizacao"
+      ],
+      "sentence": "LA<b>C</b>U- (lat.) > la<b>g</b>o",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Palatalização",
+        "Síncope",
+        "Sonorização",
+        "Vocalização"
+      ],
+      "correct": "Sonorização",
+      "hint": "Entre vogais, uma consoante surda passou a sonora.",
+      "explain": "O «c» [k] surdo passa ao «g» sonoro correspondente: sonorização. (Segundo o DT, é um caso de assimilação ao vozeamento das vogais vizinhas.)"
+    },
+    {
+      "id": "3dlpg9",
+      "g": 2,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "MAR<b>E</b> (lat.) > mar",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Paragoge",
+        "Síncope",
+        "Apócope"
+      ],
+      "correct": "Apócope",
+      "hint": "O segmento perdido está no fim.",
+      "explain": "Queda da vogal final: apócope."
+    },
+    {
+      "id": "jwtgsr",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-crase"
+      ],
+      "sentence": "COLOR (lat.) > coor > cor",
+      "ask": "Que processos ocorrem, respetivamente, em cada passagem?",
+      "options": [
+        "Síncope e crase",
+        "Apócope e crase",
+        "Síncope e sinérese",
+        "Aférese e sinérese"
+      ],
+      "correct": "Síncope e crase",
+      "hint": "Que consoante desaparece? E o que acontece às duas vogais?",
+      "explain": "Queda do «l» intervocálico (síncope) e fusão de «oo» em «o» (crase)."
+    },
+    {
+      "id": "znrgwr",
+      "g": 0,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "«Processo fonológico em que um segmento deixa de ser articulado em posição final de palavra.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Apócope",
+        "Síncope",
+        "Aférese",
+        "Paragoge"
+      ],
+      "correct": "Apócope",
+      "hint": "Supressão + fim da palavra.",
+      "explain": "Supressão em posição final: apócope. O DT dá como exemplo a vogal final de «lume» pronunciada [lúm]."
+    },
+    {
+      "id": "1q1lg94",
+      "g": 2,
+      "refs": [
+        "p-apocope"
+      ],
+      "sentence": "SOL<b>E</b>- (lat.) > sol",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Crase",
+        "Apócope",
+        "Síncope"
+      ],
+      "correct": "Apócope",
+      "hint": "Que posição ocupava o «e»?",
+      "explain": "Queda do «e» final: apócope."
+    },
+    {
+      "id": "z0cdwt",
+      "g": 5,
+      "refs": [
+        "p-epentese",
+        "p-sincope"
+      ],
+      "sentence": "TELA- (lat.) > tea > teia",
+      "ask": "Que processos ocorrem, respetivamente, em cada passagem?",
+      "options": [
+        "Síncope e epêntese",
+        "Aférese e prótese",
+        "Síncope e paragoge",
+        "Apócope e epêntese"
+      ],
+      "correct": "Síncope e epêntese",
+      "hint": "Compara com ARENA- > area > areia.",
+      "explain": "Queda do «l» intervocálico (síncope) e inserção do «i» entre as vogais (epêntese)."
+    },
+    {
+      "id": "cmds7l",
+      "g": 3,
+      "refs": [
+        "p-crase"
+      ],
+      "sentence": "PEDE- (lat.) > p<b>ee</b> > pé",
+      "ask": "Que processo explica a passagem de «pee» a «pé»?",
+      "options": [
+        "Crase",
+        "Ditongação",
+        "Apócope",
+        "Sinérese"
+      ],
+      "correct": "Crase",
+      "hint": "As duas vogais iguais deram uma só.",
+      "explain": "As duas vogais fundem-se numa só: crase."
+    },
+    {
+      "id": "1brge64",
+      "g": 3,
+      "refs": [
+        "p-metatese"
+      ],
+      "sentence": "estô<b>ma</b><b>go</b> > «estôgamo» (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Metátese",
+        "Dissimilação",
+        "Epêntese",
+        "Assimilação"
+      ],
+      "correct": "Metátese",
+      "hint": "Exemplo do DT. As sílabas trocaram de lugar.",
+      "explain": "Transposição de sílabas no interior da palavra: metátese."
+    },
+    {
+      "id": "1jgq6d2",
+      "g": 1,
+      "refs": [
+        "p-epentese"
+      ],
+      "sentence": "pneu > p<b>e</b>neu (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Prótese",
+        "Metátese",
+        "Paragoge",
+        "Epêntese"
+      ],
+      "correct": "Epêntese",
+      "hint": "A vogal desfaz o grupo consonântico «pn».",
+      "explain": "Inserção de uma vogal no interior da palavra: epêntese."
+    },
+    {
+      "id": "1ir9iuu",
+      "g": 0,
+      "refs": [
+        "p-protese"
+      ],
+      "sentence": "«Processo fonológico em que um novo som ou segmento passa a ser articulado em posição inicial de palavra.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Epêntese",
+        "Prótese",
+        "Aférese",
+        "Paragoge"
+      ],
+      "correct": "Prótese",
+      "hint": "Inserção + início da palavra.",
+      "explain": "A inserção de segmentos pode ser inicial (prótese), medial (epêntese) ou final (paragoge)."
+    },
+    {
+      "id": "143ndj7",
+      "g": 4,
+      "refs": [
+        "p-sinerese"
+      ],
+      "sentence": "MALU- (lat.) > mao > m<b>au</b>",
+      "ask": "Que processo explica a passagem de «mao» a «mau»?",
+      "options": [
+        "Redução vocálica",
+        "Sinérese",
+        "Metátese",
+        "Crase"
+      ],
+      "correct": "Sinérese",
+      "hint": "Duas sílabas passam a uma, sem perder nenhuma vogal.",
+      "explain": "O hiato «ao» passa ao ditongo «au»: sinérese."
+    },
+    {
+      "id": "19kqeqd",
+      "g": 2,
+      "refs": [
+        "p-aferese"
+      ],
+      "sentence": "<b>a</b>cume > gume",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Aférese",
+        "Síncope",
+        "Prótese",
+        "Apócope"
+      ],
+      "correct": "Aférese",
+      "hint": "Considera só o segmento destacado.",
+      "explain": "A vogal inicial deixou de ser articulada: aférese."
+    },
+    {
+      "id": "bn6e01",
+      "g": 3,
+      "refs": [
+        "p-reducao"
+      ],
+      "sentence": "b<b>o</b>lo [ó] > b<b>o</b>linho [u]",
+      "ask": "Que processo afeta a primeira vogal em «bolinho»?",
+      "options": [
+        "Redução vocálica",
+        "Dissimilação",
+        "Síncope",
+        "Assimilação"
+      ],
+      "correct": "Redução vocálica",
+      "hint": "Em «bolinho», o acento passa para outra sílaba.",
+      "explain": "Exemplo do DT: a vogal deixa de ser tónica e enfraquece: redução vocálica."
+    },
+    {
+      "id": "1ygt0ml",
+      "g": 5,
+      "refs": [
+        "p-sincope",
+        "p-apocope",
+        "p-crase"
+      ],
+      "sentence": "DOLORE- (lat.) > door > dor",
+      "ask": "Seleciona os processos que ocorrem nesta evolução.",
+      "options": [
+        "Prótese",
+        "Síncope",
+        "Crase",
+        "Metátese",
+        "Apócope"
+      ],
+      "correct": [
+        "Síncope",
+        "Apócope",
+        "Crase"
+      ],
+      "multi": true,
+      "hint": "Perdem-se dois segmentos em posições diferentes; depois, duas vogais fundem-se.",
+      "explain": "Queda do «l» intervocálico (síncope), queda do «e» final (apócope) e fusão de «oo» em «o» (crase)."
+    },
+    {
+      "id": "xpti60",
+      "g": 3,
+      "refs": [
+        "p-ditongacao"
+      ],
+      "sentence": "cer<b>e</b>ja > «cer<b>âi</b>ja» (pronúncia popular)",
+      "ask": "Que processo explica a alteração destacada?",
+      "options": [
+        "Aférese",
+        "Ditongação",
+        "Metátese",
+        "Crase"
+      ],
+      "correct": "Ditongação",
+      "hint": "Uma vogal desdobrou-se em vogal + semivogal.",
+      "explain": "Exemplo do Ciberdúvidas, com base no DT: a vogal desdobra-se e surge uma semivogal: ditongação."
+    },
+    {
+      "id": "1tq7ddd",
+      "g": 1,
+      "refs": [
+        "p-epentese"
+      ],
+      "sentence": "area > are<b>i</b>a",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Síncope",
+        "Paragoge",
+        "Prótese",
+        "Epêntese"
+      ],
+      "correct": "Epêntese",
+      "hint": "A semivogal surge entre duas vogais, no meio da palavra.",
+      "explain": "Inserção de uma semivogal no interior da palavra: epêntese (segundo a Leya, «Entre Nós e as Palavras 10»)."
+    },
+    {
+      "id": "aanlw1",
+      "g": 1,
+      "refs": [
+        "p-paragoge"
+      ],
+      "sentence": "flor > flor<b>e</b> (popular)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Paragoge",
+        "Síncope",
+        "Prótese",
+        "Epêntese"
+      ],
+      "correct": "Paragoge",
+      "hint": "Onde surge o novo som?",
+      "explain": "Inserção de uma vogal no fim da palavra: paragoge."
+    },
+    {
+      "id": "1wkemc2",
+      "g": 1,
+      "refs": [
+        "p-epentese"
+      ],
+      "sentence": "ũa (português antigo) > u<b>m</b>a",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Crase",
+        "Paragoge",
+        "Prótese",
+        "Epêntese"
+      ],
+      "correct": "Epêntese",
+      "hint": "Entre as duas vogais surgiu uma consoante.",
+      "explain": "Inserção de «m» no interior da palavra: epêntese. O hiato desfaz-se."
+    },
+    {
+      "id": "xsxkd2",
+      "g": 0,
+      "refs": [
+        "p-metatese"
+      ],
+      "sentence": "«Transposição de segmentos ou sílabas no interior de uma palavra.»",
+      "ask": "A que processo corresponde esta definição do Dicionário Terminológico?",
+      "options": [
+        "Síncope",
+        "Dissimilação",
+        "Metátese",
+        "Epêntese"
+      ],
+      "correct": "Metátese",
+      "hint": "Nada se ganha nem se perde: os sons mudam de lugar.",
+      "explain": "Metátese: troca de posição de segmentos ou sílabas (ex. do DT: «estômago» > «estôgamo»)."
+    },
+    {
+      "id": "1aqwhvb",
+      "g": 1,
+      "refs": [
+        "p-paragoge"
+      ],
+      "sentence": "ANTE (lat.) > ante<b>s</b>",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Epêntese",
+        "Paragoge",
+        "Apócope",
+        "Prótese"
+      ],
+      "correct": "Paragoge",
+      "hint": "O «s» foi acrescentado no fim.",
+      "explain": "Inserção de um segmento no final da palavra: paragoge."
+    },
+    {
+      "id": "19j2jej",
+      "g": 1,
+      "refs": [
+        "p-paragoge"
+      ],
+      "sentence": "amor > amor<b>i</b> (dialetos meridionais)",
+      "ask": "Que processo fonológico afeta o segmento destacado?",
+      "options": [
+        "Epêntese",
+        "Apócope",
+        "Prótese",
+        "Paragoge"
+      ],
+      "correct": "Paragoge",
+      "hint": "Exemplo citado pelo Ciberdúvidas a partir do DT.",
+      "explain": "Inserção de uma vogal em posição final: paragoge."
+    },
+    {
+      "id": "10lwcll",
+      "g": 3,
+      "refs": [
+        "p-reducao"
+      ],
+      "sentence": "m<b>a</b>ta > m<b>a</b>tagal",
+      "ask": "Que processo afeta a primeira vogal em «matagal»?",
+      "options": [
+        "Metátese",
+        "Crase",
+        "Redução vocálica",
+        "Dissimilação"
+      ],
+      "correct": "Redução vocálica",
+      "hint": "Onde está o acento em cada palavra?",
+      "explain": "Exemplo do DT: em «matagal», a primeira vogal fica átona e enfraquece: redução vocálica."
+    }
+  ]
+}

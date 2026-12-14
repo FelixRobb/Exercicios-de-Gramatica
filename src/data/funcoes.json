@@ -1,0 +1,913 @@
+{
+  "id": "funcoes",
+  "title": "Funções sintáticas",
+  "desc": "Da frase aos grupos nominal e adjetival.",
+  "groups": [
+    "Funções ao nível da frase",
+    "Grupo verbal: complementos",
+    "Grupo verbal: predicativos e modificadores",
+    "Grupos nominal e adjetival"
+  ],
+  "questions": [
+    {
+      "id": "6c61j1",
+      "g": 0,
+      "refs": [
+        "f-vocativo"
+      ],
+      "sentence": "<b>Baltasar</b>, segura a corda com firmeza!",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento direto",
+        "Sujeito",
+        "Vocativo",
+        "Predicativo do sujeito"
+      ],
+      "correct": "Vocativo",
+      "hint": "Pergunta se o nome serve para chamar/interpelar o interlocutor ou se participa na estrutura sintática do predicado.",
+      "explain": "«Baltasar» é usado para interpelar o interlocutor. É vocativo e surge separado por vírgula; o sujeito subentendido de «segura» é «tu»."
+    },
+    {
+      "id": "1xenb5e",
+      "g": 3,
+      "refs": [
+        "f-mod-restritivo"
+      ],
+      "sentence": "Os homens escolheram os materiais <b>mais resistentes</b> para a estrutura.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador restritivo do nome",
+        "Modificador apositivo do nome",
+        "Complemento do nome",
+        "Predicativo do complemento direto"
+      ],
+      "correct": "Modificador restritivo do nome",
+      "hint": "O adjetivo restringe o conjunto de materiais, indicando quais foram escolhidos; não está isolado por vírgulas.",
+      "explain": "«Mais resistentes» restringe a referência do nome «materiais». É modificador restritivo do nome."
+    },
+    {
+      "id": "1medc3h",
+      "g": 3,
+      "refs": [
+        "f-cadj"
+      ],
+      "sentence": "O padre estava convicto <b>de que o plano resultaria</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento do adjetivo",
+        "Sujeito",
+        "Complemento do nome",
+        "Complemento direto"
+      ],
+      "correct": "Complemento do adjetivo",
+      "hint": "A oração completa o sentido do adjetivo «convicto»; não é o sujeito nem o objeto de um verbo.",
+      "explain": "A oração subordinada substantiva completiva «de que o plano resultaria» é selecionada pelo adjetivo «convicto». É complemento do adjetivo."
+    },
+    {
+      "id": "6k83nu",
+      "g": 1,
+      "refs": [
+        "f-cd"
+      ],
+      "sentence": "Blimunda protege <b>quem precisa</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento direto",
+        "Complemento indireto",
+        "Sujeito"
+      ],
+      "correct": "Complemento direto",
+      "hint": "A oração não tem antecedente e responde à pergunta «protege quem?». Testa a substituição por «essa pessoa».",
+      "explain": "«Quem precisa» é uma oração subordinada substantiva relativa sem antecedente. É aquilo que Blimunda protege, pelo que desempenha a função de complemento direto."
+    },
+    {
+      "id": "1odhar4",
+      "g": 3,
+      "refs": [
+        "f-mod-restritivo"
+      ],
+      "sentence": "A máquina <b>voadora</b> despertava a curiosidade dos habitantes.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador apositivo do nome",
+        "Complemento do nome",
+        "Modificador restritivo do nome",
+        "Complemento do adjetivo"
+      ],
+      "correct": "Modificador restritivo do nome",
+      "hint": "O adjetivo identifica que tipo de máquina está em causa e não está separado por vírgulas.",
+      "explain": "«Voadora» restringe a referência do nome «máquina», distinguindo-a de outras máquinas. É modificador restritivo do nome."
+    },
+    {
+      "id": "udvoxq",
+      "g": 3,
+      "refs": [
+        "f-mod-apositivo"
+      ],
+      "sentence": "D. João V, <b>rei de Portugal</b>, acompanhava a construção à distância.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador restritivo do nome",
+        "Modificador apositivo do nome",
+        "Predicativo do sujeito",
+        "Complemento do nome"
+      ],
+      "correct": "Modificador apositivo do nome",
+      "hint": "A expressão identifica adicionalmente D. João V e aparece entre vírgulas.",
+      "explain": "«Rei de Portugal» é um grupo nominal que acrescenta informação sobre «D. João V». É modificador apositivo do nome."
+    },
+    {
+      "id": "y04mrz",
+      "g": 0,
+      "refs": [
+        "f-sujeito-nulo"
+      ],
+      "sentence": "<b>Guardámos</b> o segredo da passarola durante semanas.",
+      "ask": "Como se classifica o sujeito desta frase?",
+      "options": [
+        "Sujeito simples",
+        "Sujeito composto",
+        "Sujeito indeterminado",
+        "Sujeito subentendido"
+      ],
+      "correct": "Sujeito subentendido",
+      "hint": "A terminação verbal permite recuperar quem pratica a ação. Pergunta: quem guardou?",
+      "explain": "A forma «guardámos» identifica a primeira pessoa do plural: «nós». O sujeito não está escrito, mas é recuperável; é subentendido."
+    },
+    {
+      "id": "11igxn0",
+      "g": 2,
+      "refs": [
+        "f-pred-sujeito"
+      ],
+      "sentence": "Depois da viagem, o padre ficou <b>ali</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Predicativo do sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Predicativo do sujeito",
+      "hint": "«Ficar» é um dos verbos copulativos indicados nos apontamentos. O advérbio completa a predicação sobre o sujeito.",
+      "explain": "«Ali» é um grupo adverbial que, com o verbo copulativo «ficar», funciona como predicativo do sujeito."
+    },
+    {
+      "id": "z3avdc",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "<b>Quando anoiteceu</b>, os trabalhadores regressaram às barracas.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Modificador da frase",
+        "Complemento oblíquo",
+        "Sujeito"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A oração situa temporalmente a ação de regressar. As temporais são apresentadas como modificadores do grupo verbal.",
+      "explain": "«Quando anoiteceu» é uma oração subordinada adverbial temporal e desempenha a função de modificador do grupo verbal."
+    },
+    {
+      "id": "1jqazp9",
+      "g": 1,
+      "refs": [
+        "f-cd"
+      ],
+      "sentence": "O rei encomendou <b>a construção do convento</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento direto",
+        "Complemento indireto",
+        "Complemento do nome",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento direto",
+      "hint": "Aplica o teste de substituição por «o»: «O rei encomendou-a».",
+      "explain": "«A construção do convento» é o constituinte selecionado pelo verbo «encomendar». Pode ser substituído por «a» («encomendou-a»), logo é complemento direto."
+    },
+    {
+      "id": "1hllx88",
+      "g": 0,
+      "refs": [
+        "f-sujeito"
+      ],
+      "sentence": "<b>O capataz e os artífices</b> organizaram os materiais junto à oficina.",
+      "ask": "Qual é a classificação do sujeito?",
+      "options": [
+        "Sujeito composto",
+        "Sujeito subentendido",
+        "Sujeito simples",
+        "Sujeito indeterminado"
+      ],
+      "correct": "Sujeito composto",
+      "hint": "Separa os elementos ligados por «e» e verifica se ambos controlam a concordância verbal.",
+      "explain": "Os dois grupos nominais «O capataz» e «os artífices» estão coordenados e ambos são sujeitos de «organizaram». Trata-se de sujeito composto."
+    },
+    {
+      "id": "18fswk9",
+      "g": 0,
+      "refs": [
+        "f-sujeito-nulo"
+      ],
+      "sentence": "<b>Dizem</b> que a máquina já consegue levantar voo.",
+      "ask": "Como se classifica o sujeito de «dizem»?",
+      "options": [
+        "Sujeito indeterminado",
+        "Sujeito simples",
+        "Sujeito composto",
+        "Sujeito subentendido"
+      ],
+      "correct": "Sujeito indeterminado",
+      "hint": "A terceira pessoa do plural pode indicar um agente não identificado quando não há antecedente que permita recuperá-lo.",
+      "explain": "Não se sabe quem diz nem existe no contexto um grupo que possa ser recuperado. O sujeito é indeterminado."
+    },
+    {
+      "id": "1tld8zr",
+      "g": 3,
+      "refs": [
+        "f-mod-restritivo"
+      ],
+      "sentence": "Os trabalhadores <b>que chegaram ao amanhecer</b> começaram logo a tarefa.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador restritivo do nome",
+        "Complemento do nome",
+        "Modificador da frase",
+        "Modificador apositivo do nome"
+      ],
+      "correct": "Modificador restritivo do nome",
+      "hint": "A oração relativa seleciona apenas um subconjunto dos trabalhadores. Repara que não está isolada por vírgulas.",
+      "explain": "A oração subordinada adjetiva relativa restritiva limita a referência de «trabalhadores» e desempenha a função de modificador restritivo do nome."
+    },
+    {
+      "id": "igvvcx",
+      "g": 3,
+      "refs": [
+        "f-mod-apositivo"
+      ],
+      "sentence": "Blimunda, <b>companheira de Baltasar</b>, conhecia bem os caminhos da obra.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador restritivo do nome",
+        "Complemento do nome",
+        "Modificador apositivo do nome",
+        "Predicativo do sujeito"
+      ],
+      "correct": "Modificador apositivo do nome",
+      "hint": "A expressão acrescenta uma informação sobre Blimunda e está isolada por vírgulas. Não seleciona nem restringe o referente.",
+      "explain": "«Companheira de Baltasar» é uma informação adicional sobre «Blimunda», separada por vírgulas. É modificador apositivo do nome."
+    },
+    {
+      "id": "vzxtap",
+      "g": 0,
+      "refs": [
+        "f-predicado"
+      ],
+      "sentence": "A rainha <b>visitou a obra ao fim da tarde</b>.",
+      "ask": "Qual é o predicado?",
+      "options": [
+        "ao fim da tarde",
+        "A rainha",
+        "visitou a obra ao fim da tarde",
+        "a obra"
+      ],
+      "correct": "visitou a obra ao fim da tarde",
+      "hint": "O predicado corresponde ao grupo verbal: inclui o verbo e os constituintes que dele dependem ou o modificam.",
+      "explain": "O predicado é «visitou a obra ao fim da tarde». O sujeito é «A rainha»; todo o grupo verbal constitui o predicado."
+    },
+    {
+      "id": "1or6pkg",
+      "g": 2,
+      "refs": [
+        "f-pred-sujeito"
+      ],
+      "sentence": "O padre estava <b>em Lisboa</b> quando recebeu a notícia.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento oblíquo",
+        "Modificador do grupo verbal",
+        "Predicativo do sujeito",
+        "Complemento indireto"
+      ],
+      "correct": "Predicativo do sujeito",
+      "hint": "O verbo «estar» funciona aqui como verbo copulativo e liga o sujeito a uma localização que o caracteriza naquele momento.",
+      "explain": "«Em Lisboa» é predicativo do sujeito, pois ocorre com o verbo copulativo «estar» e predica uma localização de «O padre»."
+    },
+    {
+      "id": "pmnnr5",
+      "g": 3,
+      "refs": [
+        "f-cadj"
+      ],
+      "sentence": "Blimunda estava ansiosa <b>por conhecer a máquina</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento do nome",
+        "Modificador do grupo verbal",
+        "Complemento do adjetivo",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento do adjetivo",
+      "hint": "A oração completa o adjetivo «ansiosa»: ansiosa por quê?",
+      "explain": "«Por conhecer a máquina» completa o sentido do adjetivo «ansiosa». É complemento do adjetivo, realizado por uma oração não finita."
+    },
+    {
+      "id": "1ro8j4o",
+      "g": 0,
+      "refs": [
+        "f-sujeito"
+      ],
+      "sentence": "<b>Baltasar e Blimunda</b> atravessaram o terreiro em silêncio.",
+      "ask": "Como se classifica o sujeito?",
+      "options": [
+        "Sujeito simples",
+        "Sujeito composto",
+        "Sujeito indeterminado",
+        "Sujeito subentendido"
+      ],
+      "correct": "Sujeito composto",
+      "hint": "Verifica quantos grupos nominais estão coordenados a desempenhar a função de sujeito.",
+      "explain": "«Baltasar» e «Blimunda» são dois grupos nominais coordenados. O sujeito é composto."
+    },
+    {
+      "id": "c3b97b",
+      "g": 1,
+      "refs": [
+        "f-cd"
+      ],
+      "sentence": "Blimunda encontrou <b>Baltasar</b> no terreiro.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento indireto",
+        "Predicativo do complemento direto",
+        "Complemento agente da passiva",
+        "Complemento direto"
+      ],
+      "correct": "Complemento direto",
+      "hint": "Substitui o grupo nominal pela forma acusativa do pronome pessoal: o/a, os/as.",
+      "explain": "«Blimunda encontrou-o no terreiro» é uma substituição possível. «Baltasar» é complemento direto de «encontrou»."
+    },
+    {
+      "id": "17f7td2",
+      "g": 2,
+      "refs": [
+        "f-obliquo"
+      ],
+      "sentence": "Blimunda confiava <b>em Baltasar</b>.",
+      "ask": "O constituinte destacado é complemento oblíquo ou modificador do grupo verbal?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Modificador do grupo verbal",
+        "Complemento direto"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "O verbo «confiar» seleciona a preposição «em». Ao contrário de um modificador, o constituinte completa a construção verbal.",
+      "explain": "«Em Baltasar» é complemento oblíquo, selecionado pelo verbo «confiar». Não é uma circunstância facultativa."
+    },
+    {
+      "id": "kujaly",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Baltasar leu o desenho <b>durante a pausa</b>.",
+      "ask": "O constituinte destacado é complemento oblíquo ou modificador do grupo verbal?",
+      "options": [
+        "Complemento oblíquo",
+        "Modificador do grupo verbal",
+        "Predicativo do sujeito",
+        "Complemento indireto"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "O verbo «ler» não seleciona uma expressão temporal. Retira-a e verifica se a frase permanece completa.",
+      "explain": "«Durante a pausa» é um modificador do grupo verbal: acrescenta tempo, mas não é selecionado pelo verbo «ler»."
+    },
+    {
+      "id": "8d4vhy",
+      "g": 1,
+      "refs": [
+        "f-agente"
+      ],
+      "sentence": "A passarola foi construída <b>pelos dois companheiros</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento do nome",
+        "Complemento agente da passiva",
+        "Complemento indireto",
+        "Complemento oblíquo"
+      ],
+      "correct": "Complemento agente da passiva",
+      "hint": "A frase está na voz passiva. Pergunta quem pratica a ação e transforma a frase numa ativa equivalente.",
+      "explain": "«Pelos dois companheiros» identifica quem construiu a passarola. Na frase ativa, esse constituinte passa a sujeito («Os dois companheiros construíram a passarola»); é complemento agente da passiva."
+    },
+    {
+      "id": "1756uwc",
+      "g": 1,
+      "refs": [
+        "f-ci"
+      ],
+      "sentence": "Baltasar entregou-<b>lhe</b> o desenho da máquina.",
+      "ask": "Que função sintática desempenha o pronome destacado?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Complemento direto",
+        "Sujeito"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "O pronome «lhe» corresponde, em regra, à forma dativa e substitui um complemento indireto.",
+      "explain": "«Lhe» representa a pessoa a quem Baltasar entregou o desenho. É complemento indireto; o complemento direto é «o desenho da máquina»."
+    },
+    {
+      "id": "1ebp4gb",
+      "g": 0,
+      "refs": [
+        "f-sujeito"
+      ],
+      "sentence": "<b>Baltasar</b> chegou a Mafra antes do nascer do sol.",
+      "ask": "Como se classifica o sujeito?",
+      "options": [
+        "Sujeito indeterminado",
+        "Sujeito composto",
+        "Sujeito subentendido",
+        "Sujeito simples"
+      ],
+      "correct": "Sujeito simples",
+      "hint": "Procura o constituinte que controla a concordância verbal. Há apenas um núcleo nominal expresso.",
+      "explain": "«Baltasar» é um único grupo nominal e controla a forma verbal «chegou». É, por isso, sujeito simples."
+    },
+    {
+      "id": "jv4tvf",
+      "g": 2,
+      "refs": [
+        "f-pred-cd"
+      ],
+      "sentence": "O rei considerou a obra <b>grandiosa</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado no seu conjunto?",
+      "options": [
+        "Predicativo do sujeito",
+        "Predicativo do complemento direto",
+        "Complemento direto",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Predicativo do complemento direto",
+      "hint": "O verbo «considerar» é transitivo predicativo. Separa o objeto «a obra» da característica que lhe é atribuída.",
+      "explain": "«Grandiosa» atribui uma propriedade ao complemento direto «a obra». É predicativo do complemento direto."
+    },
+    {
+      "id": "1u32a79",
+      "g": 1,
+      "refs": [
+        "f-obliquo"
+      ],
+      "sentence": "O padre residia <b>em Mafra</b> durante a construção.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento agente da passiva",
+        "Complemento oblíquo",
+        "Complemento indireto",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "O verbo «residir» pede uma indicação de lugar. O constituinte não é substituível por «lhe».",
+      "explain": "«Em Mafra» é complemento oblíquo, porque completa o sentido do verbo «residir» e não admite a substituição por «lhe/lhes»."
+    },
+    {
+      "id": "kmsghm",
+      "g": 3,
+      "refs": [
+        "f-mod-frase"
+      ],
+      "sentence": "<b>Embora estivesse cansada</b>, Blimunda continuou a trabalhar.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador da frase",
+        "Complemento direto",
+        "Complemento oblíquo",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Modificador da frase",
+      "hint": "A concessão estabelece um obstáculo que não impede a realização da frase principal. Nos apontamentos, as concessivas são modificadores da frase.",
+      "explain": "A oração subordinada adverbial concessiva «Embora estivesse cansada» funciona como modificador da frase."
+    },
+    {
+      "id": "1qqgils",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Os homens interromperam a tarefa <b>porque começou a chover</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento direto",
+        "Modificador da frase"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A oração adverbial causal explica a causa da interrupção. Nos apontamentos, as causais são associadas ao modificador do grupo verbal.",
+      "explain": "A oração subordinada adverbial causal funciona como modificador do grupo verbal, acrescentando a causa da ação expressa na oração subordinante."
+    },
+    {
+      "id": "1oyv059",
+      "g": 3,
+      "refs": [
+        "f-cadj"
+      ],
+      "sentence": "Bartolomeu estava satisfeito <b>com o resultado da experiência</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento do adjetivo",
+        "Predicativo do sujeito",
+        "Complemento do nome",
+        "Modificador do grupo verbal"
+      ],
+      "correct": "Complemento do adjetivo",
+      "hint": "O grupo preposicional completa o adjetivo «satisfeito»: satisfeito com quê?",
+      "explain": "«Com o resultado da experiência» é selecionado pelo adjetivo «satisfeito» e funciona como complemento do adjetivo."
+    },
+    {
+      "id": "ye3lx1",
+      "g": 1,
+      "refs": [
+        "f-cd"
+      ],
+      "sentence": "O padre acreditava <b>que a passarola conseguiria voar</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Sujeito",
+        "Modificador da frase",
+        "Complemento do nome",
+        "Complemento direto"
+      ],
+      "correct": "Complemento direto",
+      "hint": "A oração completa o sentido do verbo «acreditar». Experimenta substituí-la por «isso»: «O padre acreditava nisso».",
+      "explain": "A oração subordinada substantiva completiva é selecionada pelo verbo «acreditava» e desempenha a função de complemento direto."
+    },
+    {
+      "id": "maqgok",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Blimunda observou <b>cuidadosamente</b> o mecanismo.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento oblíquo",
+        "Modificador do grupo verbal",
+        "Complemento direto",
+        "Predicativo do complemento direto"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "O advérbio indica o modo como a ação decorre e pode ser retirado sem tornar a frase incompleta.",
+      "explain": "«Cuidadosamente» modifica o grupo verbal, acrescentando uma circunstância de modo. Não é um complemento selecionado pelo verbo."
+    },
+    {
+      "id": "1xewjfv",
+      "g": 0,
+      "refs": [
+        "f-sujeito"
+      ],
+      "sentence": "É provável <b>que o padre Bartolomeu regresse</b> antes da noite.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Sujeito",
+        "Modificador do grupo verbal",
+        "Predicativo do sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Sujeito",
+      "hint": "Experimenta perguntar «O que é provável?» ou substituir a oração por «isso»: «Isso é provável».",
+      "explain": "A oração subordinada substantiva completiva «que o padre Bartolomeu regresse antes da noite» funciona como sujeito da frase. É ela que ocupa a posição de sujeito de «é provável»."
+    },
+    {
+      "id": "1oz5jq5",
+      "g": 2,
+      "refs": [
+        "f-pred-sujeito"
+      ],
+      "sentence": "Blimunda parecia <b>inquieta</b> antes da experiência.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Predicativo do complemento direto",
+        "Modificador do grupo verbal",
+        "Predicativo do sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Predicativo do sujeito",
+      "hint": "O verbo «parecer» é copulativo. O constituinte atribui uma característica ao sujeito «Blimunda».",
+      "explain": "«Inquieta» caracteriza o sujeito através do verbo copulativo «parecia». É predicativo do sujeito."
+    },
+    {
+      "id": "om7mv6",
+      "g": 3,
+      "refs": [
+        "f-cn"
+      ],
+      "sentence": "O padre tinha o receio <b>de que a máquina caísse</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento do nome",
+        "Complemento do adjetivo",
+        "Modificador do grupo verbal",
+        "Complemento direto"
+      ],
+      "correct": "Complemento do nome",
+      "hint": "A oração completa o nome «receio» e é introduzida pela preposição «de».",
+      "explain": "A oração subordinada substantiva completiva «de que a máquina caísse» completa o sentido do nome «receio». Desempenha a função de complemento do nome."
+    },
+    {
+      "id": "1vqcvmh",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Blimunda leu o manuscrito <b>na oficina</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento do nome",
+        "Complemento indireto",
+        "Modificador do grupo verbal",
+        "Complemento oblíquo"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "O verbo «ler» não exige uma localização. A expressão pode ser retirada: «Blimunda leu o manuscrito» continua completa.",
+      "explain": "«Na oficina» acrescenta uma circunstância de lugar, mas não é selecionado pelo verbo «ler». É modificador do grupo verbal."
+    },
+    {
+      "id": "zt041i",
+      "g": 2,
+      "refs": [
+        "f-pred-cd"
+      ],
+      "sentence": "Os trabalhadores elegeram Baltasar <b>responsável pela estrutura</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Predicativo do complemento direto",
+        "Complemento direto",
+        "Complemento oblíquo",
+        "Predicativo do sujeito"
+      ],
+      "correct": "Predicativo do complemento direto",
+      "hint": "O verbo «eleger» integra a lista de verbos transitivos predicativos. «Baltasar» é o complemento direto; a expressão indica a função que lhe foi atribuída.",
+      "explain": "«Responsável pela estrutura» atribui uma propriedade/função ao complemento direto «Baltasar». É predicativo do complemento direto."
+    },
+    {
+      "id": "1i0bk3q",
+      "g": 3,
+      "refs": [
+        "f-cn"
+      ],
+      "sentence": "Os trabalhadores mantinham o desejo <b>de liberdade</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento do adjetivo",
+        "Complemento oblíquo",
+        "Modificador restritivo do nome",
+        "Complemento do nome"
+      ],
+      "correct": "Complemento do nome",
+      "hint": "O nome «desejo» seleciona frequentemente um complemento introduzido por «de»: desejo de quê?",
+      "explain": "«De liberdade» completa o sentido do nome «desejo». É complemento do nome."
+    },
+    {
+      "id": "1hlhepu",
+      "g": 2,
+      "refs": [
+        "f-pred-sujeito"
+      ],
+      "sentence": "A passarola tornou-se <b>uma esperança para os trabalhadores</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento direto",
+        "Predicativo do sujeito",
+        "Predicativo do complemento direto",
+        "Complemento do nome"
+      ],
+      "correct": "Predicativo do sujeito",
+      "hint": "O verbo «tornar-se» é copulativo. Pergunta o que a passarola passou a ser.",
+      "explain": "«Uma esperança para os trabalhadores» atribui uma identificação/característica ao sujeito «A passarola», através do verbo copulativo «tornar-se». É predicativo do sujeito."
+    },
+    {
+      "id": "t63xl4",
+      "g": 1,
+      "refs": [
+        "f-ci"
+      ],
+      "sentence": "O rei ofereceu uma recompensa <b>aos trabalhadores</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento oblíquo",
+        "Complemento agente da passiva",
+        "Complemento indireto",
+        "Complemento direto"
+      ],
+      "correct": "Complemento indireto",
+      "hint": "Experimenta substituir o constituinte pela forma dativa «lhes»: «O rei ofereceu-lhes uma recompensa».",
+      "explain": "«Aos trabalhadores» é complemento indireto. O teste de substituição por «lhes» confirma a função."
+    },
+    {
+      "id": "gfdojz",
+      "g": 1,
+      "refs": [
+        "f-obliquo"
+      ],
+      "sentence": "O padre assistiu <b>à demonstração</b> da máquina.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento direto",
+        "Complemento oblíquo",
+        "Complemento indireto"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "Não confundas a preposição «a» com complemento indireto: aplica o teste «lhe/lhes».",
+      "explain": "Apesar de começar por «a», «à demonstração» não pode ser substituído por «lhe» («assistiu-lhe» não corresponde à construção pretendida). É complemento oblíquo selecionado por «assistir a»."
+    },
+    {
+      "id": "y4vh16",
+      "g": 3,
+      "refs": [
+        "f-cn"
+      ],
+      "sentence": "A vontade <b>de voar</b> acompanhava os dois companheiros.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador restritivo do nome",
+        "Complemento direto",
+        "Complemento do adjetivo",
+        "Complemento do nome"
+      ],
+      "correct": "Complemento do nome",
+      "hint": "O infinitivo completa o nome «vontade»: vontade de quê?",
+      "explain": "«De voar» completa o sentido do nome «vontade». É complemento do nome, realizado por uma oração não finita."
+    },
+    {
+      "id": "1bkbcs9",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Bartolomeu desenhou um mecanismo <b>para melhorar o voo</b>.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento do nome",
+        "Modificador da frase"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A expressão indica a finalidade com que o padre desenhou o mecanismo. As finais são associadas ao modificador do grupo verbal.",
+      "explain": "«Para melhorar o voo» exprime o objetivo da ação e funciona como modificador do grupo verbal. É uma subordinada adverbial final não finita."
+    },
+    {
+      "id": "f8haka",
+      "g": 0,
+      "refs": [
+        "f-sujeito"
+      ],
+      "sentence": "<b>Quem conhece Blimunda</b> respeita o seu silêncio.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Complemento oblíquo",
+        "Modificador restritivo do nome",
+        "Sujeito",
+        "Complemento direto"
+      ],
+      "correct": "Sujeito",
+      "hint": "A oração começa por «quem» e não tem antecedente expresso. Testa a substituição por «essa pessoa».",
+      "explain": "«Quem conhece Blimunda» é uma oração subordinada substantiva relativa sem antecedente e desempenha a função de sujeito: «Essa pessoa respeita o seu silêncio»."
+    },
+    {
+      "id": "1a4wtwv",
+      "g": 3,
+      "refs": [
+        "f-cn"
+      ],
+      "sentence": "A construção <b>do convento</b> mobilizou milhares de trabalhadores.",
+      "ask": "Que função sintática desempenha «do convento»?",
+      "options": [
+        "Complemento oblíquo",
+        "Modificador restritivo do nome",
+        "Complemento do nome",
+        "Complemento do adjetivo"
+      ],
+      "correct": "Complemento do nome",
+      "hint": "«Construção» é um nome relacionado com o verbo «construir». O grupo preposicional explicita aquilo que é construído.",
+      "explain": "«Do convento» completa o sentido do nome «construção», especificando o que foi construído. É complemento do nome."
+    },
+    {
+      "id": "no24qi",
+      "g": 2,
+      "refs": [
+        "f-mod-gv"
+      ],
+      "sentence": "Os trabalhadores chegaram <b>ao amanhecer</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento indireto",
+        "Complemento oblíquo",
+        "Modificador do grupo verbal",
+        "Predicativo do sujeito"
+      ],
+      "correct": "Modificador do grupo verbal",
+      "hint": "A expressão indica quando chegaram, mas o verbo «chegaram» não a seleciona obrigatoriamente nesta frase. É informação circunstancial.",
+      "explain": "«Ao amanhecer» acrescenta uma circunstância temporal e não é selecionado pelo verbo. É modificador do grupo verbal."
+    },
+    {
+      "id": "1euhfkm",
+      "g": 3,
+      "refs": [
+        "f-mod-restritivo"
+      ],
+      "sentence": "Os operários <b>da fundição</b> prepararam as peças metálicas.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador apositivo do nome",
+        "Complemento oblíquo",
+        "Complemento do nome",
+        "Modificador restritivo do nome"
+      ],
+      "correct": "Modificador restritivo do nome",
+      "hint": "O grupo preposicional identifica quais são os operários; não completa um nome derivado de verbo nem surge como explicação parentética.",
+      "explain": "«Da fundição» restringe a referência de «operários» — identifica quais. É modificador restritivo do nome."
+    },
+    {
+      "id": "f48ete",
+      "g": 0,
+      "refs": [
+        "f-mod-frase"
+      ],
+      "sentence": "<b>Se o vento abrandar</b>, a passarola poderá levantar voo.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador da frase",
+        "Complemento oblíquo",
+        "Modificador do grupo verbal",
+        "Sujeito"
+      ],
+      "correct": "Modificador da frase",
+      "hint": "A oração estabelece uma condição para a validade da frase inteira, e não completa o sentido de um verbo específico.",
+      "explain": "A subordinada adverbial condicional «Se o vento abrandar» funciona como modificador da frase. A apresentação identifica as condicionais como modificadores da frase."
+    },
+    {
+      "id": "nhqocm",
+      "g": 3,
+      "refs": [
+        "f-mod-apositivo"
+      ],
+      "sentence": "A passarola, <b>que parecia um pássaro enorme</b>, surpreendia quem a via.",
+      "ask": "Que função sintática desempenha a oração destacada?",
+      "options": [
+        "Modificador da frase",
+        "Modificador restritivo do nome",
+        "Modificador apositivo do nome",
+        "Complemento do nome"
+      ],
+      "correct": "Modificador apositivo do nome",
+      "hint": "A oração relativa está entre vírgulas e acrescenta informação sobre um antecedente já identificado.",
+      "explain": "A oração subordinada adjetiva relativa explicativa acrescenta uma informação sobre «A passarola» e funciona como modificador apositivo do nome."
+    },
+    {
+      "id": "nrxfmj",
+      "g": 1,
+      "refs": [
+        "f-obliquo"
+      ],
+      "sentence": "Baltasar confiava <b>em Blimunda</b>.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Modificador do grupo verbal",
+        "Complemento oblíquo",
+        "Complemento direto",
+        "Complemento indireto"
+      ],
+      "correct": "Complemento oblíquo",
+      "hint": "O verbo «confiar» seleciona a preposição «em». Experimenta substituir por «lhe»: «confiava-lhe» não mantém esta construção.",
+      "explain": "«Em Blimunda» é complemento oblíquo, selecionado pelo verbo «confiar». Ao contrário do complemento indireto, não é substituível por «lhe/lhes» nesta construção."
+    },
+    {
+      "id": "18y86wp",
+      "g": 1,
+      "refs": [
+        "f-agente"
+      ],
+      "sentence": "A ordem foi transmitida <b>pelo capataz</b> ao amanhecer.",
+      "ask": "Que função sintática desempenha o constituinte destacado?",
+      "options": [
+        "Complemento agente da passiva",
+        "Modificador do grupo verbal",
+        "Complemento indireto",
+        "Complemento direto"
+      ],
+      "correct": "Complemento agente da passiva",
+      "hint": "Procura a frase ativa equivalente: «O capataz transmitiu a ordem».",
+      "explain": "«Pelo capataz» é o agente da ação na frase passiva. Corresponde ao sujeito da frase ativa e, por isso, é complemento agente da passiva."
+    }
+  ]
+}

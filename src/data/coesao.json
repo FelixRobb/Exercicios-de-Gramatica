@@ -1,0 +1,1845 @@
+{
+  "id": "coesao",
+  "title": "Coesão textual",
+  "desc": "Coesão lexical e gramatical (referencial, interfrásica, frásica e temporal).",
+  "groups": [
+    "Referencial: anáfora e catáfora",
+    "Interfrásica: conectores",
+    "Frásica: concordância",
+    "Temporal",
+    "Lexical: reiteração e substituição",
+    "Vários mecanismos"
+  ],
+  "questions": [
+    {
+      "id": "1o3xobu",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "O padre era um homem prudente, <b>ou seja</b>, nunca falava da máquina em público.",
+      "ask": "Que relação estabelece o conector «ou seja»?",
+      "options": [
+        "Contraste",
+        "Exemplificação",
+        "Causa",
+        "Reformulação"
+      ],
+      "correct": "Reformulação",
+      "hint": "A segunda parte explica, por outras palavras, a primeira.",
+      "explain": "«Ou seja» introduz uma reformulação que explicita o sentido de «prudente»."
+    },
+    {
+      "id": "bcayrd",
+      "g": 5,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "D. João V queria deixar memória. O <b>rei</b> prometeu um convento; o <b>monarca</b> cumpriu a <b>promessa</b>, e <b>ele</b> próprio assistiu à sagração.",
+      "ask": "Seleciona as expressões que retomam «D. João V» por substituição lexical.",
+      "options": [
+        "«monarca»",
+        "«ele»",
+        "«promessa»",
+        "«rei»"
+      ],
+      "correct": [
+        "«rei»",
+        "«monarca»"
+      ],
+      "multi": true,
+      "hint": "A substituição lexical usa palavras com conteúdo próprio; os pronomes são coesão gramatical.",
+      "explain": "«Rei» e «monarca» retomam D. João V com outras palavras (substituição lexical). «Ele» é um pronome (coesão referencial) e «promessa» não designa o rei."
+    },
+    {
+      "id": "1so01h4",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Quando o padre <b>chegou</b>, Blimunda já <b>tinha partido</b>.",
+      "ask": "Que relação temporal se estabelece entre as duas situações?",
+      "options": [
+        "A partida de Blimunda é anterior à chegada do padre",
+        "Não há relação temporal",
+        "As duas situações são simultâneas",
+        "A partida de Blimunda é posterior à chegada do padre"
+      ],
+      "correct": "A partida de Blimunda é anterior à chegada do padre",
+      "hint": "O mais-que-perfeito composto indica uma ação acabada antes de outra passada.",
+      "explain": "«Tinha partido» situa a partida antes de «chegou»: relação de anterioridade, assegurada pela correlação dos tempos verbais."
+    },
+    {
+      "id": "1i9oo20",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Faltavam braços. <b>Assim</b>, o rei mandou recrutar homens em todo o reino.",
+      "ask": "Que relação estabelece o conector «Assim»?",
+      "options": [
+        "Conclusão",
+        "Adição",
+        "Contraste",
+        "Exemplificação"
+      ],
+      "correct": "Conclusão",
+      "hint": "O recrutamento resulta da falta de braços.",
+      "explain": "Aqui «assim» equivale a «por isso»: introduz uma conclusão ou consequência."
+    },
+    {
+      "id": "2ztl9c",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "O padre Bartolomeu fugiu para Espanha. <b>O Voador</b>, como lhe chamavam, morreu em Toledo.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão lexical por substituição",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão lexical por substituição",
+      "hint": "Uma alcunha designa a mesma pessoa.",
+      "explain": "A alcunha «O Voador» tem, no contexto, o mesmo referente que «O padre Bartolomeu»: coesão lexical por substituição."
+    },
+    {
+      "id": "giomch",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Baltasar comprou um <b>burro</b>. O <b>animal</b> carregava a lenha.",
+      "ask": "Em relação a «burro», a palavra «animal» é um",
+      "options": [
+        "holónimo",
+        "sinónimo",
+        "hiperónimo",
+        "hipónimo"
+      ],
+      "correct": "hiperónimo",
+      "hint": "Qual dos dois termos é mais geral?",
+      "explain": "«Animal» tem um significado mais geral que inclui o de «burro»: é hiperónimo (DT: hiperonímia)."
+    },
+    {
+      "id": "1s6z41q",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "",
+      "ask": "Qual das frases apresenta uma falha de coesão temporal?",
+      "options": [
+        "Ontem Baltasar irá a Lisboa.",
+        "Ontem Baltasar foi a Lisboa.",
+        "Amanhã Baltasar irá a Lisboa.",
+        "Hoje Baltasar vai a Lisboa."
+      ],
+      "correct": "Ontem Baltasar irá a Lisboa.",
+      "hint": "Compara o advérbio de tempo com o tempo verbal.",
+      "explain": "«Ontem» situa a ação no passado, mas «irá» está no futuro: os dois não são compatíveis."
+    },
+    {
+      "id": "s22dqq",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "A pedra era tão pesada <b>que</b> foram precisos duzentos bois.",
+      "ask": "Que relação estabelece o conector «tão… que»?",
+      "options": [
+        "Consequência",
+        "Concessão",
+        "Causa",
+        "Finalidade"
+      ],
+      "correct": "Consequência",
+      "hint": "O que resultou do peso da pedra?",
+      "explain": "«Tão… que» introduz a consequência da intensidade expressa («tão pesada»)."
+    },
+    {
+      "id": "1nzurd1",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "O padre desenhou a máquina; <b>depois</b>, Baltasar construiu-a; <b>por fim</b>, Blimunda recolheu as vontades.",
+      "ask": "As expressões destacadas contribuem para a",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão gramatical frásica",
+        "Coesão lexical por substituição",
+        "Coesão gramatical referencial"
+      ],
+      "correct": "Coesão gramatical temporal",
+      "hint": "As expressões ordenam as ações no tempo.",
+      "explain": "«Depois» e «por fim» estabelecem a ordem cronológica das ações: coesão gramatical temporal."
+    },
+    {
+      "id": "1ga01ul",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "O padre e Blimunda estavam ________ com o voo.",
+      "ask": "Que forma do adjetivo assegura a concordância?",
+      "options": [
+        "entusiasmados",
+        "entusiasmada",
+        "entusiasmado",
+        "entusiasmadas"
+      ],
+      "correct": "entusiasmados",
+      "hint": "Dois nomes, um masculino e um feminino.",
+      "explain": "Um predicativo que se refere a nomes de géneros diferentes vai para o masculino plural."
+    },
+    {
+      "id": "46f9mc",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "O padre Bartolomeu guardava o segredo da máquina e só <b>o</b> partilhava com Baltasar e Blimunda.",
+      "ask": "Qual é o antecedente de «o»?",
+      "options": [
+        "«o segredo da máquina»",
+        "«o padre Bartolomeu»",
+        "«a máquina»",
+        "«Baltasar»"
+      ],
+      "correct": "«o segredo da máquina»",
+      "hint": "Pergunta: o que é que o padre partilhava?",
+      "explain": "O padre partilhava o segredo: o pronome «o» retoma «o segredo da máquina»."
+    },
+    {
+      "id": "1c767zl",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Os homens de Mafra <b>trabalhavam</b> de sol a sol.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão gramatical referencial",
+        "Coesão gramatical interfrásica",
+        "Coesão gramatical frásica"
+      ],
+      "correct": "Coesão gramatical frásica",
+      "hint": "Repara na terminação verbal e no sujeito.",
+      "explain": "A forma verbal concorda em pessoa e número com o sujeito («Os homens de Mafra»). A concordância assegura a coesão gramatical frásica."
+    },
+    {
+      "id": "1dktape",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Choveu toda a noite. <b>Por conseguinte</b>, a obra parou.",
+      "ask": "Que relação estabelece o conector «Por conseguinte»?",
+      "options": [
+        "Adição",
+        "Contraste",
+        "Causa",
+        "Conclusão"
+      ],
+      "correct": "Conclusão",
+      "hint": "A segunda frase é o resultado da primeira.",
+      "explain": "«Por conseguinte» introduz uma conclusão ou consequência do que foi dito antes (conectores conclusivos, DT)."
+    },
+    {
+      "id": "xje8hq",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>Enquanto</b> Baltasar dormia, Blimunda olhava as nuvens.",
+      "ask": "Que relação temporal se estabelece?",
+      "options": [
+        "Posterioridade",
+        "Simultaneidade",
+        "Anterioridade",
+        "Causa"
+      ],
+      "correct": "Simultaneidade",
+      "hint": "As duas ações decorrem ao mesmo tempo.",
+      "explain": "«Enquanto» indica que as duas situações ocorrem em simultâneo."
+    },
+    {
+      "id": "gpaouw",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "O povo tinha <b>medo</b> dos autos de fé. Esse <b>receio</b> era justificado.",
+      "ask": "Que relação existe entre «receio» e «medo»?",
+      "options": [
+        "Meronímia",
+        "Antonímia",
+        "Sinonímia",
+        "Hiperonímia"
+      ],
+      "correct": "Sinonímia",
+      "hint": "As duas palavras têm significado equivalente.",
+      "explain": "«Receio» e «medo» são sinónimos; a substituição evita a repetição."
+    },
+    {
+      "id": "5ptn7l",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "O rei <b>não só</b> mandou construir o convento, <b>como também</b> exigiu que fosse o maior.",
+      "ask": "Que relação estabelece o conector «não só… como também»?",
+      "options": [
+        "Adição",
+        "Alternativa",
+        "Contraste",
+        "Conclusão"
+      ],
+      "correct": "Adição",
+      "hint": "As duas ações somam-se.",
+      "explain": "«Não só… como também» é um conector aditivo, com valor de reforço."
+    },
+    {
+      "id": "1aozgnh",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>Antes de</b> partir, o padre queimou os papéis.",
+      "ask": "Em relação à partida, a ação de queimar os papéis é",
+      "options": [
+        "posterior",
+        "simultânea",
+        "anterior",
+        "independente"
+      ],
+      "correct": "anterior",
+      "hint": "Lê «antes de» com atenção.",
+      "explain": "«Antes de partir» situa a queima dos papéis antes da partida."
+    },
+    {
+      "id": "7ifks0",
+      "g": 5,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "",
+      "ask": "Qual dos elementos NÃO contribui para a coesão interfrásica?",
+      "options": [
+        "«lhe»",
+        "«porque»",
+        "«além disso»",
+        "«todavia»"
+      ],
+      "correct": "«lhe»",
+      "hint": "Três dos elementos ligam frases; um é um pronome.",
+      "explain": "«Lhe» é um pronome pessoal: contribui para a coesão referencial. Os outros são conectores."
+    },
+    {
+      "id": "rfft0e",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "O padre escondeu os desenhos na <b>sua</b> arca.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical referencial",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical frásica",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão gramatical referencial",
+      "hint": "O possessivo remete para uma entidade já mencionada.",
+      "explain": "O possessivo «sua» retoma «O padre»: uso anafórico de determinantes, logo coesão gramatical referencial."
+    },
+    {
+      "id": "17pns1a",
+      "g": 5,
+      "refs": [
+        "c-referencial",
+        "c-temporal"
+      ],
+      "sentence": "<b>Depois do almoço</b>, os homens voltaram à obra. <b>Eles</b> estavam exaustos.",
+      "ask": "Os elementos destacados asseguram, respetivamente, a",
+      "options": [
+        "coesão referencial e coesão temporal",
+        "coesão temporal e coesão referencial",
+        "coesão temporal e coesão lexical por reiteração",
+        "coesão frásica e coesão referencial"
+      ],
+      "correct": "coesão temporal e coesão referencial",
+      "hint": "Um elemento situa a ação no tempo; o outro é um pronome.",
+      "explain": "«Depois do almoço» é um grupo preposicional com valor temporal (temporal); «Eles» retoma «os homens» (referencial)."
+    },
+    {
+      "id": "10xc6gh",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Blimunda encontrou o caderno que o padre <b>escondera</b>.",
+      "ask": "Em relação a «encontrou», a ação expressa por «escondera» é",
+      "options": [
+        "simultânea",
+        "anterior",
+        "posterior",
+        "futura"
+      ],
+      "correct": "anterior",
+      "hint": "O pretérito mais-que-perfeito marca um passado anterior a outro passado.",
+      "explain": "«Escondera» (mais-que-perfeito simples) indica que o padre escondeu o caderno antes de Blimunda o encontrar."
+    },
+    {
+      "id": "18ihfyb",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Blimunda não temia a máquina. <b>Pelo contrário</b>, desejava voar.",
+      "ask": "Que relação estabelece o conector «Pelo contrário»?",
+      "options": [
+        "Contraste",
+        "Conclusão",
+        "Causa",
+        "Exemplificação"
+      ],
+      "correct": "Contraste",
+      "hint": "A segunda frase opõe-se à ideia de medo.",
+      "explain": "«Pelo contrário» introduz uma ideia oposta à anterior: contraste."
+    },
+    {
+      "id": "1cuutev",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Os bois não avançavam, <b>porque</b> a estrada estava enlameada.",
+      "ask": "Que relação estabelece o conector «porque»?",
+      "options": [
+        "Concessão",
+        "Finalidade",
+        "Conclusão",
+        "Causa"
+      ],
+      "correct": "Causa",
+      "hint": "Pergunta «porquê?».",
+      "explain": "«Porque» introduz a causa de os bois não avançarem."
+    },
+    {
+      "id": "1khq7l3",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Baltasar disse, naquela noite, que ________ na manhã seguinte.",
+      "ask": "Que forma verbal respeita a correlação temporal?",
+      "options": [
+        "parta",
+        "tenha partido",
+        "partiria",
+        "parte"
+      ],
+      "correct": "partiria",
+      "hint": "Num discurso relatado no passado, o futuro do momento da fala passa a condicional.",
+      "explain": "Com o verbo introdutor no passado («disse») e uma ação posterior, usa-se o condicional: «partiria»."
+    },
+    {
+      "id": "1et76ay",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "<b>Embora</b> estivesse cansado, Baltasar continuou a carregar pedra.",
+      "ask": "Que relação estabelece o conector «Embora»?",
+      "options": [
+        "Concessão",
+        "Causa",
+        "Condição",
+        "Finalidade"
+      ],
+      "correct": "Concessão",
+      "hint": "O cansaço podia impedir a ação, mas não impede.",
+      "explain": "«Embora» introduz uma concessão: um facto que poderia contrariar a ação principal, sem a impedir."
+    },
+    {
+      "id": "1rcbuig",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Chegaram a Mafra ao fim da tarde. <b>Aí</b> encontraram milhares de homens.",
+      "ask": "Qual é o antecedente de «Aí»?",
+      "options": [
+        "«o fim da tarde»",
+        "«milhares de homens»",
+        "«a tarde»",
+        "«Mafra»"
+      ],
+      "correct": "«Mafra»",
+      "hint": "«Aí» é um advérbio de lugar: que lugar foi mencionado?",
+      "explain": "«Aí» retoma «Mafra». Segundo o DT, a anáfora pode ser adverbial; aqui o advérbio não depende da posição de quem fala, mas de uma expressão anterior."
+    },
+    {
+      "id": "fwct9y",
+      "g": 5,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "",
+      "ask": "Seleciona os conectores com valor de contraste.",
+      "options": [
+        "«além disso»",
+        "«portanto»",
+        "«porém»",
+        "«no entanto»",
+        "«por exemplo»",
+        "«contudo»"
+      ],
+      "correct": [
+        "«contudo»",
+        "«porém»",
+        "«no entanto»"
+      ],
+      "multi": true,
+      "hint": "Três conectores opõem ideias; os outros concluem, acrescentam ou exemplificam.",
+      "explain": "«Contudo», «porém» e «no entanto» são contrastivos. «Portanto» é conclusivo, «além disso» aditivo e «por exemplo» exemplificativo."
+    },
+    {
+      "id": "e29blq",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Na feira vendia-se <b>fruta</b>: <b>laranjas</b>, figos e uvas.",
+      "ask": "Em relação a «fruta», a palavra «laranjas» é um",
+      "options": [
+        "hiperónimo",
+        "antónimo",
+        "merónimo",
+        "hipónimo"
+      ],
+      "correct": "hipónimo",
+      "hint": "«Laranja» é um tipo de fruta.",
+      "explain": "O significado de «laranja» está incluído no de «fruta»: é hipónimo."
+    },
+    {
+      "id": "7jha6y",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "A obra custou vidas, dinheiro e anos. <b>Em suma</b>, foi uma obra de sacrifício.",
+      "ask": "Que relação estabelece o conector «Em suma»?",
+      "options": [
+        "Exemplificação",
+        "Conclusão (síntese)",
+        "Causa",
+        "Adição"
+      ],
+      "correct": "Conclusão (síntese)",
+      "hint": "O conector resume o que ficou dito.",
+      "explain": "«Em suma» introduz uma síntese conclusiva do que foi dito antes."
+    },
+    {
+      "id": "1g4q2sz",
+      "g": 5,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>Naquela manhã</b>, Baltasar acordou <b>cedo</b>. <b>Pouco depois</b>, estava <b>na pedreira</b> <b>com os bois</b>.",
+      "ask": "Seleciona as expressões que asseguram a coesão temporal.",
+      "options": [
+        "«com os bois»",
+        "«na pedreira»",
+        "«Naquela manhã»",
+        "«Pouco depois»",
+        "«cedo»"
+      ],
+      "correct": [
+        "«Naquela manhã»",
+        "«cedo»",
+        "«Pouco depois»"
+      ],
+      "multi": true,
+      "hint": "Pergunta «quando?».",
+      "explain": "«Naquela manhã», «cedo» e «Pouco depois» situam e ordenam as ações no tempo. «Na pedreira» é locativo e «com os bois» indica companhia."
+    },
+    {
+      "id": "v9aq03",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Fui eu que ________ a carta ao rei.",
+      "ask": "Que forma verbal assegura a concordância?",
+      "options": [
+        "escrevi",
+        "escrevemos",
+        "escreveram",
+        "escreveste"
+      ],
+      "correct": "escrevi",
+      "hint": "Com «que», o verbo concorda com o antecedente do relativo.",
+      "explain": "O verbo concorda com «eu», antecedente de «que»: «Fui eu que escrevi»."
+    },
+    {
+      "id": "k17ymw",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Chegaram os canteiros, os carpinteiros e os ferreiros. Todos estes <b>operários</b> dormiam em barracas.",
+      "ask": "Em relação a «canteiros», «carpinteiros» e «ferreiros», a palavra «operários» é um",
+      "options": [
+        "antónimo",
+        "hiperónimo",
+        "merónimo",
+        "hipónimo"
+      ],
+      "correct": "hiperónimo",
+      "hint": "«Operários» abrange os três ofícios.",
+      "explain": "«Operários» é o termo geral que inclui os três ofícios: é hiperónimo."
+    },
+    {
+      "id": "1x45d64",
+      "g": 5,
+      "refs": [
+        "c-referencial",
+        "c-interfrasica"
+      ],
+      "sentence": "O padre tinha o mapa e guardava-<b>o</b>; <b>portanto</b>, sabia o caminho.",
+      "ask": "Os elementos destacados asseguram, respetivamente, a",
+      "options": [
+        "coesão interfrásica e coesão referencial",
+        "coesão frásica e coesão interfrásica",
+        "coesão referencial e coesão interfrásica",
+        "coesão referencial e coesão temporal"
+      ],
+      "correct": "coesão referencial e coesão interfrásica",
+      "hint": "Um pronome e um conector.",
+      "explain": "O pronome «o» retoma «o mapa» (referencial); «portanto» é um conector conclusivo (interfrásica)."
+    },
+    {
+      "id": "135037g",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "",
+      "ask": "Qual das frases apresenta uma falha de coesão frásica?",
+      "options": [
+        "Os frades chegaram ao convento.",
+        "Os frades tinham chegado ao convento.",
+        "O frade chegou ao convento.",
+        "Os frade chegou ao convento."
+      ],
+      "correct": "Os frade chegou ao convento.",
+      "hint": "Verifica a concordância entre determinante, nome e verbo.",
+      "explain": "Em «Os frade chegou», o determinante está no plural e o nome e o verbo no singular: falta concordância."
+    },
+    {
+      "id": "1bdjjow",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "<b>Não obstante</b> as dificuldades, a obra avançou.",
+      "ask": "Que relação estabelece o conector «Não obstante»?",
+      "options": [
+        "Causa",
+        "Adição",
+        "Consequência",
+        "Concessão"
+      ],
+      "correct": "Concessão",
+      "hint": "As dificuldades não impediram o avanço.",
+      "explain": "«Não obstante» (DT: conector contra-argumentativo) introduz aqui um obstáculo que não impede a ação: valor concessivo."
+    },
+    {
+      "id": "3vufwa",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "O <b>convento</b> tinha centenas de <b>celas</b>.",
+      "ask": "Em relação a «convento», a palavra «celas» é um",
+      "options": [
+        "merónimo",
+        "holónimo",
+        "sinónimo",
+        "hiperónimo"
+      ],
+      "correct": "merónimo",
+      "hint": "As celas são partes do convento.",
+      "explain": "«Celas» designa partes constituintes do convento: é merónimo."
+    },
+    {
+      "id": "1hhi2pr",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "As cartas do rei chegaram, mas ninguém ________ leu.",
+      "ask": "Que pronome assegura a concordância com o antecedente?",
+      "options": [
+        "os",
+        "o",
+        "a",
+        "as"
+      ],
+      "correct": "as",
+      "hint": "O pronome retoma «As cartas».",
+      "explain": "O pronome concorda em género e número com o antecedente «As cartas»: «as»."
+    },
+    {
+      "id": "lq32x3",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Em 1711, o rei fez a promessa. Seis anos depois, começaram as obras. Em 1730, a basílica foi sagrada.",
+      "ask": "Que expressões asseguram a coesão temporal deste excerto?",
+      "options": [
+        "«o rei», «as obras» e «a basílica»",
+        "«fez», «o rei» e «a basílica»",
+        "«a promessa», «as obras» e «a basílica»",
+        "«Em 1711», «Seis anos depois» e «Em 1730»"
+      ],
+      "correct": "«Em 1711», «Seis anos depois» e «Em 1730»",
+      "hint": "Procura as expressões que situam os acontecimentos no tempo.",
+      "explain": "As datas e «Seis anos depois» situam e ordenam os acontecimentos: coesão gramatical temporal."
+    },
+    {
+      "id": "1vmlfgu",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Os trabalhadores dormiam ao relento. <b>Isso</b> revoltava Baltasar.",
+      "ask": "Qual é o antecedente de «Isso»?",
+      "options": [
+        "toda a frase anterior",
+        "«relento»",
+        "«Baltasar»",
+        "«Os trabalhadores»"
+      ],
+      "correct": "toda a frase anterior",
+      "hint": "Um demonstrativo neutro pode retomar uma situação inteira.",
+      "explain": "«Isso» resume a situação descrita na frase anterior («os trabalhadores dormiam ao relento»)."
+    },
+    {
+      "id": "r6ct0d",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Se o padre tivesse dinheiro, ________ a máquina mais cedo.",
+      "ask": "Que forma verbal respeita a correlação temporal?",
+      "options": [
+        "terminará",
+        "termina",
+        "terminou",
+        "terminaria"
+      ],
+      "correct": "terminaria",
+      "hint": "Com «se» + imperfeito do conjuntivo, a oração principal vai para o condicional.",
+      "explain": "Uma condição hipotética («tivesse») pede o condicional na subordinante: «terminaria»."
+    },
+    {
+      "id": "5o2lte",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Blimunda jejuava <b>para que</b> pudesse ver por dentro das pessoas.",
+      "ask": "Que relação estabelece o conector «para que»?",
+      "options": [
+        "Causa",
+        "Consequência",
+        "Condição",
+        "Finalidade"
+      ],
+      "correct": "Finalidade",
+      "hint": "Pergunta «com que objetivo?».",
+      "explain": "«Para que» introduz a finalidade do jejum."
+    },
+    {
+      "id": "4o72lv",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Dizem que Blimunda é feiticeira, mas ela não <b>o</b> é.",
+      "ask": "O pronome «o» retoma",
+      "options": [
+        "«Dizem»",
+        "«feiticeira»",
+        "«Blimunda»",
+        "«ela»"
+      ],
+      "correct": "«feiticeira»",
+      "hint": "O que é que Blimunda não é?",
+      "explain": "O pronome invariável «o» retoma o predicativo «feiticeira»: «ela não é feiticeira»."
+    },
+    {
+      "id": "oow3ir",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "<b>Isto</b> era o que o padre temia: que a Inquisição descobrisse a máquina.",
+      "ask": "A que se refere «Isto»?",
+      "options": [
+        "a algo exterior ao texto (deixis)",
+        "«a Inquisição» (anáfora)",
+        "«que a Inquisição descobrisse a máquina» (catáfora)",
+        "«o padre» (anáfora)"
+      ],
+      "correct": "«que a Inquisição descobrisse a máquina» (catáfora)",
+      "hint": "O conteúdo de «Isto» só é revelado depois dos dois pontos.",
+      "explain": "«Isto» antecipa a oração que se segue aos dois pontos. Como o pronome surge antes do que refere, trata-se de uma catáfora."
+    },
+    {
+      "id": "13km8o6",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "<b>Se</b> o vento ajudar, a passarola poderá voar.",
+      "ask": "Que relação estabelece o conector «Se»?",
+      "options": [
+        "Condição",
+        "Concessão",
+        "Causa",
+        "Finalidade"
+      ],
+      "correct": "Condição",
+      "hint": "O voo depende de algo que pode ou não acontecer.",
+      "explain": "«Se» introduz a condição de que depende o voo."
+    },
+    {
+      "id": "1e7vgmx",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "A máquina estava pronta; <b>contudo</b>, faltava o éter.",
+      "ask": "Que relação estabelece o conector «contudo»?",
+      "options": [
+        "Exemplificação",
+        "Adição",
+        "Conclusão",
+        "Contraste"
+      ],
+      "correct": "Contraste",
+      "hint": "A segunda frase contraria a expectativa criada pela primeira.",
+      "explain": "«Contudo» é um conector contrastivo ou contra-argumentativo (DT): opõe a falta do éter à máquina pronta."
+    },
+    {
+      "id": "10h1nsy",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Blimunda fechou os olhos. Os <b>seus</b> poderes só funcionavam em jejum.",
+      "ask": "Qual é o antecedente de «seus»?",
+      "options": [
+        "«os olhos»",
+        "«poderes»",
+        "«Blimunda»",
+        "«jejum»"
+      ],
+      "correct": "«Blimunda»",
+      "hint": "De quem são os poderes?",
+      "explain": "O possessivo «seus» retoma «Blimunda»: são os poderes de Blimunda."
+    },
+    {
+      "id": "1gnydc5",
+      "g": 4,
+      "refs": [
+        "c-reiteracao"
+      ],
+      "sentence": "O convento crescia todos os dias. O <b>convento</b> era a obsessão do rei.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão lexical por reiteração",
+        "Coesão lexical por substituição",
+        "Coesão gramatical frásica",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão lexical por reiteração",
+      "hint": "A mesma palavra aparece duas vezes.",
+      "explain": "A repetição do mesmo item lexical («convento») é coesão lexical por reiteração."
+    },
+    {
+      "id": "1lhfwmw",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Baltasar trabalhava na <b>máquina</b> todos os dias. O <b>engenho</b> ganhava forma.",
+      "ask": "A palavra «engenho» retoma «máquina» por",
+      "options": [
+        "sinonímia",
+        "antonímia",
+        "meronímia",
+        "reiteração"
+      ],
+      "correct": "sinonímia",
+      "hint": "Neste contexto, as duas palavras têm sentido equivalente.",
+      "explain": "«Engenho» é usado como sinónimo de «máquina»: coesão lexical por substituição (sinonímia)."
+    },
+    {
+      "id": "1kcpz3d",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Baltasar tinha força e coragem; ________, era o homem certo para a obra.",
+      "ask": "Que conector preenche corretamente o espaço?",
+      "options": [
+        "por exemplo",
+        "embora",
+        "portanto",
+        "contudo"
+      ],
+      "correct": "portanto",
+      "hint": "A segunda parte é uma conclusão tirada da primeira.",
+      "explain": "«Portanto» é conclusivo: das qualidades de Baltasar conclui-se que era o homem certo."
+    },
+    {
+      "id": "mok2r6",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "O padre confiava em Baltasar. <b>Todavia</b>, não lhe revelou tudo.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical frásica",
+        "Coesão gramatical referencial",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão gramatical interfrásica",
+      "hint": "É um elemento invariável que liga duas frases.",
+      "explain": "«Todavia» é um conector que liga duas frases, estabelecendo contraste: coesão gramatical interfrásica."
+    },
+    {
+      "id": "1bjs46j",
+      "g": 4,
+      "refs": [
+        "c-reiteracao"
+      ],
+      "sentence": "A pedra vinha de longe. <b>Pedra</b> sobre <b>pedra</b>, a basílica erguia-se.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão lexical por substituição",
+        "Coesão gramatical frásica",
+        "Coesão gramatical temporal",
+        "Coesão lexical por reiteração"
+      ],
+      "correct": "Coesão lexical por reiteração",
+      "hint": "Não há nenhuma palavra nova a referir a pedra.",
+      "explain": "A repetição de «pedra» é reiteração: simples repetição de um item lexical."
+    },
+    {
+      "id": "zz1juh",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>Há três dias</b> que Baltasar não dorme.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical frásica",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical temporal",
+        "Coesão gramatical referencial"
+      ],
+      "correct": "Coesão gramatical temporal",
+      "hint": "A expressão localiza a situação no tempo.",
+      "explain": "A expressão com valor temporal mede a duração da situação até ao presente: coesão gramatical temporal."
+    },
+    {
+      "id": "4ildp9",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Não partas agora, <b>pois</b> a estrada está alagada.",
+      "ask": "Que relação estabelece o conector «pois»?",
+      "options": [
+        "Conclusão",
+        "Condição",
+        "Explicação (causa)",
+        "Contraste"
+      ],
+      "correct": "Explicação (causa)",
+      "hint": "A segunda oração justifica o pedido.",
+      "explain": "Depois do verbo, «pois» introduz a justificação do que se diz antes: valor explicativo ou causal."
+    },
+    {
+      "id": "mcgg33",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Havia vários ofícios na obra, <b>por exemplo</b>, canteiros, carpinteiros e ferreiros.",
+      "ask": "Que relação estabelece o conector «por exemplo»?",
+      "options": [
+        "Conclusão",
+        "Adição",
+        "Exemplificação",
+        "Reformulação"
+      ],
+      "correct": "Exemplificação",
+      "hint": "O que vem a seguir concretiza uma ideia geral.",
+      "explain": "«Por exemplo» introduz casos concretos de «vários ofícios»."
+    },
+    {
+      "id": "1ym08wl",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "",
+      "ask": "Segundo o Programa de Português, qual destas relações NÃO é um processo de substituição lexical?",
+      "options": [
+        "Sinonímia",
+        "Antonímia",
+        "Holonímia",
+        "Hiperonímia"
+      ],
+      "correct": "Antonímia",
+      "hint": "A substituição faz-se por sinónimos, hiperónimos, hipónimos, holónimos, merónimos ou termos com o mesmo referente.",
+      "explain": "Um antónimo tem significado oposto; não retoma o mesmo referente. As outras relações constam da lista dos processos de substituição."
+    },
+    {
+      "id": "1p3t3jh",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Uma <b>ave</b> pousou na janela. Era uma <b>andorinha</b>.",
+      "ask": "Em relação a «ave», a palavra «andorinha» é um",
+      "options": [
+        "hiperónimo",
+        "hipónimo",
+        "sinónimo",
+        "holónimo"
+      ],
+      "correct": "hipónimo",
+      "hint": "A andorinha é um tipo de ave.",
+      "explain": "«Andorinha» tem um significado mais específico, incluído no de «ave»: é hipónimo."
+    },
+    {
+      "id": "1d3zbfv",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "",
+      "ask": "Qual das frases apresenta uma falha de coesão frásica?",
+      "options": [
+        "Os sinos da basílica tocou durante horas.",
+        "Os sinos da basílica tocaram durante horas.",
+        "O sino da basílica tocou durante horas.",
+        "Os sinos tocaram na basílica durante horas."
+      ],
+      "correct": "Os sinos da basílica tocou durante horas.",
+      "hint": "O núcleo do sujeito é «sinos» e não «basílica».",
+      "explain": "O verbo deve concordar com «Os sinos» (plural): «tocaram»."
+    },
+    {
+      "id": "esvrj5",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Domenico Scarlatti chegou a Lisboa. O <b>músico italiano</b> deslumbrou a corte.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical frásica",
+        "Coesão lexical por reiteração",
+        "Coesão lexical por substituição",
+        "Coesão gramatical temporal"
+      ],
+      "correct": "Coesão lexical por substituição",
+      "hint": "A expressão nova designa a mesma pessoa.",
+      "explain": "«O músico italiano» substitui «Domenico Scarlatti» por um termo com o mesmo referente: coesão lexical por substituição."
+    },
+    {
+      "id": "gco9pk",
+      "g": 5,
+      "refs": [
+        "c-coesao"
+      ],
+      "sentence": "",
+      "ask": "Segundo o Dicionário Terminológico, o que distingue a coesão da coerência textual?",
+      "options": [
+        "A coesão diz respeito apenas à pontuação",
+        "A coesão é exclusivamente intratextual e não depende das estratégias interpretativas do leitor",
+        "A coesão só existe em textos literários",
+        "A coesão depende da enciclopédia e da memória cultural do leitor"
+      ],
+      "correct": "A coesão é exclusivamente intratextual e não depende das estratégias interpretativas do leitor",
+      "hint": "Uma das duas depende da cooperação do leitor; a outra não.",
+      "explain": "O DT afirma que a coesão «é exclusivamente de âmbito intratextual e não depende da capacidade e das estratégias interpretativas do leitor/receptor»."
+    },
+    {
+      "id": "1ch76v9",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Quando a obra ________ concluída, o rei fará uma grande festa.",
+      "ask": "Que forma verbal respeita a correlação temporal?",
+      "options": [
+        "esteve",
+        "estivera",
+        "estiver",
+        "estava"
+      ],
+      "correct": "estiver",
+      "hint": "A oração principal está no futuro.",
+      "explain": "Com o futuro na principal («fará»), a temporal com «quando» usa o futuro do conjuntivo: «estiver»."
+    },
+    {
+      "id": "jh6n46",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "O padre receava a <b>Inquisição</b>. O <b>Santo Ofício</b> perseguia quem ousasse desafiar a Igreja.",
+      "ask": "Que relação existe entre «o Santo Ofício» e «a Inquisição»?",
+      "options": [
+        "Sinonímia (expressões com o mesmo referente)",
+        "Holonímia",
+        "Antonímia",
+        "Hiperonímia"
+      ],
+      "correct": "Sinonímia (expressões com o mesmo referente)",
+      "hint": "As duas expressões designam a mesma instituição.",
+      "explain": "«Santo Ofício» e «Inquisição» designam a mesma entidade: substituição por sinonímia."
+    },
+    {
+      "id": "1agbpt4",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "D. João V queria um convento. O <b>monarca</b> não olhava a despesas.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão lexical por substituição",
+        "Coesão gramatical interfrásica",
+        "Coesão gramatical frásica",
+        "Coesão lexical por reiteração"
+      ],
+      "correct": "Coesão lexical por substituição",
+      "hint": "Uma palavra diferente designa a mesma pessoa.",
+      "explain": "«O monarca» retoma «D. João V» com outra palavra que, no contexto, tem o mesmo referente: coesão lexical por substituição."
+    },
+    {
+      "id": "eocz1o",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Baltasar chegou à oficina ao amanhecer. <b>Ele</b> trazia as ferramentas às costas.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical referencial",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical interfrásica",
+        "Coesão gramatical frásica"
+      ],
+      "correct": "Coesão gramatical referencial",
+      "hint": "O pronome não tem sentido próprio: vai buscá-lo a uma expressão anterior.",
+      "explain": "«Ele» retoma «Baltasar» (anáfora pronominal). O uso anafórico de pronomes assegura a coesão gramatical referencial."
+    },
+    {
+      "id": "xdj8fg",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Baltasar e Blimunda ________ juntos para Mafra.",
+      "ask": "Que forma verbal assegura a concordância?",
+      "options": [
+        "partiram",
+        "partimos",
+        "partiu",
+        "partiste"
+      ],
+      "correct": "partiram",
+      "hint": "O sujeito é composto.",
+      "explain": "Sujeito composto de 3.ª pessoa leva o verbo para a 3.ª pessoa do plural: «partiram»."
+    },
+    {
+      "id": "xgthl",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "Lisboa acordou cedo. A <b>capital</b> preparava-se para o auto de fé.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão gramatical frásica",
+        "Coesão lexical por substituição",
+        "Coesão lexical por reiteração"
+      ],
+      "correct": "Coesão lexical por substituição",
+      "hint": "«A capital» e «Lisboa» designam o mesmo lugar.",
+      "explain": "«A capital» retoma «Lisboa» com outra expressão que tem o mesmo referente: coesão lexical por substituição."
+    },
+    {
+      "id": "19wi0nq",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Vossa Majestade ________ razão, disse o arquiteto.",
+      "ask": "Que forma verbal assegura a concordância?",
+      "options": [
+        "tens",
+        "têm",
+        "temos",
+        "tem"
+      ],
+      "correct": "tem",
+      "hint": "As formas de tratamento levam o verbo para a 3.ª pessoa.",
+      "explain": "«Vossa Majestade» designa o interlocutor, mas leva o verbo para a 3.ª pessoa do singular: «tem»."
+    },
+    {
+      "id": "rxyymh",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Os bois puxavam a pedra; um deles caiu e <b>os outros</b> pararam.",
+      "ask": "Na expressão «os outros», o determinante e o pronome indefinido asseguram a coesão",
+      "options": [
+        "Coesão gramatical interfrásica",
+        "Coesão gramatical referencial",
+        "Coesão gramatical temporal",
+        "Coesão lexical por reiteração"
+      ],
+      "correct": "Coesão gramatical referencial",
+      "hint": "«Os outros» só se interpreta se soubermos de que grupo se fala.",
+      "explain": "«Os outros» remete para o conjunto «Os bois», menos o que caiu. A interpretação depende do antecedente: coesão gramatical referencial."
+    },
+    {
+      "id": "tliupm",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Blimunda olhou para o padre e disse-<b>lhe</b> que vira as vontades.",
+      "ask": "Qual é o antecedente de «lhe»?",
+      "options": [
+        "«Blimunda»",
+        "«as vontades»",
+        "«o padre»",
+        "«que vira as vontades»"
+      ],
+      "correct": "«o padre»",
+      "hint": "A quem disse Blimunda?",
+      "explain": "Blimunda disse ao padre: «lhe» retoma «o padre»."
+    },
+    {
+      "id": "1rxmzzx",
+      "g": 5,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Blimunda recolheu duas mil vontades. <b>Depois</b>, guardou-<b>as</b> numa esfera, <b>que</b> entregou ao padre. <b>Este</b> agradeceu-<b>lhe</b> <b>imediatamente</b>.",
+      "ask": "Seleciona os elementos que asseguram a coesão gramatical referencial.",
+      "options": [
+        "«que»",
+        "«lhe»",
+        "«Depois»",
+        "«Este»",
+        "«imediatamente»",
+        "«as»"
+      ],
+      "correct": [
+        "«as»",
+        "«que»",
+        "«Este»",
+        "«lhe»"
+      ],
+      "multi": true,
+      "hint": "Procura pronomes que retomam algo dito antes.",
+      "explain": "«As» (as vontades), «que» (a esfera), «Este» (o padre) e «lhe» (Blimunda) retomam antecedentes. «Depois» e «imediatamente» têm valor temporal."
+    },
+    {
+      "id": "1nvt507",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>No dia seguinte</b>, os homens voltaram à pedreira.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical referencial",
+        "Coesão gramatical frásica",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical temporal"
+      ],
+      "correct": "Coesão gramatical temporal",
+      "hint": "A expressão situa a ação em relação a outro momento do texto.",
+      "explain": "O grupo preposicional com valor temporal ordena os acontecimentos: coesão gramatical temporal."
+    },
+    {
+      "id": "vg9aor",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "<b>Ou</b> partiam nessa noite, <b>ou</b> seriam presos pela Inquisição.",
+      "ask": "Que relação estabelece o conector «ou… ou»?",
+      "options": [
+        "Consequência",
+        "Adição",
+        "Alternativa",
+        "Concessão"
+      ],
+      "correct": "Alternativa",
+      "hint": "Só uma das hipóteses se pode realizar.",
+      "explain": "«Ou… ou» apresenta duas possibilidades que se excluem: alternativa."
+    },
+    {
+      "id": "tosl40",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "Era necessário que todos ________ ao amanhecer.",
+      "ask": "Que forma verbal respeita a correlação temporal?",
+      "options": [
+        "cheguem",
+        "chegassem",
+        "chegarão",
+        "chegam"
+      ],
+      "correct": "chegassem",
+      "hint": "O verbo principal está no pretérito imperfeito.",
+      "explain": "Com «Era necessário que» (passado), usa-se o imperfeito do conjuntivo: «chegassem»."
+    },
+    {
+      "id": "nka4se",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Mais de mil homens ________ na construção.",
+      "ask": "Que forma verbal assegura a concordância?",
+      "options": [
+        "morreste",
+        "morremos",
+        "morreu",
+        "morreram"
+      ],
+      "correct": "morreram",
+      "hint": "O núcleo do sujeito é «homens».",
+      "explain": "Com «mais de mil homens», o verbo concorda com o nome no plural: «morreram»."
+    },
+    {
+      "id": "1vzmygu",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Scarlatti tocou uma sonata no cravo. O padre lembrar-se-ia <b>dela</b> durante anos.",
+      "ask": "Qual é o antecedente de «dela»?",
+      "options": [
+        "«O padre»",
+        "«o cravo»",
+        "«Scarlatti»",
+        "«uma sonata»"
+      ],
+      "correct": "«uma sonata»",
+      "hint": "«Dela» é feminino singular.",
+      "explain": "Só «uma sonata» é feminino singular entre os nomes anteriores: «dela» retoma a sonata."
+    },
+    {
+      "id": "1xepoqb",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "O <b>telhado</b> ruiu e toda a <b>casa</b> ficou exposta à chuva.",
+      "ask": "Em relação a «telhado», a palavra «casa» é um",
+      "options": [
+        "holónimo",
+        "merónimo",
+        "hipónimo",
+        "hiperónimo"
+      ],
+      "correct": "holónimo",
+      "hint": "A casa é o todo de que o telhado faz parte.",
+      "explain": "«Casa» designa o todo de que «telhado» é parte: é holónimo (DT: holonímia)."
+    },
+    {
+      "id": "1urw1xt",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "Os sinos tocaram; <b>de facto</b>, a festa já começara.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical frásica",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical interfrásica",
+        "Coesão gramatical referencial"
+      ],
+      "correct": "Coesão gramatical interfrásica",
+      "hint": "Num exame nacional (IAVE, 2021), «de facto» foi classificado com este mecanismo.",
+      "explain": "«De facto» é um conector que liga os dois enunciados, confirmando o primeiro: coesão gramatical interfrásica."
+    },
+    {
+      "id": "6xeelv",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Baltasar e o padre discutiam: <b>este</b> queria voar; <b>aquele</b>, ficar em terra.",
+      "ask": "«este» e «aquele» retomam, respetivamente,",
+      "options": [
+        "«o padre» e «Baltasar»",
+        "«Baltasar» e «o padre»",
+        "«Baltasar» e «Baltasar»",
+        "«o padre» e «o padre»"
+      ],
+      "correct": "«o padre» e «Baltasar»",
+      "hint": "«Este» aponta para o mais próximo no texto; «aquele», para o mais afastado.",
+      "explain": "Em pares deste tipo, «este» retoma o elemento mencionado em último lugar («o padre») e «aquele» o primeiro («Baltasar»)."
+    },
+    {
+      "id": "2ulbl6",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "O rei prometeu um convento aos frades. <b>Essa</b> promessa mudaria Mafra para sempre.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão gramatical referencial",
+        "Coesão gramatical frásica",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão gramatical referencial",
+      "hint": "O demonstrativo indica que a promessa já foi referida antes.",
+      "explain": "O determinante demonstrativo «essa» liga «promessa» à situação descrita na frase anterior. O uso anafórico de determinantes assegura a coesão gramatical referencial."
+    },
+    {
+      "id": "1tzlar4",
+      "g": 5,
+      "refs": [
+        "c-interfrasica",
+        "c-substituicao"
+      ],
+      "sentence": "O rei visitou a obra. O <b>soberano</b> ficou satisfeito; <b>porém</b>, exigiu mais pressa.",
+      "ask": "Os elementos destacados asseguram, respetivamente, a",
+      "options": [
+        "coesão lexical por substituição e coesão temporal",
+        "coesão lexical por substituição e coesão interfrásica",
+        "coesão frásica e coesão interfrásica",
+        "coesão lexical por reiteração e coesão interfrásica"
+      ],
+      "correct": "coesão lexical por substituição e coesão interfrásica",
+      "hint": "«Soberano» é outra palavra para «rei».",
+      "explain": "«Soberano» retoma «rei» com outra palavra (substituição); «porém» é um conector contrastivo (interfrásica)."
+    },
+    {
+      "id": "qpk076",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "Blimunda e Baltasar estavam <b>cansados</b>.",
+      "ask": "A forma «cansados» mostra",
+      "options": [
+        "coesão lexical por reiteração",
+        "coesão gramatical temporal",
+        "coesão gramatical referencial, porque retoma o sujeito",
+        "coesão gramatical frásica, pela concordância em género e número com o sujeito"
+      ],
+      "correct": "coesão gramatical frásica, pela concordância em género e número com o sujeito",
+      "hint": "O adjetivo não retoma nada; apenas se ajusta ao sujeito.",
+      "explain": "O predicativo concorda em género (masculino) e número (plural) com o sujeito composto: coesão frásica."
+    },
+    {
+      "id": "m8salb",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "As pedras <b>pesadas</b> chegavam de Pêro Pinheiro.",
+      "ask": "O elemento destacado contribui para a…",
+      "options": [
+        "Coesão gramatical referencial",
+        "Coesão lexical por substituição",
+        "Coesão gramatical frásica",
+        "Coesão gramatical interfrásica"
+      ],
+      "correct": "Coesão gramatical frásica",
+      "hint": "O adjetivo está no feminino plural. Porquê?",
+      "explain": "O adjetivo concorda em género e número com o nome «pedras»: coesão gramatical frásica."
+    },
+    {
+      "id": "f3v6sa",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "No relato: «O rei chegou a Mafra. <b>Ali</b> mandou erguer o convento.»",
+      "ask": "Neste contexto, «Ali» é",
+      "options": [
+        "anafórico: retoma «Mafra»",
+        "deítico: depende do lugar de quem fala",
+        "catafórico: antecipa «o convento»",
+        "um conector interfrásico"
+      ],
+      "correct": "anafórico: retoma «Mafra»",
+      "hint": "O narrador não está em Mafra; o lugar foi nomeado na frase anterior.",
+      "explain": "«Ali» identifica Mafra por relação com uma expressão anterior do texto, e não pela posição do locutor: é anafórico."
+    },
+    {
+      "id": "pjvvgs",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "O músico, <b>cujas</b> sonatas encantavam o padre, tocava cravo.",
+      "ask": "A quem pertencem as sonatas referidas por «cujas»?",
+      "options": [
+        "a ninguém referido no texto",
+        "a «O músico»",
+        "ao «cravo»",
+        "a «o padre»"
+      ],
+      "correct": "a «O músico»",
+      "hint": "«Cujo/cuja» liga o possuidor (antes) ao possuído (depois).",
+      "explain": "O relativo «cujas» retoma «O músico» (o possuidor) e concorda com «sonatas» (o possuído): as sonatas são do músico."
+    },
+    {
+      "id": "1yvw2nb",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Visitaram o convento, <b>o qual</b> ainda estava em obras.",
+      "ask": "Qual é o antecedente de «o qual»?",
+      "options": [
+        "o sujeito de «Visitaram»",
+        "toda a oração anterior",
+        "«obras»",
+        "«o convento»"
+      ],
+      "correct": "«o convento»",
+      "hint": "«O qual» concorda em género e número com o antecedente.",
+      "explain": "O pronome relativo «o qual» retoma «o convento»."
+    },
+    {
+      "id": "1h3n5i5",
+      "g": 4,
+      "refs": [
+        "c-substituicao"
+      ],
+      "sentence": "A <b>passarola</b> estava pronta. As <b>asas</b> brilhavam ao sol.",
+      "ask": "Em relação a «passarola», a palavra «asas» é um",
+      "options": [
+        "hipónimo",
+        "holónimo",
+        "merónimo",
+        "sinónimo"
+      ],
+      "correct": "merónimo",
+      "hint": "As asas são uma parte da passarola.",
+      "explain": "«Asas» designa uma parte constituinte do todo «passarola»: é merónimo (DT: meronímia)."
+    },
+    {
+      "id": "12aluix",
+      "g": 5,
+      "refs": [
+        "c-frasica",
+        "c-reiteracao"
+      ],
+      "sentence": "Os operários <b>chegaram</b> cansados. Os <b>operários</b> dormiram logo.",
+      "ask": "Os elementos destacados asseguram, respetivamente, a",
+      "options": [
+        "coesão referencial e coesão lexical por reiteração",
+        "coesão temporal e coesão referencial",
+        "coesão frásica e coesão lexical por substituição",
+        "coesão frásica e coesão lexical por reiteração"
+      ],
+      "correct": "coesão frásica e coesão lexical por reiteração",
+      "hint": "Observa a terminação do verbo e a repetição do nome.",
+      "explain": "«Chegaram» concorda com o sujeito (frásica); «operários» é repetido (reiteração)."
+    },
+    {
+      "id": "1ijpara",
+      "g": 5,
+      "refs": [
+        "c-referencial",
+        "c-interfrasica"
+      ],
+      "sentence": "Baltasar pegou na pedra, <b>mas</b> <b>ela</b> era pesada demais.",
+      "ask": "Os elementos destacados asseguram, respetivamente, a",
+      "options": [
+        "coesão frásica e coesão referencial",
+        "coesão referencial e coesão interfrásica",
+        "coesão interfrásica e coesão referencial",
+        "coesão interfrásica e coesão lexical por substituição"
+      ],
+      "correct": "coesão interfrásica e coesão referencial",
+      "hint": "Um elemento liga orações; o outro retoma um nome.",
+      "explain": "«Mas» é um conector (interfrásica); «ela» retoma «a pedra» (referencial)."
+    },
+    {
+      "id": "18a6ex3",
+      "g": 5,
+      "refs": [
+        "c-coesao"
+      ],
+      "sentence": "",
+      "ask": "Segundo o Dicionário Terminológico, a coesão textual designa",
+      "options": [
+        "os mecanismos linguísticos que, na linearidade do texto, instituem a continuidade do sentido",
+        "o conjunto de figuras retóricas de um texto",
+        "a compatibilidade entre o texto e o conhecimento do mundo do leitor",
+        "a adequação do texto à situação de comunicação"
+      ],
+      "correct": "os mecanismos linguísticos que, na linearidade do texto, instituem a continuidade do sentido",
+      "hint": "O DT fala em «linearidade do texto» e «continuidade do sentido».",
+      "explain": "DT: «Termo que designa os mecanismos linguísticos que na linearidade do texto instituem a continuidade do sentido entre os diversos elementos da estrutura de superfície textual.»"
+    },
+    {
+      "id": "1rb3b09",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Quando <b>a</b> viu pela primeira vez, Baltasar nunca mais esqueceu Blimunda.",
+      "ask": "Que relação estabelece o pronome «a» com «Blimunda»?",
+      "options": [
+        "Catáfora: o pronome surge antes da expressão a que se refere",
+        "Anáfora: o pronome retoma uma expressão anterior",
+        "Deixis: o pronome depende da situação de enunciação",
+        "Reiteração: o pronome repete a mesma palavra"
+      ],
+      "correct": "Catáfora: o pronome surge antes da expressão a que se refere",
+      "hint": "Repara na ordem: o pronome aparece antes ou depois do nome?",
+      "explain": "O pronome «a» antecipa «Blimunda», que só surge depois. Segundo o DT, na catáfora a expressão que dá sentido surge ulteriormente na linearidade do texto."
+    },
+    {
+      "id": "1km10w9",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "O trabalho era duro. <b>Além disso</b>, a comida escasseava.",
+      "ask": "Que relação estabelece o conector «Além disso»?",
+      "options": [
+        "Contraste",
+        "Conclusão",
+        "Causa",
+        "Adição"
+      ],
+      "correct": "Adição",
+      "hint": "O conector acrescenta mais uma informação no mesmo sentido.",
+      "explain": "«Além disso» é um conector aditivo (DT): acrescenta um novo argumento ao anterior."
+    },
+    {
+      "id": "qucpoc",
+      "g": 4,
+      "refs": [
+        "c-reiteracao"
+      ],
+      "sentence": "Ao longo de um parágrafo, o nome «Blimunda» surge em três frases seguidas.",
+      "ask": "Este recurso contribui para a",
+      "options": [
+        "Coesão gramatical temporal",
+        "Coesão lexical por reiteração",
+        "Coesão gramatical interfrásica",
+        "Coesão lexical por substituição"
+      ],
+      "correct": "Coesão lexical por reiteração",
+      "hint": "Pensa no que acontece à palavra: muda ou mantém-se?",
+      "explain": "Repetir o mesmo nome assegura a coesão lexical por reiteração."
+    },
+    {
+      "id": "mzevlv",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "A passarola, <b>que</b> o padre desenhara em segredo, estava quase pronta.",
+      "ask": "Qual é o antecedente de «que»?",
+      "options": [
+        "«segredo»",
+        "«o padre»",
+        "«A passarola»",
+        "«pronta»"
+      ],
+      "correct": "«A passarola»",
+      "hint": "O pronome relativo retoma o nome imediatamente anterior à oração.",
+      "explain": "O pronome relativo «que» retoma «A passarola»: o padre desenhara a passarola em segredo."
+    },
+    {
+      "id": "1t94qwm",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "O trabalho era perigoso. ________, os homens não paravam.",
+      "ask": "Que conector preenche corretamente o espaço?",
+      "options": [
+        "No entanto",
+        "Por isso",
+        "Por exemplo",
+        "Ou seja"
+      ],
+      "correct": "No entanto",
+      "hint": "O perigo seria uma razão para parar.",
+      "explain": "A relação é de contraste: apesar do perigo, não paravam. «No entanto» é o único conector contrastivo."
+    },
+    {
+      "id": "1u3orug",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Sete-Sóis perdeu a mão esquerda na guerra. Desde então, usava um gancho no lugar <b>dela</b>.",
+      "ask": "Qual é o antecedente de «dela»?",
+      "options": [
+        "«a mão esquerda»",
+        "«um gancho»",
+        "«Sete-Sóis»",
+        "«a guerra»"
+      ],
+      "correct": "«a mão esquerda»",
+      "hint": "Dois nomes femininos antecedem o pronome; usa o sentido para escolher.",
+      "explain": "O gancho ocupa o lugar da mão: «dela» retoma «a mão esquerda». O género sozinho não basta, porque «a guerra» também é feminino."
+    },
+    {
+      "id": "z3qpfi",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Os operários pediram mais pão. O capataz deu-<b>lhes</b> apenas metade.",
+      "ask": "Qual é o antecedente de «lhes»?",
+      "options": [
+        "«metade»",
+        "«O capataz»",
+        "«mais pão»",
+        "«Os operários»"
+      ],
+      "correct": "«Os operários»",
+      "hint": "«Lhes» é complemento indireto: a quem deu o capataz?",
+      "explain": "O capataz deu pão aos operários: «lhes» retoma «Os operários»."
+    },
+    {
+      "id": "jqf6b9",
+      "g": 1,
+      "refs": [
+        "c-interfrasica"
+      ],
+      "sentence": "<b>Uma vez que</b> a Inquisição o vigiava, o padre fugiu.",
+      "ask": "Que relação estabelece o conector «Uma vez que»?",
+      "options": [
+        "Concessão",
+        "Finalidade",
+        "Causa",
+        "Condição"
+      ],
+      "correct": "Causa",
+      "hint": "Porque fugiu o padre?",
+      "explain": "«Uma vez que» tem valor causal: equivale a «visto que» ou «porque»."
+    },
+    {
+      "id": "1bpyadz",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Baltasar carregou as pedras e, ao fim do dia, descansou junto ao muro.",
+      "ask": "Como se designa o mecanismo que permite interpretar o sujeito de «descansou»?",
+      "options": [
+        "reiteração",
+        "um conector",
+        "elipse (anáfora zero)",
+        "catáfora"
+      ],
+      "correct": "elipse (anáfora zero)",
+      "hint": "Nada foi escrito no lugar do sujeito, mas sabemos quem descansou.",
+      "explain": "O sujeito («Baltasar») é omitido e recuperado pelo contexto anterior: é uma elipse, também chamada anáfora zero, um mecanismo de coesão referencial."
+    },
+    {
+      "id": "l5sq3h",
+      "g": 3,
+      "refs": [
+        "c-temporal"
+      ],
+      "sentence": "<b>Logo que</b> o sol nasceu, a passarola subiu.",
+      "ask": "Que relação temporal se estabelece?",
+      "options": [
+        "A subida é imediatamente posterior ao nascer do sol",
+        "A subida é a causa do nascer do sol",
+        "As duas situações são simultâneas e prolongadas",
+        "A subida é anterior ao nascer do sol"
+      ],
+      "correct": "A subida é imediatamente posterior ao nascer do sol",
+      "hint": "«Logo que» = «assim que».",
+      "explain": "«Logo que» marca posterioridade imediata: a passarola subiu assim que o sol nasceu."
+    },
+    {
+      "id": "use3xz",
+      "g": 2,
+      "refs": [
+        "c-frasica"
+      ],
+      "sentence": "",
+      "ask": "Qual das frases apresenta uma falha de coesão frásica?",
+      "options": [
+        "As obras do convento foram concluídas em 1730.",
+        "A obra do convento foram concluída em 1730.",
+        "A basílica do convento foi sagrada em 1730.",
+        "A obra do convento foi concluída em 1730."
+      ],
+      "correct": "A obra do convento foram concluída em 1730.",
+      "hint": "Identifica o núcleo do sujeito.",
+      "explain": "O núcleo do sujeito é «A obra» (singular); «foram concluída» não concorda com ele."
+    },
+    {
+      "id": "ppr67q",
+      "g": 0,
+      "refs": [
+        "c-referencial"
+      ],
+      "sentence": "Blimunda e Baltasar subiram para a máquina. <b>Esta</b> começou a elevar-se.",
+      "ask": "Qual é o antecedente de «Esta»?",
+      "options": [
+        "«Blimunda»",
+        "«Baltasar»",
+        "«a máquina»",
+        "«Blimunda e Baltasar»"
+      ],
+      "correct": "«a máquina»",
+      "hint": "«Este/esta» retoma, em regra, o elemento mais próximo; e é feminino singular.",
+      "explain": "«Esta» retoma o referente mais próximo com o mesmo género e número: «a máquina»."
+    }
+  ]
+}

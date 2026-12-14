@@ -1,0 +1,1227 @@
+{
+  "id": "atos",
+  "title": "Atos ilocutórios",
+  "desc": "Assertivos, diretivos, compromissivos, expressivos e declarativos; atos diretos e indiretos.",
+  "groups": [
+    "Assertivos",
+    "Diretivos",
+    "Compromissivos",
+    "Expressivos",
+    "Declarativos",
+    "Casos indiretos",
+    "Distinguir forma e força",
+    "Casos complexos"
+  ],
+  "questions": [
+    {
+      "id": "6r85x8",
+      "g": 7,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "Um funcionário diz a um visitante, estando autorizado a permitir a entrada:",
+      "sentence": "«Pode entrar.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O enunciado concede autorização ao interlocutor para agir.",
+      "explain": "O locutor autoriza o visitante a entrar; trata-se de um ato diretivo (concessão de permissão), não de um declarativo institucional."
+    },
+    {
+      "id": "4v0vj3",
+      "g": 7,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "O juiz, no exercício das suas funções, profere a fórmula prevista no final do julgamento:",
+      "sentence": "«Condeno o arguido nos termos da lei.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Expressivo",
+        "Diretivo",
+        "Assertivo",
+        "Declarativo"
+      ],
+      "correct": "Declarativo",
+      "hint": "A fórmula, proferida por autoridade competente, produz uma consequência institucional.",
+      "explain": "A sentença altera o estatuto jurídico do arguido; ato declarativo."
+    },
+    {
+      "id": "7y9roe-b",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Na pausa para o café, um funcionário sem qualquer cargo de chefia diz, a rir, aos colegas:",
+      "sentence": "«Declaro-vos oficialmente despedidos.»",
+      "ask": "Este enunciado realiza um ato declarativo?",
+      "options": [
+        "Sim: o verbo «declarar» basta para o tornar declarativo",
+        "Não: o locutor não tem autoridade para mudar a situação dos colegas",
+        "Sim: os colegas ficam despedidos",
+        "Não: é um ato compromissivo"
+      ],
+      "correct": "Não: o locutor não tem autoridade para mudar a situação dos colegas",
+      "hint": "Um ato declarativo exige autoridade e um quadro institucional adequado.",
+      "explain": "Sem autoridade para despedir, o funcionário não altera o estatuto dos colegas. A fórmula, por si só, não realiza um ato declarativo válido."
+    },
+    {
+      "id": "tfwt0x",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Blimunda conversa com o padre sobre a manhã na oficina:",
+      "sentence": "«Vi o Baltasar entrar antes do nascer do sol.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Diretivo",
+        "Assertivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "O locutor relata uma observação passada.",
+      "explain": "Relatar algo que o locutor apresenta como verdadeiro é um ato assertivo."
+    },
+    {
+      "id": "f5t6oy",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Depois de terminarem a tarefa, o trabalhador dirige-se ao colega:",
+      "sentence": "«Agradeço-te por me teres ajudado.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Diretivo",
+        "Assertivo",
+        "Expressivo",
+        "Declarativo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O verbo explicita uma reação de gratidão.",
+      "explain": "Agradecer é manifestar reconhecimento; ato expressivo."
+    },
+    {
+      "id": "9oatsn",
+      "g": 7,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Um jornalista escreve numa notícia, sem qualquer poder institucional:",
+      "sentence": "«O parlamento aprovou a proposta.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Expressivo",
+        "Assertivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "A frase relata um acontecimento; não é a fórmula que produz a aprovação.",
+      "explain": "O jornalista informa sobre uma decisão já tomada; ato assertivo."
+    },
+    {
+      "id": "1fcjphc",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O guarda responde ao pedido de proteção.",
+      "sentence": "«Juro que não abandonarei o meu posto.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Expressivo",
+        "Diretivo",
+        "Compromissivo",
+        "Declarativo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O juramento vincula o locutor a uma conduta futura.",
+      "explain": "O locutor compromete-se a manter-se no posto; ato compromissivo."
+    },
+    {
+      "id": "1hf8ky5",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "O capataz responde a uma acusação.",
+      "sentence": "«Nego que tenha recebido instruções do rei.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Compromissivo",
+        "Expressivo",
+        "Assertivo",
+        "Declarativo"
+      ],
+      "correct": "Assertivo",
+      "hint": "Negar uma proposição é assumir uma posição sobre a sua verdade.",
+      "explain": "A negação é um ato assertivo: o locutor afirma que a proposição não é verdadeira."
+    },
+    {
+      "id": "14s5ca1",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "Um nobre entrega uma carta ao mensageiro, que lhe diz:",
+      "sentence": "«Farei chegar a tua mensagem ao rei.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo",
+        "Diretivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor assume uma ação futura como sua responsabilidade.",
+      "explain": "O enunciado compromete o locutor a transmitir a mensagem."
+    },
+    {
+      "id": "1ml57vj",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Numa cerimónia religiosa, o celebrante autorizado profere a fórmula adequada.",
+      "sentence": "«Eu vos declaro unidos em matrimónio.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Declarativo",
+        "Compromissivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "A fórmula produz uma alteração de estatuto no quadro institucional apropriado.",
+      "explain": "No contexto e por autoridade competente, o enunciado realiza o ato de casar; declarativo."
+    },
+    {
+      "id": "14153hw",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Durante a aula, uma aluna comenta o desenho da passarola:",
+      "sentence": "«É provável que a máquina consiga voar.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Diretivo",
+        "Assertivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "A modalidade de probabilidade não elimina a apresentação de uma hipótese.",
+      "explain": "A locutora apresenta uma avaliação sobre a probabilidade de uma proposição; ato assertivo."
+    },
+    {
+      "id": "kosqy6",
+      "g": 6,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "O trabalhador diz ao colega, que acaba de o ajudar:",
+      "sentence": "«És um verdadeiro amigo.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Diretivo",
+        "Compromissivo",
+        "Expressivo",
+        "Assertivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O enunciado manifesta uma avaliação afetiva e reconhecimento.",
+      "explain": "No contexto, exprime apreço pelo colega; ato expressivo."
+    },
+    {
+      "id": "1dirtjb",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O funcionário pergunta ao colega, que está a bloquear a passagem:",
+      "sentence": "«Não consegues dar um passo para o lado?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Expressivo",
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo"
+      ],
+      "correct": "Diretivo",
+      "hint": "Não se trata de avaliar a capacidade física do interlocutor.",
+      "explain": "A pergunta funciona como pedido para se afastar; ato diretivo indireto."
+    },
+    {
+      "id": "rrpg2j",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Na taberna, alguém diz que a obra parou. Um trabalhador intervém:",
+      "sentence": "«Não é verdade que a obra tenha sido suspensa.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Expressivo",
+        "Compromissivo",
+        "Diretivo",
+        "Assertivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "O locutor toma posição sobre a verdade de uma afirmação.",
+      "explain": "A negação de uma proposição é um ato assertivo."
+    },
+    {
+      "id": "1nxdp1g",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O aprendiz está atrasado com a tarefa. O mestre diz-lhe:",
+      "sentence": "«Podes contar comigo; amanhã ajudo-te.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Diretivo",
+        "Assertivo",
+        "Compromissivo",
+        "Expressivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor anuncia uma ação futura da sua responsabilidade.",
+      "explain": "O locutor compromete-se a ajudar; ato compromissivo."
+    },
+    {
+      "id": "9sdnvn",
+      "g": 6,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O professor pergunta a um aluno que está a interromper constantemente:",
+      "sentence": "«Queres deixar os teus colegas falar?»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Assertivo",
+        "Expressivo",
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A pergunta não procura necessariamente conhecer a vontade do aluno.",
+      "explain": "O professor pretende que o aluno pare de interromper; é um diretivo indireto."
+    },
+    {
+      "id": "be855y",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Um visitante encontra o rei e dirige-se-lhe com respeito.",
+      "sentence": "«Muito obrigado pela vossa atenção.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Expressivo",
+        "Declarativo",
+        "Diretivo",
+        "Compromissivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta gratidão.",
+      "explain": "Agradecer é um ato expressivo."
+    },
+    {
+      "id": "8fsnxn",
+      "g": 7,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Um funcionário, ao entregar um documento, diz ao destinatário:",
+      "sentence": "«Aqui tem o documento que pediu.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Expressivo",
+        "Diretivo",
+        "Assertivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "O locutor informa que está a entregar o documento; não há necessariamente uma promessa ou pedido.",
+      "explain": "O enunciado apresenta como verdadeiro o facto de o documento estar a ser entregue; ato assertivo."
+    },
+    {
+      "id": "nhl0j6",
+      "g": 1,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O arquiteto está a desenhar e vira-se para o ajudante:",
+      "sentence": "«Podes trazer-me o esquadro?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A forma interrogativa não significa que o locutor procure apenas informação.",
+      "explain": "No contexto, a pergunta funciona como pedido para trazer o esquadro: ato diretivo indireto."
+    },
+    {
+      "id": "1sqblrs",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "O mensageiro ainda não chegou. O padre comenta:",
+      "sentence": "«Acredito que o mensageiro se perdeu no caminho.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo",
+        "Assertivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "O verbo «acreditar» introduz uma crença sobre uma situação.",
+      "explain": "O locutor apresenta uma crença como descrição do que considera provável; ato assertivo."
+    },
+    {
+      "id": "1481ovh",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O rei propõe uma nova data para a entrega da planta. O arquiteto responde:",
+      "sentence": "«Aceito rever a planta até sexta-feira.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Expressivo",
+        "Assertivo",
+        "Compromissivo",
+        "Declarativo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor assume a realização de uma ação.",
+      "explain": "A aceitação envolve o compromisso de rever a planta; ato compromissivo."
+    },
+    {
+      "id": "38rh2d",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "O padre fala com o secretário do rei:",
+      "sentence": "«Diga-me a que horas começa a reunião.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Assertivo",
+        "Compromissivo",
+        "Expressivo",
+        "Declarativo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O locutor pede ao interlocutor que forneça uma informação.",
+      "explain": "O pedido de informação é um ato diretivo."
+    },
+    {
+      "id": "122b4yo",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Numa cerimónia oficial, a pessoa com autoridade competente profere a fórmula prevista.",
+      "sentence": "«Declaro aberta a sessão.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Expressivo",
+        "Diretivo",
+        "Assertivo",
+        "Compromissivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "O enunciado altera o estado institucional da situação, desde que seja proferido por quem tem autoridade.",
+      "explain": "No quadro institucional adequado, a declaração abre efetivamente a sessão; ato declarativo."
+    },
+    {
+      "id": "j6s5l1",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Afinal, a ferramenta não tinha sido roubada pelo colega. O trabalhador diz-lhe:",
+      "sentence": "«Peço desculpa por te ter acusado.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo",
+        "Expressivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta arrependimento e procura reparar a relação.",
+      "explain": "O pedido de desculpa é um ato expressivo."
+    },
+    {
+      "id": "t2opmm",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Num tribunal, o juiz profere a decisão no exercício das suas funções.",
+      "sentence": "«Declaro o réu absolvido.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Declarativo",
+        "Diretivo",
+        "Assertivo",
+        "Compromissivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "A declaração produz uma alteração institucional, não apenas uma descrição.",
+      "explain": "Proferida pela autoridade competente, a fórmula absolve juridicamente o réu; ato declarativo."
+    },
+    {
+      "id": "31emk",
+      "g": 7,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "O diretor pergunta a que horas começou a reunião de ontem. Um funcionário que esteve presente responde:",
+      "sentence": "«Prometo que a reunião começou às nove.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Diretivo",
+        "Declarativo",
+        "Compromissivo",
+        "Expressivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "Não basta encontrar o verbo «prometo»: analisa o conteúdo e a intenção efetiva.",
+      "explain": "O locutor apresenta uma informação sobre o passado como verdadeira; não assume uma ação futura. O ato é assertivo."
+    },
+    {
+      "id": "16k4z6",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "O mestre vai mostrar como se monta a peça e diz aos aprendizes:",
+      "sentence": "«Aproximem-se da bancada.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Expressivo",
+        "Declarativo",
+        "Assertivo",
+        "Diretivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O locutor procura levar os interlocutores a realizar uma ação.",
+      "explain": "É uma ordem/instrução dirigida aos interlocutores: ato diretivo."
+    },
+    {
+      "id": "1y6dai5",
+      "g": 7,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "Um amigo diz, ao ver o outro hesitar antes de atravessar uma sala escura:",
+      "sentence": "«Eu vou contigo.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo",
+        "Assertivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor assume uma ação futura em benefício do interlocutor.",
+      "explain": "O locutor compromete-se a acompanhar o amigo; ato compromissivo."
+    },
+    {
+      "id": "cv46sn",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "Um aluno está a conversar durante a explicação; o professor olha para ele e diz:",
+      "sentence": "«Talvez queiras ouvir o que estou a explicar.»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Diretivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo",
+        "Assertivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A forma parece expressar uma possibilidade, mas a situação sugere uma intenção diferente.",
+      "explain": "O professor pretende que o aluno pare de conversar e preste atenção; é um diretivo indireto."
+    },
+    {
+      "id": "1hahhaf",
+      "g": 6,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "No relatório da noite, o guarda descreve o estado do armazém:",
+      "sentence": "«A porta está aberta.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Declarativo",
+        "Assertivo",
+        "Expressivo",
+        "Diretivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "Considera a intenção literal e o contexto: não há pedido implícito.",
+      "explain": "O locutor limita-se a afirmar um estado de coisas; ato assertivo."
+    },
+    {
+      "id": "jxr68e",
+      "g": 7,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O diretor lembra o funcionário de que o prazo termina amanhã. O funcionário responde:",
+      "sentence": "«Afirmo que amanhã entregarei o relatório.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Declarativo",
+        "Assertivo",
+        "Expressivo",
+        "Compromissivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "A presença de «afirmo» não resolve a classificação; considera o compromisso futuro assumido.",
+      "explain": "O enunciado compromete o locutor com a entrega futura do relatório; a força predominante é compromissiva."
+    },
+    {
+      "id": "jq1vbn",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "Um visitante não encontra a saída e fala com o guarda.",
+      "sentence": "«Sabe indicar-me por onde devo sair?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Assertivo",
+        "Declarativo",
+        "Compromissivo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "Embora tenha forma de pergunta, considera a finalidade prática do enunciado.",
+      "explain": "O visitante pretende obter uma indicação; é um pedido de informação, logo um ato diretivo."
+    },
+    {
+      "id": "143qlz5",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Numa reunião, a presidente, com poderes para o fazer, encerra os trabalhos.",
+      "sentence": "«Declaro encerrada a reunião.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo",
+        "Assertivo",
+        "Diretivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "O enunciado realiza a ação institucional que nomeia.",
+      "explain": "A presidente encerra efetivamente a reunião por meio do enunciado; ato declarativo."
+    },
+    {
+      "id": "fnj6no",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Blimunda vê Baltasar terminar a asa da passarola e diz-lhe:",
+      "sentence": "«Admiro a tua coragem e a tua persistência.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Declarativo",
+        "Assertivo",
+        "Diretivo",
+        "Expressivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta uma atitude ou sentimento perante alguém.",
+      "explain": "O enunciado expressa admiração; ato expressivo."
+    },
+    {
+      "id": "1flcv6i",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "Antes de partir para a obra, Baltasar diz a Blimunda:",
+      "sentence": "«Prometo regressar antes do anoitecer.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Declarativo",
+        "Assertivo",
+        "Compromissivo",
+        "Expressivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor compromete-se a realizar uma ação futura.",
+      "explain": "A promessa compromete o locutor com uma ação futura: ato compromissivo."
+    },
+    {
+      "id": "t2wsvu",
+      "g": 6,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "O professor não sabe quem resolveu o problema e pergunta à turma:",
+      "sentence": "«Quem descobriu a solução?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Assertivo",
+        "Compromissivo",
+        "Declarativo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O locutor procura obter informação dos interlocutores.",
+      "explain": "A pergunta solicita uma resposta; é um ato diretivo, embora não seja uma ordem."
+    },
+    {
+      "id": "1kyyq6m",
+      "g": 7,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O arquiteto diz ao rei, depois de receber uma ordem:",
+      "sentence": "«Farei como ordenais.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo",
+        "Expressivo",
+        "Assertivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor compromete-se a cumprir uma ação futura.",
+      "explain": "O arquiteto assume o compromisso de obedecer; ato compromissivo."
+    },
+    {
+      "id": "1eztrqn",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "Está frio na sala; a janela está aberta e o interlocutor pode fechá-la.",
+      "sentence": "«Está aqui uma corrente de ar...»",
+      "ask": "Qual é o ato ilocutório que o locutor provavelmente pretende realizar?",
+      "options": [
+        "Diretivo",
+        "Declarativo",
+        "Compromissivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O enunciado não tem forma de ordem, mas o contexto permite inferir um pedido.",
+      "explain": "Literalmente, o locutor constata uma corrente de ar; contextualmente, pede que a janela seja fechada. É um ato diretivo indireto."
+    },
+    {
+      "id": "1jrm4mi",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Perante o rei, o arquiteto fala sobre o atraso da obra:",
+      "sentence": "«Lamento profundamente o atraso da obra.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Declarativo",
+        "Expressivo",
+        "Compromissivo",
+        "Diretivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta um sentimento perante uma situação.",
+      "explain": "O enunciado exprime pesar; ato expressivo."
+    },
+    {
+      "id": "34k0km",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "Duas pessoas conversam em voz baixa sobre um segredo. Um colega está junto à porta aberta, com as mãos livres. Uma delas diz-lhe:",
+      "sentence": "«A porta está aberta.»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Expressivo",
+        "Assertivo",
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A frase é assertiva na forma, mas o contexto pode convertê-la num pedido.",
+      "explain": "O locutor pretende que o interlocutor feche a porta; o ato primário é diretivo, indireto."
+    },
+    {
+      "id": "h7f595",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "No funeral de um conhecido, o padre aproxima-se da viúva e diz:",
+      "sentence": "«Apresento as minhas condolências à família.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Diretivo",
+        "Declarativo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "A expressão convencional manifesta pesar e solidariedade.",
+      "explain": "As condolências são um ato expressivo."
+    },
+    {
+      "id": "1ukc3nr",
+      "g": 6,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O colega queixa-se de que não terá tempo para montar a peça. Um trabalhador diz-lhe:",
+      "sentence": "«Amanhã trato eu da montagem.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo",
+        "Expressivo",
+        "Assertivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor assume a responsabilidade por uma ação futura.",
+      "explain": "O enunciado compromete o locutor com a montagem; ato compromissivo."
+    },
+    {
+      "id": "17klqhv",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Numa reunião, alguém afirma que a planta tem apenas duas entradas. O arquiteto intervém:",
+      "sentence": "«Garanto-vos que a planta tem quatro entradas.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Diretivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo"
+      ],
+      "correct": "Assertivo",
+      "hint": "Apesar de «garanto» poder sugerir compromisso, observa se o locutor se compromete com uma ação futura ou sustenta a verdade de uma informação.",
+      "explain": "O conteúdo é apresentado como verdadeiro; neste contexto, a função é assertiva, não uma promessa de ação futura."
+    },
+    {
+      "id": "wikqcw",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O diretor diz ao funcionário que está a sair sem entregar o relatório:",
+      "sentence": "«Ainda estou à espera do relatório.»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A frase declara uma situação, mas pode procurar provocar uma ação do interlocutor.",
+      "explain": "O diretor pretende que o funcionário entregue o relatório; diretivo indireto."
+    },
+    {
+      "id": "otf064",
+      "g": 0,
+      "refs": [
+        "a-assertivo"
+      ],
+      "context": "Numa conferência, o historiador diz:",
+      "sentence": "«A construção do convento começou em 1717.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo",
+        "Expressivo",
+        "Assertivo"
+      ],
+      "correct": "Assertivo",
+      "hint": "O locutor apresenta uma proposição como verdadeira.",
+      "explain": "O locutor afirma um facto que considera verdadeiro: ato assertivo."
+    },
+    {
+      "id": "fl6v5v",
+      "g": 7,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O arquiteto já atrasou duas vezes a entrega. O rei, em tom severo, diz-lhe:",
+      "sentence": "«Espero que a planta esteja pronta amanhã.»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Expressivo",
+        "Compromissivo",
+        "Assertivo",
+        "Diretivo",
+        "Declarativo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A forma é declarativa, mas pode funcionar como exigência.",
+      "explain": "O rei pretende que o arquiteto entregue a planta; o ato primário é diretivo indireto."
+    },
+    {
+      "id": "1th8t0",
+      "g": 7,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Um colega diz com ironia a outro que acabou de partir uma ferramenta:",
+      "sentence": "«Que belo trabalho!»",
+      "ask": "Qual é o ato ilocutório predominante no contexto?",
+      "options": [
+        "Assertivo",
+        "Diretivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo"
+      ],
+      "correct": "Expressivo",
+      "hint": "A ironia altera a avaliação literal; identifica a atitude efetivamente manifestada.",
+      "explain": "No contexto irónico, o locutor manifesta reprovação ou crítica, um valor expressivo. A interpretação depende da entoação e do contexto."
+    },
+    {
+      "id": "mzcc9i",
+      "g": 4,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "Um árbitro autorizado, durante uma competição, toma a decisão oficial.",
+      "sentence": "«Declaro terminada a prova.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Assertivo",
+        "Diretivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "A decisão altera oficialmente o estado da competição.",
+      "explain": "A declaração encerra oficialmente a prova; ato declarativo."
+    },
+    {
+      "id": "yjy8x0",
+      "g": 7,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Um professor diz ao aluno, que acabou de obter uma excelente nota:",
+      "sentence": "«Parabéns pelo resultado!»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Declarativo",
+        "Diretivo",
+        "Compromissivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta uma reação positiva perante o sucesso do outro.",
+      "explain": "Dar os parabéns é um ato expressivo."
+    },
+    {
+      "id": "1xbwr0r",
+      "g": 7,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "Um funcionário diz ao colega, que está a sair com a pasta errada:",
+      "sentence": "«Essa não é a tua pasta.»",
+      "ask": "Qual é o ato ilocutório mais provável no contexto?",
+      "options": [
+        "Compromissivo",
+        "Declarativo",
+        "Expressivo",
+        "Diretivo",
+        "Assertivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A informação pode ter a intenção de impedir que o interlocutor leve a pasta.",
+      "explain": "O locutor pretende que o colega não leve aquela pasta e corrija a ação; diretivo indireto."
+    },
+    {
+      "id": "1vhjd51",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O capataz pergunta quem pode começar mais cedo no dia seguinte. Um trabalhador responde:",
+      "sentence": "«Amanhã às seis estarei na pedreira, sem falta.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Diretivo",
+        "Compromissivo",
+        "Assertivo",
+        "Declarativo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor fala de uma ação futura sua.",
+      "explain": "O trabalhador vincula-se a uma conduta futura (estar na pedreira às seis): ato compromissivo."
+    },
+    {
+      "id": "1xua6y0",
+      "g": 1,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "O capataz fala a um trabalhador que está junto à porta.",
+      "sentence": "«Não se importa de fechar a porta?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Diretivo",
+        "Compromissivo",
+        "Declarativo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A pergunta sobre disponibilidade funciona como pedido.",
+      "explain": "O locutor pretende que o interlocutor feche a porta; ato diretivo indireto."
+    },
+    {
+      "id": "18ubs74",
+      "g": 7,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "O presidente de uma associação, com autoridade prevista nos estatutos, comunica a decisão final de uma votação.",
+      "sentence": "«Fica aprovada a proposta.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Assertivo",
+        "Expressivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "Verifica se o enunciado apenas relata uma votação ou se formaliza o resultado.",
+      "explain": "No quadro institucional e com autoridade, a fórmula oficializa a aprovação; ato declarativo."
+    },
+    {
+      "id": "fzg6os",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "No início da aula, o professor diz à turma:",
+      "sentence": "«Leiam o segundo parágrafo em silêncio.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Declarativo",
+        "Diretivo",
+        "Assertivo",
+        "Expressivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O imperativo procura orientar a ação do interlocutor.",
+      "explain": "É uma instrução dirigida aos alunos: ato diretivo."
+    },
+    {
+      "id": "lgnoi2",
+      "g": 7,
+      "refs": [
+        "a-declarativo"
+      ],
+      "context": "O diretor, com competência formal, realiza o ato oficial de nomeação:",
+      "sentence": "«Nomeio-te responsável pelo projeto.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Expressivo",
+        "Declarativo",
+        "Assertivo",
+        "Diretivo"
+      ],
+      "correct": "Declarativo",
+      "hint": "A nomeação altera formalmente o estatuto do destinatário.",
+      "explain": "No contexto institucional adequado e por autoridade competente, o enunciado realiza a nomeação; ato declarativo."
+    },
+    {
+      "id": "1t5yk95",
+      "g": 2,
+      "refs": [
+        "a-compromissivo"
+      ],
+      "context": "O rei pede ao mensageiro que leve uma carta a Roma. O mensageiro responde:",
+      "sentence": "«Comprometo-me a entregar a carta pessoalmente.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Diretivo",
+        "Compromissivo",
+        "Assertivo",
+        "Declarativo",
+        "Expressivo"
+      ],
+      "correct": "Compromissivo",
+      "hint": "O locutor assume explicitamente uma obrigação futura.",
+      "explain": "«Comprometo-me» explicita a assunção de uma obrigação: ato compromissivo."
+    },
+    {
+      "id": "ic7kqn",
+      "g": 3,
+      "refs": [
+        "a-expressivo"
+      ],
+      "context": "Baltasar regressa ao fim de meses de ausência. Blimunda diz-lhe:",
+      "sentence": "«Que alegria saber que regressaste!»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Compromissivo",
+        "Declarativo",
+        "Expressivo",
+        "Assertivo",
+        "Diretivo"
+      ],
+      "correct": "Expressivo",
+      "hint": "O locutor manifesta uma emoção ou reação pessoal.",
+      "explain": "O enunciado exprime alegria; ato expressivo."
+    },
+    {
+      "id": "1gyk91",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "Um trabalhador carrega uma viga e o colega está parado à frente dele:",
+      "sentence": "«Importas-te de sair da frente?»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Expressivo",
+        "Assertivo",
+        "Diretivo",
+        "Declarativo",
+        "Compromissivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A pergunta é usada para levar o interlocutor a agir.",
+      "explain": "O objetivo é que o colega desobstrua a passagem; ato diretivo."
+    },
+    {
+      "id": "6of0ru",
+      "g": 1,
+      "refs": [
+        "a-diretivo"
+      ],
+      "context": "O rei dirige-se ao conselheiro.",
+      "sentence": "«Peço-lhe que aguarde no corredor.»",
+      "ask": "Qual é o ato ilocutório predominante?",
+      "options": [
+        "Assertivo",
+        "Diretivo",
+        "Expressivo",
+        "Compromissivo",
+        "Declarativo"
+      ],
+      "correct": "Diretivo",
+      "hint": "O verbo performativo explicita a intenção do locutor.",
+      "explain": "«Peço-lhe» realiza explicitamente um pedido: ato diretivo."
+    },
+    {
+      "id": "99usw4",
+      "g": 5,
+      "refs": [
+        "a-diretivo",
+        "a-indireto"
+      ],
+      "context": "A mãe vê que já é muito tarde e que as crianças continuam a brincar.",
+      "sentence": "«Já passa da meia-noite.»",
+      "ask": "Qual é o ato ilocutório que pode ser inferido no contexto?",
+      "options": [
+        "Expressivo",
+        "Assertivo",
+        "Declarativo",
+        "Compromissivo",
+        "Diretivo"
+      ],
+      "correct": "Diretivo",
+      "hint": "A informação temporal serve para levar os interlocutores a terminar uma atividade.",
+      "explain": "O enunciado pode funcionar como ordem/pedido para irem dormir; ato diretivo indireto."
+    }
+  ]
+}

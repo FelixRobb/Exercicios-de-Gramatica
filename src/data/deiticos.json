@@ -1,0 +1,1144 @@
+{
+  "id": "deiticos",
+  "title": "Deíticos",
+  "desc": "Deixis pessoal, espacial e temporal. Atenção ao centro de referência e aos usos não deíticos.",
+  "groups": [
+    "Deixis pessoal",
+    "Deixis espacial",
+    "Deixis temporal",
+    "Frases com vários deíticos"
+  ],
+  "questions": [
+    {
+      "id": "1a8vas3",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Amanhã</b> partirei para Lisboa», anunciou o mensageiro.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "O referente temporal é calculado a partir do momento em que se fala.",
+      "explain": "«Amanhã» designa o dia seguinte ao da enunciação."
+    },
+    {
+      "id": "1cpmiwn",
+      "g": 3,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Põe isso aí e traz-me aquele martelo que está lá fora», pediu o mestre.",
+      "ask": "Seleciona os deíticos espaciais.",
+      "options": [
+        "«isso»",
+        "«aí»",
+        "«me»",
+        "«aquele»",
+        "«lá fora»",
+        "«martelo»"
+      ],
+      "correct": [
+        "«isso»",
+        "«aí»",
+        "«aquele»",
+        "«lá fora»"
+      ],
+      "multi": true,
+      "hint": "Demonstrativos e advérbios de lugar organizam o espaço a partir do locutor.",
+      "explain": "«Isso» e «aí» (perto do interlocutor), «aquele» e «lá fora» (longe de ambos) são deíticos espaciais. «Me» é deítico pessoal."
+    },
+    {
+      "id": "sx2mko",
+      "g": 2,
+      "refs": [
+        "d-anafora"
+      ],
+      "sentence": "«<b>Na véspera</b>, o rei visitara a obra», lê-se num relato histórico.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Não é deítico neste contexto",
+      "hint": "A expressão pode depender do dia de um acontecimento narrado, e não do momento em que o narrador fala.",
+      "explain": "«Na véspera» é relativa ao momento da visita referido no relato; sem ancoragem no presente da enunciação, não é deítico."
+    },
+    {
+      "id": "1uecxb6",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Vossa Majestade</b> verá <b>hoje</b> a obra», disse o arquiteto ao rei.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "temporal e pessoal",
+        "espacial e temporal",
+        "pessoal e temporal",
+        "pessoal e espacial"
+      ],
+      "correct": "pessoal e temporal",
+      "hint": "A forma de tratamento designa o interlocutor, ainda que o verbo esteja na 3.ª pessoa.",
+      "explain": "«Vossa Majestade» identifica o rei como interlocutor (pessoal); «hoje» é o dia da enunciação (temporal)."
+    },
+    {
+      "id": "2zoit9",
+      "g": 3,
+      "refs": [
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Esta</b> pedra chegou <b>ontem</b>», explicou o capataz.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "espacial e espacial",
+        "pessoal e temporal",
+        "espacial e temporal",
+        "temporal e temporal"
+      ],
+      "correct": "espacial e temporal",
+      "hint": "O demonstrativo aponta para um objeto próximo; o advérbio situa o acontecimento antes do dia da fala.",
+      "explain": "«Esta» indica proximidade em relação ao locutor (espacial); «ontem» é o dia anterior ao da enunciação (temporal)."
+    },
+    {
+      "id": "3b8job",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Ontem</b> recebemos a notícia», contou o trabalhador.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "O advérbio situa o acontecimento relativamente ao momento da fala.",
+      "explain": "«Ontem» refere o dia anterior ao da enunciação."
+    },
+    {
+      "id": "19n99y3",
+      "g": 2,
+      "refs": [
+        "d-anafora"
+      ],
+      "sentence": "O narrador afirma: «<b>Em 1717</b> começaram as obras do convento.»",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico espacial",
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Não é deítico neste contexto",
+      "hint": "Compara uma data do calendário com expressões como «hoje» ou «amanhã».",
+      "explain": "«Em 1717» identifica uma data fixa. Não muda de referente conforme o momento em que se fala."
+    },
+    {
+      "id": "1dc1lmt",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "<b>Eu</b> entrego-te o relatório amanhã.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "Identifica quem assume a responsabilidade pelo enunciado.",
+      "explain": "«Eu» identifica o locutor, que é o centro de referência da deixis pessoal."
+    },
+    {
+      "id": "1xdvehh",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Leva essa caixa <b>para lá</b>», ordenou o mestre, apontando para o armazém.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "A locução indica um destino espacial relativamente ao lugar da enunciação.",
+      "explain": "«Para lá» aponta para um local afastado do locutor; é deítico espacial."
+    },
+    {
+      "id": "14invbr",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Hoje</b> terminamos a montagem», afirmou o inventor.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "O momento indicado depende do dia em que o enunciado é produzido.",
+      "explain": "«Hoje» identifica o dia da enunciação; é deítico temporal."
+    },
+    {
+      "id": "xrakhk",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Vossa</b> Excelência deverá decidir», declarou o mensageiro ao rei.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "A expressão identifica a pessoa a quem o locutor se dirige, apesar da forma de tratamento.",
+      "explain": "«Vossa» integra uma forma de tratamento dirigida ao interlocutor; funciona como deítico pessoal."
+    },
+    {
+      "id": "1dwfye1",
+      "g": 3,
+      "refs": [
+        "d-deixis"
+      ],
+      "sentence": "«Se vocês ficarem aqui até logo, eu trago-vos pão», prometeu Blimunda.",
+      "ask": "Seleciona todos os deíticos.",
+      "options": [
+        "«vos»",
+        "«eu»",
+        "«até logo»",
+        "«pão»",
+        "«aqui»",
+        "«vocês»"
+      ],
+      "correct": [
+        "«vocês»",
+        "«aqui»",
+        "«até logo»",
+        "«eu»",
+        "«vos»"
+      ],
+      "multi": true,
+      "hint": "Só um dos elementos tem referência independente da situação.",
+      "explain": "«Vocês», «eu» e «vos» são pessoais; «aqui» é espacial; «até logo» (mais tarde, no próprio dia) é temporal. «Pão» não é deítico."
+    },
+    {
+      "id": "1g1jnqo",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«<b>Esta</b> planta que tenho nas mãos está incompleta», explicou o arquiteto.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O demonstrativo aponta para algo próximo do locutor.",
+      "explain": "«Esta» identifica um referente próximo do locutor; é deítico espacial."
+    },
+    {
+      "id": "16bxe1z",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Não quero <b>isso</b> junto da porta», disse o capataz ao ajudante.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O demonstrativo aponta para um objeto situado no espaço do interlocutor ou afastado do locutor.",
+      "explain": "«Isso» é um demonstrativo com valor espacial, apontando para algo no contexto físico da interação."
+    },
+    {
+      "id": "4lncxb",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "Quando o padre chegou, os operários já <b>trabalhavam</b>.",
+      "ask": "Que relação estabelece o tempo verbal de «trabalhavam» com o momento da enunciação?",
+      "options": [
+        "Anterioridade: a situação é passada",
+        "Simultaneidade com o momento da fala",
+        "Posterioridade: a situação é futura",
+        "Não se relaciona com o momento da fala"
+      ],
+      "correct": "Anterioridade: a situação é passada",
+      "hint": "Observa o tempo verbal e a sua relação com o momento de referência.",
+      "explain": "O pretérito imperfeito situa a ação num passado em relação ao momento da enunciação."
+    },
+    {
+      "id": "hg40ez",
+      "g": 2,
+      "refs": [
+        "d-anafora"
+      ],
+      "sentence": "O historiador falou longamente do reinado de D. João V e concluiu: «<b>Naquele tempo</b>, ainda não existiam máquinas como esta.»",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Não é deítico neste contexto",
+      "hint": "Verifica se o período é identificado pelo momento da fala ou por uma referência anterior no discurso.",
+      "explain": "«Naquele tempo» retoma o período já referido (o reinado de D. João V): é uma expressão anafórica, e não deítica."
+    },
+    {
+      "id": "1tdyd38",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Daqui a pouco</b> começamos», avisou o mestre.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "A expressão calcula um intervalo a partir do momento em que se fala.",
+      "explain": "«Daqui a pouco» situa o início num futuro próximo relativamente à enunciação."
+    },
+    {
+      "id": "1iv2ndc",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Agora</b> compreendo o que queres dizer», respondeu Baltasar.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "O advérbio coincide com o momento da enunciação.",
+      "explain": "«Agora» aponta para o momento em que o locutor fala."
+    },
+    {
+      "id": "1gdo8qj",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-espacial"
+      ],
+      "sentence": "«<b>Nós</b> partimos <b>daqui</b> ao amanhecer», anunciou Baltasar.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "pessoal e espacial",
+        "temporal e espacial",
+        "espacial e pessoal",
+        "pessoal e temporal"
+      ],
+      "correct": "pessoal e espacial",
+      "hint": "Quem está incluído em «nós»? E «daqui» é calculado a partir de que lugar?",
+      "explain": "«Nós» inclui o locutor (pessoal); «daqui» parte do lugar onde o locutor se encontra (espacial)."
+    },
+    {
+      "id": "1ml4aug",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Disseram</b>-me que a reunião foi adiada», contou o trabalhador.",
+      "ask": "A terminação de «Disseram» identifica algum participante da enunciação?",
+      "options": [
+        "Não: o sujeito é indeterminado",
+        "Sim: o locutor",
+        "Sim: o interlocutor",
+        "Sim: um grupo que inclui o locutor"
+      ],
+      "correct": "Não: o sujeito é indeterminado",
+      "hint": "A terceira pessoa do plural pode ter sujeito indeterminado; não aponta, por si só, para um interlocutor específico.",
+      "explain": "A forma «disseram» não identifica o locutor nem o interlocutor. Sem um referente recuperável, não funciona aqui como marca de deixis pessoal."
+    },
+    {
+      "id": "sqgc55",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«A <b>nossa</b> decisão será comunicada hoje», afirmou o conselho.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "O possessivo inclui o locutor num grupo.",
+      "explain": "«Nossa» identifica um grupo que inclui o locutor, sendo uma marca de deixis pessoal."
+    },
+    {
+      "id": "74x9et",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«<b>Traz</b> o martelo», pediu o mestre ao aprendiz, que estava do outro lado da oficina.",
+      "ask": "Neste contexto, o verbo «trazer» indica movimento…",
+      "options": [
+        "a partir do lugar onde está o locutor",
+        "em direção ao lugar onde está o locutor",
+        "em direção a um lugar nomeado antes no texto",
+        "sem relação com o espaço da enunciação"
+      ],
+      "correct": "em direção ao lugar onde está o locutor",
+      "hint": "Para onde deve ir o martelo?",
+      "explain": "«Trazer» indica deslocação em direção ao lugar onde está o locutor (o mestre); «levar» indicaria o contrário. É uma marca de deixis espacial."
+    },
+    {
+      "id": "3q7zr1",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Amanhã <b>irei</b> à oficina», anunciou Baltasar.",
+      "ask": "Neste contexto, o verbo «ir» indica movimento…",
+      "options": [
+        "a partir do lugar onde está o locutor",
+        "em direção ao lugar onde está o locutor",
+        "em direção a um lugar nomeado antes no texto",
+        "sem relação com o espaço da enunciação"
+      ],
+      "correct": "a partir do lugar onde está o locutor",
+      "hint": "Baltasar não está na oficina quando fala.",
+      "explain": "«Ir» indica deslocação a partir do lugar onde está o locutor. Por isso, os verbos de movimento como «ir» e «vir» funcionam como marcas de deixis espacial."
+    },
+    {
+      "id": "1kbvts3",
+      "g": 3,
+      "refs": [
+        "d-anafora",
+        "d-espacial"
+      ],
+      "sentence": "No relato: «Chegaram a Mafra e <b>ali</b> ficaram.» Depois, um deles diz: «<b>Aqui</b> não há trabalho.»",
+      "ask": "Os elementos destacados são, respetivamente,",
+      "options": [
+        "deítico espacial e deítico espacial",
+        "anafórico e anafórico",
+        "deítico espacial e anafórico",
+        "anafórico (retoma «Mafra») e deítico espacial"
+      ],
+      "correct": "anafórico (retoma «Mafra») e deítico espacial",
+      "hint": "Verifica se o lugar é identificado por uma palavra anterior do texto ou pela posição de quem fala.",
+      "explain": "No relato, «ali» retoma «Mafra», já referida, e não depende da posição do locutor: é anafórico. Na fala da personagem, «aqui» é o lugar onde ela está ao falar: é deítico espacial."
+    },
+    {
+      "id": "1mnv367",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Vens</b> connosco ou ficas aqui?», perguntou o padre a Baltasar.",
+      "ask": "A quem remete a terminação verbal de «Vens»?",
+      "options": [
+        "Ao interlocutor",
+        "Ao locutor",
+        "A um grupo que inclui o locutor",
+        "A uma terceira pessoa"
+      ],
+      "correct": "Ao interlocutor",
+      "hint": "A terminação verbal permite recuperar a pessoa a quem se fala.",
+      "explain": "«Vens» está na 2.ª pessoa do singular: designa o interlocutor (Baltasar). A terminação verbal é uma marca de deixis pessoal."
+    },
+    {
+      "id": "17grkqu",
+      "g": 3,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«Senhor padre, eu e o Baltasar vamos consigo», disse Blimunda.",
+      "ask": "Seleciona os deíticos pessoais.",
+      "options": [
+        "«consigo»",
+        "«Senhor padre»",
+        "«eu»",
+        "«o Baltasar»"
+      ],
+      "correct": [
+        "«Senhor padre»",
+        "«eu»",
+        "«consigo»"
+      ],
+      "multi": true,
+      "hint": "O vocativo e a forma de tratamento designam o interlocutor.",
+      "explain": "«Senhor padre» (vocativo) e «consigo» (forma de tratamento) designam o interlocutor; «eu» designa a locutora. «O Baltasar» é uma terceira pessoa."
+    },
+    {
+      "id": "l59cjs",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "Amanhã <b>telefonamos</b> ao mestre para confirmar a hora.",
+      "ask": "A quem remete a terminação verbal de «telefonamos»?",
+      "options": [
+        "Ao interlocutor",
+        "Ao locutor",
+        "A um grupo que inclui o locutor",
+        "A uma terceira pessoa"
+      ],
+      "correct": "A um grupo que inclui o locutor",
+      "hint": "Observa a pessoa e o número indicados pela terminação verbal.",
+      "explain": "A primeira pessoa do plural inclui o locutor no grupo que pratica a ação; é uma marca de deixis pessoal."
+    },
+    {
+      "id": "1q07mn6",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«O rei está <b>ali</b>, junto à janela», murmurou o criado.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O advérbio situa algo no espaço em relação ao centro da enunciação.",
+      "explain": "«Ali» localiza o rei relativamente ao espaço da enunciação."
+    },
+    {
+      "id": "1ug3hve",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Deixa a ferramenta <b>aqui</b>, ao meu lado», pediu o mestre.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O local é definido relativamente à posição do locutor.",
+      "explain": "«Aqui» localiza o objeto no espaço próximo do locutor; é deítico espacial."
+    },
+    {
+      "id": "15b0b5d",
+      "g": 3,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«Hoje recebi a carta que escreveste em 1720, três dias antes da tua partida.»",
+      "ask": "Seleciona os deíticos temporais (pode haver só um).",
+      "options": [
+        "«três dias antes da tua partida»",
+        "«Hoje»",
+        "«a carta»",
+        "«em 1720»"
+      ],
+      "correct": [
+        "«Hoje»"
+      ],
+      "multi": true,
+      "hint": "Uma data e uma expressão calculada a partir de outro acontecimento não dependem do momento da fala.",
+      "explain": "Só «hoje» depende do momento da enunciação. «Em 1720» é uma data fixa e «três dias antes da tua partida» toma como referência a partida, não o momento da fala."
+    },
+    {
+      "id": "jbmaqr",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Em breve</b> saberemos a decisão», afirmou o mensageiro.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "A expressão projeta o acontecimento para um futuro próximo contado a partir da fala.",
+      "explain": "«Em breve» localiza o acontecimento num futuro próximo relativamente ao momento da enunciação."
+    },
+    {
+      "id": "u6uic9",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Tenho</b> esperado por esta resposta há semanas», disse a mulher.",
+      "ask": "Que relação estabelece «tenho esperado» com o momento da enunciação?",
+      "options": [
+        "Situação iniciada no passado que se prolonga até ao momento da fala",
+        "Situação concluída num passado distante",
+        "Posterioridade: a situação é futura",
+        "Não se relaciona com o momento da fala"
+      ],
+      "correct": "Situação iniciada no passado que se prolonga até ao momento da fala",
+      "hint": "Considera o tempo composto e a ligação entre passado e presente.",
+      "explain": "A forma «tenho esperado» apresenta uma situação iniciada no passado e prolongada até ao presente da enunciação."
+    },
+    {
+      "id": "aitad1",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Amanhã</b> trago-<b>te</b> o livro», disse Baltasar a Blimunda.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "pessoal e temporal",
+        "espacial e pessoal",
+        "temporal e pessoal",
+        "temporal e espacial"
+      ],
+      "correct": "temporal e pessoal",
+      "hint": "Um dos elementos depende do momento da fala; o outro identifica a pessoa a quem se fala.",
+      "explain": "«Amanhã» é o dia seguinte ao da enunciação (temporal); «te» designa o interlocutor, Blimunda (pessoal)."
+    },
+    {
+      "id": "joz3ku",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«<b>Vem</b> para aqui, Baltasar», chamou Blimunda, junto à porta.",
+      "ask": "Neste contexto, o verbo «vir» indica movimento…",
+      "options": [
+        "a partir do lugar onde está o locutor",
+        "em direção ao lugar onde está o locutor",
+        "em direção a um lugar nomeado antes no texto",
+        "sem relação com o espaço da enunciação"
+      ],
+      "correct": "em direção ao lugar onde está o locutor",
+      "hint": "O verbo orienta o movimento em direção ao lugar associado ao locutor.",
+      "explain": "«Vem» indica deslocação em direção ao lugar onde está a locutora (Blimunda, junto à porta): é uma marca de deixis espacial."
+    },
+    {
+      "id": "nbt9xw",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«<b>Aquela</b> torre vê-se do outro lado do vale», afirmou o viajante.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O demonstrativo assinala distância em relação ao locutor.",
+      "explain": "«Aquela» aponta para um referente espacialmente afastado do locutor."
+    },
+    {
+      "id": "1kahl6p",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Na próxima semana</b> regressaremos à obra», prometeu o capataz.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico temporal",
+      "hint": "A expressão temporal é calculada a partir da data em que o enunciado é produzido.",
+      "explain": "«Na próxima semana» refere-se à semana seguinte à da enunciação."
+    },
+    {
+      "id": "1dkjv8n",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«Esperem por <b>nós</b> junto ao portão», pediu o oficial.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "Pergunta quem está incluído no grupo designado pelo pronome.",
+      "explain": "«Nós» inclui o locutor e outras pessoas; identifica participantes na interação."
+    },
+    {
+      "id": "1mrqhv8",
+      "g": 1,
+      "refs": [
+        "d-anafora"
+      ],
+      "sentence": "No relato, o narrador escreve: «A oficina ficava <b>junto ao rio</b>, a três quilómetros da aldeia.»",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Não é deítico neste contexto",
+      "hint": "Nem toda a expressão de lugar é deítica: pergunta se a interpretação depende da posição dos participantes na enunciação.",
+      "explain": "«Junto ao rio» localiza objetivamente a oficina; não depende do lugar onde o locutor está."
+    },
+    {
+      "id": "3ab682",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«Põe o caderno <b>nessa</b> mesa», pediu o professor ao aluno.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico espacial",
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O demonstrativo situa a mesa relativamente aos participantes.",
+      "explain": "«Nessa» aponta para a mesa associada ao espaço do interlocutor; é deítico espacial."
+    },
+    {
+      "id": "59w6gk",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«O <b>meu</b> irmão chegou <b>ali</b> <b>há pouco</b>», contou o trabalhador.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "pessoal, espacial e espacial",
+        "pessoal, temporal e espacial",
+        "pessoal, espacial e temporal",
+        "espacial, espacial e temporal"
+      ],
+      "correct": "pessoal, espacial e temporal",
+      "hint": "O possessivo remete para quem fala; «há pouco» mede o tempo a partir do momento da fala.",
+      "explain": "«Meu» remete para o locutor (pessoal); «ali» é um lugar afastado do locutor (espacial); «há pouco» é um tempo pouco anterior à enunciação (temporal)."
+    },
+    {
+      "id": "i24vi8",
+      "g": 3,
+      "refs": [
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Aqui</b> ficaremos até <b>amanhã</b>», decidiu o padre.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "pessoal e temporal",
+        "espacial e temporal",
+        "espacial e pessoal",
+        "temporal e espacial"
+      ],
+      "correct": "espacial e temporal",
+      "hint": "Pergunta «onde?» para o primeiro e «quando?» para o segundo, a partir de quem fala.",
+      "explain": "«Aqui» é o lugar onde está o locutor (espacial); «amanhã» é calculado a partir do dia em que fala (temporal)."
+    },
+    {
+      "id": "v5q3za",
+      "g": 3,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«O padre foi a Lisboa e lá ficou três dias. Eu fico aqui», disse Baltasar.",
+      "ask": "Seleciona os deíticos espaciais.",
+      "options": [
+        "«lá»",
+        "«aqui»",
+        "«três dias»",
+        "«Lisboa»"
+      ],
+      "correct": [
+        "«aqui»"
+      ],
+      "multi": true,
+      "hint": "Um advérbio de lugar pode retomar um lugar já nomeado; nesse caso é anafórico.",
+      "explain": "«Lá» retoma «Lisboa» (anafórico). «Aqui» é o lugar onde o locutor está ao falar: é o único deítico espacial."
+    },
+    {
+      "id": "axl6sr",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«<b>Voltaremos</b> quando a estrutura estiver pronta», afirmou o engenheiro.",
+      "ask": "Que relação estabelece o tempo verbal de «Voltaremos» com o momento da enunciação?",
+      "options": [
+        "Posterioridade: a situação é futura",
+        "Anterioridade: a situação é passada",
+        "Simultaneidade com o momento da fala",
+        "Não se relaciona com o momento da fala"
+      ],
+      "correct": "Posterioridade: a situação é futura",
+      "hint": "A forma verbal indica uma ação posterior ao momento em que o locutor fala.",
+      "explain": "«Voltaremos» está no futuro do indicativo, localizando a ação depois da enunciação."
+    },
+    {
+      "id": "1uqcmrd",
+      "g": 2,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«Quando <b>chegares</b>, avisa-me», pediu o arquiteto.",
+      "ask": "Que relação estabelece o tempo verbal de «chegares» com o momento da enunciação?",
+      "options": [
+        "Posterioridade: a situação é futura",
+        "Anterioridade: a situação é passada",
+        "Simultaneidade com o momento da fala",
+        "Não se relaciona com o momento da fala"
+      ],
+      "correct": "Posterioridade: a situação é futura",
+      "hint": "A forma verbal situa a ação relativamente ao momento da enunciação e à oração principal.",
+      "explain": "«Chegares» está no futuro do conjuntivo, indicando uma situação posterior ao momento da fala."
+    },
+    {
+      "id": "jmzb4r",
+      "g": 3,
+      "refs": [
+        "d-deixis"
+      ],
+      "sentence": "«Este ano, a nossa aldeia mandou cem homens para lá», lamentou a mulher.",
+      "ask": "Seleciona todos os deíticos.",
+      "options": [
+        "«cem homens»",
+        "«nossa»",
+        "«Este ano»",
+        "«aldeia»",
+        "«lá»"
+      ],
+      "correct": [
+        "«Este ano»",
+        "«nossa»",
+        "«lá»"
+      ],
+      "multi": true,
+      "hint": "Sem antecedente no texto, «lá» aponta para um lugar afastado de quem fala.",
+      "explain": "«Este ano» (temporal), «nossa» (pessoal, inclui a locutora) e «lá» (espacial, afastado da locutora) dependem da enunciação."
+    },
+    {
+      "id": "785p4f",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Agora</b> anda <b>cá</b>, <b>Blimunda</b>!», chamou Baltasar.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "espacial, espacial e pessoal",
+        "temporal, pessoal e espacial",
+        "temporal, espacial e pessoal",
+        "temporal, espacial e espacial"
+      ],
+      "correct": "temporal, espacial e pessoal",
+      "hint": "O vocativo nomeia a pessoa a quem se fala.",
+      "explain": "«Agora» é o momento da fala (temporal); «cá» é o lugar do locutor (espacial); o vocativo «Blimunda» identifica o interlocutor (pessoal)."
+    },
+    {
+      "id": "pqswip",
+      "g": 3,
+      "refs": [
+        "d-temporal"
+      ],
+      "sentence": "«Hoje não posso, mas na próxima semana visito-vos em Lisboa», escreveu o padre.",
+      "ask": "Seleciona os deíticos temporais.",
+      "options": [
+        "«Hoje»",
+        "«vos»",
+        "«não»",
+        "«em Lisboa»",
+        "«na próxima semana»"
+      ],
+      "correct": [
+        "«Hoje»",
+        "«na próxima semana»"
+      ],
+      "multi": true,
+      "hint": "Há também um deítico pessoal na frase, mas não é temporal.",
+      "explain": "«Hoje» e «na próxima semana» são calculados a partir do momento da enunciação. «Vos» é deítico pessoal; «em Lisboa» tem referência fixa."
+    },
+    {
+      "id": "eb3o82",
+      "g": 3,
+      "refs": [
+        "d-pessoal",
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Ontem</b> <b>tu</b> disseste que ficavas <b>lá</b>», recordou Blimunda.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "pessoal, temporal e espacial",
+        "temporal, pessoal e temporal",
+        "temporal, espacial e pessoal",
+        "temporal, pessoal e espacial"
+      ],
+      "correct": "temporal, pessoal e espacial",
+      "hint": "Analisa cada elemento pela ordem em que aparece.",
+      "explain": "«Ontem» (temporal), «tu» (pessoal, o interlocutor) e «lá» (espacial, lugar afastado do locutor)."
+    },
+    {
+      "id": "57vaa7",
+      "g": 3,
+      "refs": [
+        "d-anafora",
+        "d-temporal"
+      ],
+      "sentence": "No relato: «<b>Naquele dia</b>, o rei decidiu: — <b>Hoje</b> começa a obra.»",
+      "ask": "Os elementos destacados são, respetivamente,",
+      "options": [
+        "deítico temporal e anafórico",
+        "anafórico (relativo ao relato) e deítico temporal",
+        "anafórico e anafórico",
+        "deítico temporal e deítico temporal"
+      ],
+      "correct": "anafórico (relativo ao relato) e deítico temporal",
+      "hint": "«Hoje» está dentro da fala do rei; o centro deítico passa a ser o momento em que o rei fala.",
+      "explain": "«Naquele dia» retoma um momento do relato e não depende do momento da narração: é anafórico. «Hoje» refere o dia em que o rei profere a frase: é deítico temporal."
+    },
+    {
+      "id": "gnnsot",
+      "g": 1,
+      "refs": [
+        "d-espacial"
+      ],
+      "sentence": "«A oficina fica <b>lá</b>, depois da ponte», explicou o guia.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico espacial",
+      "hint": "O advérbio situa um lugar relativamente à posição do locutor.",
+      "explain": "«Lá» localiza a oficina num espaço afastado do centro da enunciação."
+    },
+    {
+      "id": "1crqbwv",
+      "g": 3,
+      "refs": [
+        "d-deixis"
+      ],
+      "sentence": "«Eu deixei aquela carta na mesa da cozinha», disse Blimunda.",
+      "ask": "Seleciona todos os deíticos.",
+      "options": [
+        "«mesa»",
+        "«carta»",
+        "«aquela»",
+        "«Eu»",
+        "«cozinha»"
+      ],
+      "correct": [
+        "«Eu»",
+        "«aquela»"
+      ],
+      "multi": true,
+      "hint": "Os nomes comuns têm referência própria; procura o que depende de quem fala e de onde está.",
+      "explain": "«Eu» identifica o locutor (pessoal) e «aquela» aponta para uma carta afastada do locutor (espacial). «Carta», «mesa» e «cozinha» não dependem da situação de enunciação."
+    },
+    {
+      "id": "i7rhz4",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "Se <b>me</b> ouvires bem, perceberás a explicação.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico espacial",
+        "Deítico temporal",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "O pronome remete para a pessoa que produz o enunciado.",
+      "explain": "«Me» refere-se ao locutor, funcionando como deítico pessoal."
+    },
+    {
+      "id": "d6yf5q",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Meu</b> senhor, a obra está quase concluída», anunciou o capataz.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "O possessivo está associado à pessoa que fala ou à relação que estabelece com o interlocutor.",
+      "explain": "No vocativo «meu senhor», o possessivo integra uma forma de tratamento dirigida ao interlocutor; é pessoal."
+    },
+    {
+      "id": "1mq95u4",
+      "g": 3,
+      "refs": [
+        "d-deixis"
+      ],
+      "sentence": "«Amanhã levas estes papéis ao convento de Mafra», ordenou o padre.",
+      "ask": "Seleciona todos os deíticos.",
+      "options": [
+        "«Amanhã»",
+        "«convento»",
+        "«estes»",
+        "«papéis»",
+        "«Mafra»"
+      ],
+      "correct": [
+        "«Amanhã»",
+        "«estes»"
+      ],
+      "multi": true,
+      "hint": "Um nome próprio de lugar tem referência constante.",
+      "explain": "«Amanhã» (temporal) e «estes» (espacial, objetos próximos do locutor) dependem da enunciação. «Mafra» é um nome próprio com referência fixa."
+    },
+    {
+      "id": "zhap1z",
+      "g": 3,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«Tu e eu sabemos que o padre nos escondeu a verdade», disse Baltasar.",
+      "ask": "Seleciona os deíticos pessoais.",
+      "options": [
+        "«a verdade»",
+        "«nos»",
+        "«o padre»",
+        "«Tu»",
+        "«eu»"
+      ],
+      "correct": [
+        "«Tu»",
+        "«eu»",
+        "«nos»"
+      ],
+      "multi": true,
+      "hint": "A deixis pessoal identifica o locutor e o interlocutor, isolados ou em grupo.",
+      "explain": "«Tu» (interlocutor), «eu» (locutor) e «nos» (grupo que inclui o locutor) são deíticos pessoais. «O padre» é uma terceira pessoa."
+    },
+    {
+      "id": "188lsa7",
+      "g": 3,
+      "refs": [
+        "d-espacial",
+        "d-temporal"
+      ],
+      "sentence": "«<b>Aquele</b> homem chegou <b>esta manhã</b>», disse o guarda.",
+      "ask": "Os deíticos destacados são, respetivamente,",
+      "options": [
+        "espacial e espacial",
+        "pessoal e temporal",
+        "espacial e temporal",
+        "temporal e temporal"
+      ],
+      "correct": "espacial e temporal",
+      "hint": "Atenção: um demonstrativo junto de um nome de tempo pode ter valor temporal.",
+      "explain": "«Aquele» aponta para alguém afastado do locutor (espacial). Em «esta manhã», o demonstrativo combina-se com um nome de tempo e identifica a manhã do dia da enunciação (temporal)."
+    },
+    {
+      "id": "1s26a1b",
+      "g": 0,
+      "refs": [
+        "d-anafora"
+      ],
+      "sentence": "«Onde está Baltasar?», perguntou o padre. «<b>Ele</b> deixou a chave na oficina e saiu», respondeu Blimunda.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Não é deítico neste contexto",
+      "hint": "O pronome retoma alguém já nomeado na conversa; não designa quem fala nem a quem se fala.",
+      "explain": "«Ele» retoma «Baltasar», nomeado na pergunta do padre: é anafórico. A deixis pessoal identifica o locutor e o interlocutor, e Baltasar não é nenhum deles."
+    },
+    {
+      "id": "1vfhck8",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Tu</b> já leste a carta?», perguntou Marta a Baltasar.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico pessoal",
+        "Deítico espacial",
+        "Deítico temporal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "A palavra identifica o destinatário da pergunta.",
+      "explain": "«Tu» identifica o interlocutor a quem Marta se dirige."
+    },
+    {
+      "id": "1cu21e4",
+      "g": 0,
+      "refs": [
+        "d-pessoal"
+      ],
+      "sentence": "«<b>Catarina</b>, traz-me a planta da construção», ordenou o arquiteto.",
+      "ask": "Como se classifica o elemento destacado?",
+      "options": [
+        "Deítico temporal",
+        "Deítico espacial",
+        "Deítico pessoal",
+        "Não é deítico neste contexto"
+      ],
+      "correct": "Deítico pessoal",
+      "hint": "Procura o constituinte que nomeia a pessoa a quem o enunciado é dirigido.",
+      "explain": "«Catarina» é vocativo e identifica o interlocutor; os vocativos são referidos no documento como deíticos pessoais."
+    }
+  ]
+}
