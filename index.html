@@ -4,22 +4,69 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gramática · Português 12.º ano</title>
+<script>
+try {
+  var savedTheme = localStorage.getItem("gramatica12.theme");
+  var theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  document.documentElement.dataset.theme = theme;
+} catch (e) {}
+</script>
 <style>
   :root {
+    color-scheme: light;
     --bg: #fafaf9;
     --paper: #fff;
     --ink: #1f2328;
+    --on-ink: #fff;
     --muted: #6a6f76;
     --faint: #9a9ea4;
     --line: #e6e6e3;
     --hover: #f3f3f1;
+    --selected: #eaeef3;
     --accent: #2f5b88;
     --accent-bg: #f2f5f9;
+    --accent-line: #d6e0ec;
     --good: #2d7650;
     --good-bg: #eef6f1;
+    --good-line: #bcd9c7;
     --bad: #b2463d;
     --bad-bg: #fbefee;
+    --bad-line: #ecc7c2;
+    --mark: #9fb4ca;
+    --ex-bg: #f4f7fb;
+    --ex-line: #e3e9f0;
+    --quote-line: #d5dee8;
+    --flash: #dbe5f0;
+    --shadow: rgba(0, 0, 0, .08);
   }
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #1a1917;
+    --paper: #242320;
+    --ink: #eceae6;
+    --on-ink: #1a1917;
+    --muted: #a8a49c;
+    --faint: #7d7972;
+    --line: #34322e;
+    --hover: #2c2a27;
+    --selected: #2e333a;
+    --accent: #9eb9d4;
+    --accent-bg: #24303a;
+    --accent-line: #3d5164;
+    --good: #8fceab;
+    --good-bg: #1c2c24;
+    --good-line: #345743;
+    --bad: #e39a93;
+    --bad-bg: #332220;
+    --bad-line: #6a403b;
+    --mark: #7f9bb5;
+    --ex-bg: #2a2e33;
+    --ex-line: #3a4048;
+    --quote-line: #46505c;
+    --flash: #314556;
+    --shadow: rgba(0, 0, 0, .45);
+  }
+  html { background: var(--bg); }
   * { box-sizing: border-box; }
   body {
     margin: 0;
@@ -45,11 +92,11 @@
   .tabs { display: inline-flex; gap: 2px; }
   .tabs button { background: none; border: 0; border-radius: 6px; padding: 5px 12px; color: var(--muted); }
   .tabs button:hover { background: var(--hover); }
-  .tabs button[aria-selected="true"] { background: #eaeef3; color: var(--ink); font-weight: 500; }
+  .tabs button[aria-selected="true"] { background: var(--selected); color: var(--ink); font-weight: 500; }
   .overall { color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
   .toggle { background: var(--paper); border: 1px solid var(--line); border-radius: 7px; padding: 5px 12px; font-size: .88rem; }
   .toggle:hover { border-color: var(--faint); }
-  .toggle[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .toggle[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
 
   .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 32px; align-items: start; }
   body.split .layout { grid-template-columns: 220px minmax(0, 1fr) minmax(360px, 440px); gap: 28px; }
@@ -69,7 +116,7 @@
   .topic.open .sub { display: block; }
   .sub .nav-item { font-size: .9rem; color: var(--muted); padding: 5px 10px 5px 22px; }
   .sub .nav-head { font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--faint); padding: 8px 10px 2px 22px; }
-  .nav-item.active { background: #eaeef3; color: var(--ink); }
+  .nav-item.active { background: var(--selected); color: var(--ink); }
   .nav-tools { margin-top: 16px; padding: 12px 10px 0; border-top: 1px solid var(--line); }
   .link {
     background: none; border: 0; padding: 0; color: var(--muted);
@@ -83,7 +130,7 @@
   .topic-head p { margin: 0; color: var(--muted); font-size: .92rem; }
   .chip {
     display: inline-flex; gap: 8px; align-items: center; margin-top: 10px;
-    background: var(--accent-bg); border: 1px solid #d6e0ec; border-radius: 999px;
+    background: var(--accent-bg); border: 1px solid var(--accent-line); border-radius: 999px;
     padding: 3px 12px; font-size: .85rem; color: var(--accent);
   }
 
@@ -94,7 +141,7 @@
   .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; background: var(--paper); }
   .seg button { background: none; border: 0; padding: 5px 12px; font-size: .85rem; color: var(--muted); }
   .seg button + button { border-left: 1px solid var(--line); }
-  .seg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
   .score { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; }
 
   .banner {
@@ -102,7 +149,7 @@
     border: 1px solid var(--line); border-radius: 8px; background: var(--paper);
     padding: 10px 14px; margin-bottom: 12px; font-size: .92rem;
   }
-  .banner.retry { border-color: #d6e0ec; background: var(--accent-bg); }
+  .banner.retry { border-color: var(--accent-line); background: var(--accent-bg); }
   .banner .actions { display: flex; gap: 8px; flex-wrap: wrap; }
   .btn.small { padding: 4px 12px; font-size: .86rem; }
 
@@ -113,8 +160,8 @@
     font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums;
   }
   .cell:hover { border-color: var(--faint); }
-  .cell.ok { background: var(--good-bg); border-color: #bcd9c7; color: var(--good); }
-  .cell.ko { background: var(--bad-bg); border-color: #ecc7c2; color: var(--bad); }
+  .cell.ok { background: var(--good-bg); border-color: var(--good-line); color: var(--good); }
+  .cell.ko { background: var(--bad-bg); border-color: var(--bad-line); color: var(--bad); }
   .cell.cur { outline: 2px solid var(--ink); outline-offset: 1px; }
 
   /* Questão */
@@ -125,7 +172,7 @@
   .sentence b, .ex b {
     font-weight: 600;
     text-decoration: underline; text-decoration-thickness: 2px;
-    text-underline-offset: 4px; text-decoration-color: #9fb4ca;
+    text-underline-offset: 4px; text-decoration-color: var(--mark);
   }
   .ask { font-weight: 500; margin: 0 0 12px; }
 
@@ -134,7 +181,7 @@
     display: flex; gap: 12px; align-items: baseline; text-align: left;
     background: var(--paper); border: 1px solid var(--line); border-radius: 7px; padding: 10px 14px;
   }
-  .option:hover:not(:disabled) { border-color: var(--faint); background: #fcfcfb; }
+  .option:hover:not(:disabled) { border-color: var(--faint); background: var(--hover); }
   .option:disabled { cursor: default; }
   .option .k { color: var(--faint); font-size: .8rem; width: 1em; flex: none; font-variant-numeric: tabular-nums; }
   .option.ok { border-color: var(--good); background: var(--good-bg); }
@@ -166,7 +213,7 @@
   .btn { background: var(--paper); border: 1px solid var(--line); border-radius: 7px; padding: 8px 16px; }
   .btn:hover:not(:disabled) { border-color: var(--faint); }
   .btn:disabled { opacity: .4; cursor: default; }
-  .btn.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .btn.primary { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
   .keys { margin-top: 12px; color: var(--faint); font-size: .8rem; }
 
@@ -184,18 +231,18 @@
     padding: 16px 20px 14px; margin-bottom: 10px; scroll-margin-top: 16px;
     transition: border-color .6s, box-shadow .6s;
   }
-  .sec.flash { border-color: var(--accent); box-shadow: 0 0 0 3px #dbe5f0; }
+  .sec.flash { border-color: var(--accent); box-shadow: 0 0 0 3px var(--flash); }
   .sec-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 12px; flex-wrap: wrap; margin-bottom: 12px; }
   .sec h3 { font-size: 1.02rem; font-weight: 600; margin: 0; }
   .practice {
     flex: none; margin-left: auto; background: none; border: 1px solid var(--line); border-radius: 999px;
     padding: 3px 11px; font-size: .8rem; color: var(--accent); white-space: nowrap;
   }
-  .practice:hover { border-color: #b7c6d8; background: var(--accent-bg); }
+  .practice:hover { border-color: var(--accent-line); background: var(--accent-bg); }
   .sec-body { display: grid; grid-template-columns: minmax(200px, 5fr) minmax(0, 7fr); gap: 8px 28px; align-items: start; }
-  .ex-box { background: #f4f7fb; border-radius: 8px; padding: 10px 14px; }
+  .ex-box { background: var(--ex-bg); border-radius: 8px; padding: 10px 14px; }
   .ex { font-size: 1.05rem; line-height: 1.45; margin: 0; }
-  .ex + .ex { margin-top: 8px; padding-top: 8px; border-top: 1px solid #e3e9f0; }
+  .ex + .ex { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--ex-line); }
   .note { margin: 0 0 6px; font-size: .84rem; color: var(--muted); }
   .exp { margin: 0; font-size: .95rem; line-height: 1.55; }
   .tip { margin: 10px 0 0; font-size: .86rem; color: var(--muted); line-height: 1.5; }
@@ -205,7 +252,7 @@
   .quote[open] summary { margin-bottom: 8px; }
   .def + .def { margin-top: 10px; }
   .def blockquote {
-    margin: 0; padding: 0 0 0 12px; border-left: 2px solid #d5dee8;
+    margin: 0; padding: 0 0 0 12px; border-left: 2px solid var(--quote-line);
     font-size: .84rem; line-height: 1.5; color: var(--muted);
   }
   .def cite { display: block; font-style: normal; font-size: .75rem; color: var(--faint); margin: 3px 0 0 14px; }
@@ -248,7 +295,7 @@
       position: fixed; top: 0; right: 0; bottom: 0; z-index: 20;
       width: min(460px, 92vw); max-height: none;
       background: var(--bg); border-left: 1px solid var(--line);
-      box-shadow: -8px 0 24px rgba(0, 0, 0, .08);
+      box-shadow: -8px 0 24px var(--shadow);
       padding: 16px 18px 32px;
     }
   }
@@ -275,6 +322,7 @@
     </div>
     <div class="head-right">
       <span class="overall" id="overall"></span>
+      <button class="toggle" id="themeBtn" title="Mudar entre tema claro e escuro" aria-pressed="false">Escuro</button>
       <button class="toggle" id="panelBtn" title="Abrir a matéria ao lado dos exercícios (M)">Matéria ao lado</button>
     </div>
   </header>
@@ -834,6 +882,24 @@ $("filter").onclick = (e) => {
 };
 document.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => setView(b.dataset.view)));
 $("panelBtn").onclick = () => togglePanel();
+
+const THEME_KEY = "gramatica12.theme";
+function applyTheme(t) {
+  document.documentElement.dataset.theme = t;
+  $("themeBtn").setAttribute("aria-pressed", t === "dark");
+}
+applyTheme(document.documentElement.dataset.theme || "light");
+$("themeBtn").onclick = () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(next);
+  try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+};
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+  let saved = null;
+  try { saved = localStorage.getItem(THEME_KEY); } catch (err) {}
+  if (saved === "dark" || saved === "light") return;
+  applyTheme(e.matches ? "dark" : "light");
+});
 
 document.addEventListener("keydown", (e) => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
