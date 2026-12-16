@@ -4,7 +4,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
-const ORDER = ["funcoes", "oracoes", "coesao", "deiticos", "atos", "fonologia"];
+const ORDER = ["funcoes", "oracoes", "coesao", "deiticos", "atos", "fonologia", "recursos"];
 
 const MATERIA = require("./materia.js");
 const TOPICS = ORDER.map((id) => JSON.parse(fs.readFileSync(path.join(__dirname, "data", id + ".json"), "utf8")));

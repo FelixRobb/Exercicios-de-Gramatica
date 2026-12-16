@@ -1,0 +1,1308 @@
+{
+  "id": "recursos",
+  "title": "Recursos expressivos",
+  "desc": "Identificação e valor expressivo, com excertos de Memorial do Convento e itens de exame.",
+  "groups": [
+    "Excertos do Memorial (exames e DGE)",
+    "Frases do universo do Memorial",
+    "Recurso e valor expressivo",
+    "Distinguir recursos próximos",
+    "Itens de exames nacionais"
+  ],
+  "questions": [
+    {
+      "id": "re01",
+      "g": 0,
+      "refs": [
+        "r-personificacao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«É excelente o gancho para travar uma lâmina de ferro ou torcer um vime, é infalível o espigão para abrir olhais no pano de vela, mas <b>as coisas obedecem mal quando lhes falta a carícia da pele humana, cuidam que se sumiram os homens a quem se habituaram</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Personificação",
+        "Comparação",
+        "Eufemismo",
+        "Hipérbole"
+      ],
+      "correct": "Personificação",
+      "hint": "Repara nos verbos atribuídos às «coisas».",
+      "explain": "As ferramentas «obedecem», «cuidam» (julgam) e sentem falta da carícia humana: comportamentos humanos atribuídos a objetos. Sugere que a mão de Blimunda supre a mão que falta a Baltasar."
+    },
+    {
+      "id": "re02",
+      "g": 0,
+      "refs": [
+        "r-eufemismo"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«muitos outros soldados houve que ficaram sem os dois braços, ou as duas pernas, ou <b>as suas partes de homem</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbole",
+        "Ironia",
+        "Eufemismo",
+        "Sinédoque"
+      ],
+      "correct": "Eufemismo",
+      "hint": "O que é que o narrador evita nomear?",
+      "explain": "A expressão vaga evita nomear os órgãos sexuais e atenua uma realidade cruel: eufemismo."
+    },
+    {
+      "id": "re03",
+      "g": 0,
+      "refs": [
+        "r-enumeracao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«muitos outros soldados houve que ficaram <b>sem os dois braços, ou as duas pernas, ou as suas partes de homem</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Enumeração",
+        "Sinestesia",
+        "Antítese",
+        "Quiasmo"
+      ],
+      "correct": "Enumeração",
+      "hint": "Conta os elementos do mesmo tipo.",
+      "explain": "Acumulam-se as partes do corpo perdidas na guerra: enumeração. O efeito é mostrar a extensão dos «desastres da guerra»."
+    },
+    {
+      "id": "re04",
+      "g": 0,
+      "refs": [
+        "r-litotes"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«Nem sempre o trabalho corre bem. <b>Não é verdade que a mão esquerda não faça falta.</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbole",
+        "Ironia",
+        "Lítotes",
+        "Oxímoro"
+      ],
+      "correct": "Lítotes",
+      "hint": "Conta as negações e vê o que fica afirmado.",
+      "explain": "Negar que «não faça falta» é afirmar que faz falta. A forma atenuada (negar o contrário) reforça a ideia: lítotes."
+    },
+    {
+      "id": "re05",
+      "g": 0,
+      "refs": [
+        "r-antitese"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«o padre virou-se para ela, sorriu, olhou um e olhou outro, e declarou, Tu és Sete-Sóis porque vês <b>às claras</b>, tu serás Sete-Luas porque vês <b>às escuras</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbole",
+        "Gradação",
+        "Antítese",
+        "Oxímoro"
+      ],
+      "correct": "Antítese",
+      "hint": "Os opostos estão na mesma expressão ou em membros diferentes da frase?",
+      "explain": "«Às claras» e «às escuras» opõem-se em duas orações paralelas: antítese (no oxímoro, os opostos estariam juntos na mesma expressão)."
+    },
+    {
+      "id": "re06",
+      "g": 0,
+      "refs": [
+        "r-metafora"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«<b>Dormiram nessa noite os sóis e as luas abraçados</b>, enquanto as estrelas giravam devagar no céu»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Hipérbole",
+        "Metáfora",
+        "Aliteração"
+      ],
+      "correct": "Metáfora",
+      "hint": "Quem são, de facto, «os sóis e as luas»?",
+      "explain": "Baltasar (Sete-Sóis) e Blimunda (Sete-Luas) são designados pelos astros, sem partícula comparativa: metáfora."
+    },
+    {
+      "id": "re07",
+      "g": 0,
+      "refs": [
+        "r-hiperbato"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«são os desastres da guerra, mínimos estes, porque <b>muitos outros soldados houve</b> que ficaram sem os dois braços»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Anáfora",
+        "Apóstrofe",
+        "Hipérbole",
+        "Hipérbato"
+      ],
+      "correct": "Hipérbato",
+      "hint": "Como ficaria a frase na ordem habitual?",
+      "explain": "Na ordem habitual seria «houve muitos outros soldados». A inversão põe «muitos outros soldados» em destaque: hipérbato."
+    },
+    {
+      "id": "re08",
+      "g": 0,
+      "refs": [
+        "r-enumeracao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«sacudiam os braços carregados de braceletes de ouro, batiam juras no peito onde se reuniam <b>fios, cruzes, berloques, cordões</b>, tudo de bom ouro brasileiro»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Apóstrofe",
+        "Metonímia",
+        "Antítese",
+        "Enumeração"
+      ],
+      "correct": "Enumeração",
+      "hint": "Os elementos destacados são da mesma classe e do mesmo campo.",
+      "explain": "Nomeação acumulada de adornos de ouro, depois resumida em «tudo de bom ouro brasileiro»: enumeração."
+    },
+    {
+      "id": "re09",
+      "g": 0,
+      "refs": [
+        "r-antitese"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«Mas, no meio da <b>multidão suja</b>, eram <b>miraculosamente asseadas</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Enumeração",
+        "Lítotes",
+        "Apóstrofe",
+        "Antítese"
+      ],
+      "correct": "Antítese",
+      "hint": "Compara os dois segmentos destacados.",
+      "explain": "A sujidade da multidão opõe-se ao asseio das vendedeiras: antítese, que faz sobressair as varinas."
+    },
+    {
+      "id": "re10",
+      "g": 0,
+      "refs": [
+        "r-comparacao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«eram miraculosamente asseadas, <b>como se as não tocasse sequer o cheiro do peixe</b> que removiam às mãos cheias»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Eufemismo",
+        "Ironia",
+        "Quiasmo",
+        "Comparação"
+      ],
+      "correct": "Comparação",
+      "hint": "Que palavra liga as vendedeiras à situação imaginada?",
+      "explain": "«Como se» estabelece explicitamente a analogia: as vendedeiras parecem intocadas pelo cheiro. É uma comparação."
+    },
+    {
+      "id": "re11",
+      "g": 0,
+      "refs": [
+        "r-ironia"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«<b>E um homem a quem falte a mão canhota não tem muito de que se queixar se ainda lhe ficou a destra para pedir a quem passa.</b> Ou exigir com um ferro aguçado.»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Ironia",
+        "Apóstrofe",
+        "Comparação",
+        "Sinestesia"
+      ],
+      "correct": "Ironia",
+      "hint": "O narrador acha mesmo que Baltasar não tem de que se queixar?",
+      "explain": "À letra, o narrador consola; na verdade, denuncia que a única «vantagem» do soldado mutilado é poder pedir esmola. É ironia."
+    },
+    {
+      "id": "re12",
+      "g": 0,
+      "refs": [
+        "r-comparacao"
+      ],
+      "context": "Memorial do Convento, cap. XVII — excerto de uma ficha #EstudoEmCasa (DGE). Scarlatti vem a Mafra contar que o padre Bartolomeu morreu.",
+      "sentence": "«Blimunda juntou as mãos, não como se rezasse, mas <b>como quem estrangula os próprios dedos</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Personificação",
+        "Hipérbole",
+        "Metáfora"
+      ],
+      "correct": "Comparação",
+      "hint": "Os dois termos estão no texto e há uma partícula a ligá-los.",
+      "explain": "O gesto de Blimunda (comparado) é ligado por «como» ao de quem estrangula (comparante): comparação."
+    },
+    {
+      "id": "re13",
+      "g": 0,
+      "refs": [
+        "r-quiasmo"
+      ],
+      "context": "Memorial do Convento, cap. XVII — excerto de uma ficha #EstudoEmCasa (DGE). Scarlatti vem a Mafra contar que o padre Bartolomeu morreu.",
+      "sentence": "«Saiu o músico a visitar o convento e viu Blimunda, <b>disfarçou um o outro disfarçou</b>, que em Mafra não haveria morador que não estranhasse»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Antítese",
+        "Anáfora",
+        "Quiasmo",
+        "Gradação"
+      ],
+      "correct": "Quiasmo",
+      "hint": "Compara a ordem verbo/sujeito nas duas metades.",
+      "explain": "«disfarçou um» (verbo + sujeito) / «o outro disfarçou» (sujeito + verbo): os termos cruzam-se. É um quiasmo, que imita o fingimento mútuo."
+    },
+    {
+      "id": "re14",
+      "g": 0,
+      "refs": [
+        "r-ironia"
+      ],
+      "context": "Memorial do Convento, cap. XVII — ficha #EstudoEmCasa (DGE). Ouvem-se ao longe os tiros de pólvora das pedreiras das obras do convento.",
+      "sentence": "«Ao longe ouvia-se o rebentar dos tiros de pólvora, parece uma festa, o italiano vai triste, não admira, se vem da festa, mas tristes vão os outros também, quem diria, <b>se voltam para a festa</b>.»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Aliteração",
+        "Apóstrofe",
+        "Enumeração",
+        "Ironia"
+      ],
+      "correct": "Ironia",
+      "hint": "Para onde voltam, de facto, Baltasar e Blimunda?",
+      "explain": "A «festa» é o trabalho duro nas obras do convento. Chamar-lhe festa diz o contrário do que se pensa: ironia."
+    },
+    {
+      "id": "re20",
+      "g": 1,
+      "refs": [
+        "r-metafora"
+      ],
+      "sentence": "Blimunda tinha nos olhos <b>duas luas de inverno</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbole",
+        "Comparação",
+        "Aliteração",
+        "Metáfora"
+      ],
+      "correct": "Metáfora",
+      "hint": "Há alguma partícula comparativa?",
+      "explain": "Os olhos são designados como «luas de inverno», sem «como»: metáfora."
+    },
+    {
+      "id": "re21",
+      "g": 1,
+      "refs": [
+        "r-comparacao"
+      ],
+      "sentence": "Os olhos de Blimunda eram <b>como água parada onde passavam nuvens</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Metáfora",
+        "Personificação",
+        "Antítese",
+        "Comparação"
+      ],
+      "correct": "Comparação",
+      "hint": "Procura a partícula que liga os dois termos.",
+      "explain": "Comparado (olhos) e comparante (água parada) ligados por «como»: comparação."
+    },
+    {
+      "id": "re22",
+      "g": 1,
+      "refs": [
+        "r-personificacao"
+      ],
+      "sentence": "A passarola, escondida na serra, <b>esperava, paciente,</b> que alguém voltasse.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Personificação",
+        "Hipérbole",
+        "Apóstrofe"
+      ],
+      "correct": "Personificação",
+      "hint": "Uma máquina pode ser paciente?",
+      "explain": "Atribui-se à máquina a paciência e a espera, próprias das pessoas: personificação."
+    },
+    {
+      "id": "re23",
+      "g": 1,
+      "refs": [
+        "r-metonimia"
+      ],
+      "sentence": "<b>Mafra</b> saiu à rua para ver passar a pedra.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Metonímia",
+        "Aliteração",
+        "Antítese",
+        "Hipérbole"
+      ],
+      "correct": "Metonímia",
+      "hint": "Quem saiu à rua?",
+      "explain": "O lugar (Mafra) designa os habitantes, por contiguidade: metonímia."
+    },
+    {
+      "id": "re24",
+      "g": 1,
+      "refs": [
+        "r-metonimia"
+      ],
+      "sentence": "Na biblioteca do paço, o padre Bartolomeu lia <b>Santo Agostinho</b> à luz de uma vela.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Personificação",
+        "Ironia",
+        "Metonímia",
+        "Hipérbato"
+      ],
+      "correct": "Metonímia",
+      "hint": "O que lia, de facto, o padre?",
+      "explain": "O nome do autor designa a obra (relação autor/obra): metonímia."
+    },
+    {
+      "id": "re25",
+      "g": 1,
+      "refs": [
+        "r-sinedoque"
+      ],
+      "sentence": "Do Tejo chegavam <b>velas</b> carregadas de madeira para Mafra.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbole",
+        "Sinédoque",
+        "Comparação",
+        "Antítese"
+      ],
+      "correct": "Sinédoque",
+      "hint": "O que chegava, de facto?",
+      "explain": "«Velas» (uma parte) designa os barcos (o todo): sinédoque."
+    },
+    {
+      "id": "re26",
+      "g": 1,
+      "refs": [
+        "r-hiperbole"
+      ],
+      "sentence": "Aquela pedra <b>pesava mais do que o mundo inteiro</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Metonímia",
+        "Lítotes",
+        "Hipérbole",
+        "Apóstrofe"
+      ],
+      "correct": "Hipérbole",
+      "hint": "É literalmente possível?",
+      "explain": "Exagero evidente, que amplia a ideia do peso e do esforço: hipérbole."
+    },
+    {
+      "id": "re27",
+      "g": 1,
+      "refs": [
+        "r-hiperbole"
+      ],
+      "sentence": "Baltasar esperou <b>mil anos</b> à porta do paço por uma esmola que nunca veio.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Sinestesia",
+        "Eufemismo",
+        "Quiasmo",
+        "Hipérbole"
+      ],
+      "correct": "Hipérbole",
+      "hint": "Lê o número à letra.",
+      "explain": "Ninguém espera mil anos: o exagero sublinha a longa espera dos soldados pela esmola. É uma hipérbole."
+    },
+    {
+      "id": "re28",
+      "g": 1,
+      "refs": [
+        "r-apostrofe"
+      ],
+      "sentence": "<b>Ó pedra de Pero Pinheiro</b>, quantos homens esmagaste no caminho!",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Antítese",
+        "Apóstrofe",
+        "Metonímia",
+        "Interrogação retórica"
+      ],
+      "correct": "Apóstrofe",
+      "hint": "A quem se dirige o enunciado?",
+      "explain": "Interpelação exclamativa de um ser inanimado (a pedra), com vocativo: apóstrofe."
+    },
+    {
+      "id": "re29",
+      "g": 1,
+      "refs": [
+        "r-interrogacao"
+      ],
+      "sentence": "<b>Quem pagará o voto do rei, senão o povo que nunca o fez?</b>",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Lítotes",
+        "Interrogação retórica",
+        "Apóstrofe",
+        "Quiasmo"
+      ],
+      "correct": "Interrogação retórica",
+      "hint": "Espera-se uma resposta?",
+      "explain": "A resposta («o povo») está na própria pergunta. Não se pede informação, afirma-se com ênfase: interrogação retórica."
+    },
+    {
+      "id": "re30",
+      "g": 1,
+      "refs": [
+        "r-ironia"
+      ],
+      "sentence": "<b>Grande sorte a destes homens</b>: trabalham de sol a sol e ainda lhes pagam com a glória de Deus.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Anáfora",
+        "Ironia",
+        "Lítotes"
+      ],
+      "correct": "Ironia",
+      "hint": "O narrador acha mesmo que é sorte?",
+      "explain": "O sentido literal (sorte) opõe-se à intenção (denunciar a exploração): ironia."
+    },
+    {
+      "id": "re31",
+      "g": 1,
+      "refs": [
+        "r-eufemismo"
+      ],
+      "sentence": "Ficou ali, na estrada de Pero Pinheiro, <b>a dormir o sono eterno</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Eufemismo",
+        "Hipérbole",
+        "Aliteração",
+        "Ironia"
+      ],
+      "correct": "Eufemismo",
+      "hint": "O que aconteceu, de facto, ao homem?",
+      "explain": "«Dormir o sono eterno» suaviza «morreu»: eufemismo."
+    },
+    {
+      "id": "re32",
+      "g": 1,
+      "refs": [
+        "r-antitese"
+      ],
+      "sentence": "<b>Na corte sobrava o ouro; nos barracões faltava o pão.</b>",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Oxímoro",
+        "Antítese",
+        "Comparação",
+        "Enumeração"
+      ],
+      "correct": "Antítese",
+      "hint": "Os opostos estão juntos ou em membros paralelos?",
+      "explain": "Corte/barracões e sobrava/faltava opõem-se em dois membros paralelos: antítese."
+    },
+    {
+      "id": "re33",
+      "g": 1,
+      "refs": [
+        "r-oximoro"
+      ],
+      "sentence": "Era <b>um silêncio ensurdecedor</b> o dos barracões depois do desastre.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Oxímoro",
+        "Aliteração",
+        "Antítese",
+        "Comparação"
+      ],
+      "correct": "Oxímoro",
+      "hint": "As duas palavras destacadas são compatíveis?",
+      "explain": "«Silêncio» e «ensurdecedor» são incompatíveis e estão juntos na mesma expressão: oxímoro."
+    },
+    {
+      "id": "re34",
+      "g": 1,
+      "refs": [
+        "r-anafora"
+      ],
+      "sentence": "<b>É o</b> sol que queima, <b>é a</b> pedra que esmaga, <b>é o</b> rei que não vê.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbato",
+        "Anáfora",
+        "Quiasmo",
+        "Aliteração"
+      ],
+      "correct": "Anáfora",
+      "hint": "Onde se repetem as palavras?",
+      "explain": "Repetição de «é» no início de cada membro da frase: anáfora, que intensifica a acusação."
+    },
+    {
+      "id": "re35",
+      "g": 1,
+      "refs": [
+        "r-enumeracao"
+      ],
+      "sentence": "Levaram para Mafra <b>cal, areia, madeira, ferro, pregos e cordas</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Antítese",
+        "Gradação",
+        "Anáfora",
+        "Enumeração"
+      ],
+      "correct": "Enumeração",
+      "hint": "Os elementos ficam cada vez mais intensos?",
+      "explain": "Lista de materiais sem progressão de intensidade: enumeração (não gradação)."
+    },
+    {
+      "id": "re36",
+      "g": 1,
+      "refs": [
+        "r-gradacao"
+      ],
+      "sentence": "Ao fim do dia, Baltasar estava <b>cansado, exausto, desfeito</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Gradação",
+        "Quiasmo",
+        "Anáfora",
+        "Antítese"
+      ],
+      "correct": "Gradação",
+      "hint": "Compara a força de cada adjetivo com a do anterior.",
+      "explain": "Cada adjetivo é mais intenso do que o anterior, até ao clímax («desfeito»): gradação ascendente."
+    },
+    {
+      "id": "re37",
+      "g": 1,
+      "refs": [
+        "r-sinestesia"
+      ],
+      "sentence": "Do auto-de-fé chegava <b>um clamor amargo, cor de cinza</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Personificação",
+        "Sinestesia",
+        "Hipérbole"
+      ],
+      "correct": "Sinestesia",
+      "hint": "A que sentidos pertencem «clamor», «amargo» e «cor»?",
+      "explain": "Junta-se audição (clamor), paladar (amargo) e visão (cor de cinza) na mesma perceção: sinestesia."
+    },
+    {
+      "id": "re38",
+      "g": 1,
+      "refs": [
+        "r-personificacao"
+      ],
+      "sentence": "Scarlatti tocava, e <b>o cravo chorava baixinho</b> na abegoaria.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Personificação",
+        "Lítotes",
+        "Hipérbato",
+        "Sinestesia"
+      ],
+      "correct": "Personificação",
+      "hint": "Quem pode chorar?",
+      "explain": "Atribui-se ao instrumento uma ação humana (chorar): personificação."
+    },
+    {
+      "id": "re39",
+      "g": 1,
+      "refs": [
+        "r-metafora"
+      ],
+      "sentence": "O convento era <b>a vaidade do rei feita pedra</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Aliteração",
+        "Comparação",
+        "Metáfora",
+        "Apóstrofe"
+      ],
+      "correct": "Metáfora",
+      "hint": "O convento é comparado com «como»?",
+      "explain": "O convento é identificado com a vaidade do rei, sem partícula comparativa: metáfora."
+    },
+    {
+      "id": "re40",
+      "g": 1,
+      "refs": [
+        "r-aliteracao"
+      ],
+      "sentence": "O vento <b>v</b>arria as <b>v</b>elas e <b>v</b>ergava os <b>v</b>imes da passarola.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Sinestesia",
+        "Ironia",
+        "Apóstrofe",
+        "Aliteração"
+      ],
+      "correct": "Aliteração",
+      "hint": "Ouve a frase em voz alta.",
+      "explain": "Repetição do som [v] no início de palavras próximas, que sugere o sopro do vento: aliteração."
+    },
+    {
+      "id": "re41",
+      "g": 1,
+      "refs": [
+        "r-hiperbato"
+      ],
+      "sentence": "<b>Ao paço foi Baltasar</b> pedir a esmola prometida.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Hipérbato",
+        "Hipérbole",
+        "Apóstrofe",
+        "Sinédoque"
+      ],
+      "correct": "Hipérbato",
+      "hint": "Põe a frase na ordem sujeito–verbo–complemento.",
+      "explain": "Na ordem habitual seria «Baltasar foi ao paço». A inversão destaca o destino: hipérbato."
+    },
+    {
+      "id": "re42",
+      "g": 1,
+      "refs": [
+        "r-litotes"
+      ],
+      "sentence": "A pedra de Pero Pinheiro <b>não era pequena</b>.",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Apóstrofe",
+        "Hipérbole",
+        "Antítese",
+        "Lítotes"
+      ],
+      "correct": "Lítotes",
+      "hint": "O que se quer realmente dizer sobre o tamanho da pedra?",
+      "explain": "Nega-se o contrário («não era pequena») para afirmar que era enorme: lítotes."
+    },
+    {
+      "id": "re43",
+      "g": 1,
+      "refs": [
+        "r-quiasmo"
+      ],
+      "sentence": "<b>Rezava o frade, o povo trabalhava.</b>",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Apóstrofe",
+        "Enumeração",
+        "Anáfora",
+        "Quiasmo"
+      ],
+      "correct": "Quiasmo",
+      "hint": "Repara na posição do verbo em cada metade.",
+      "explain": "Verbo + sujeito / sujeito + verbo: os termos cruzam-se. É um quiasmo (que aqui reforça também uma oposição)."
+    },
+    {
+      "id": "re50",
+      "g": 2,
+      "refs": [
+        "r-comparacao"
+      ],
+      "context": "Memorial do Convento, cap. XVII — excerto de uma ficha #EstudoEmCasa (DGE). Scarlatti vem a Mafra contar que o padre Bartolomeu morreu.",
+      "sentence": "«Blimunda juntou as mãos, não como se rezasse, mas <b>como quem estrangula os próprios dedos</b>»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à comparação, para sugerir que Blimunda reza pela alma do padre.",
+        "à comparação, para intensificar a angústia de Blimunda perante a notícia.",
+        "à metáfora, para caracterizar a força física de Blimunda.",
+        "à hipérbole, para ridicularizar o desespero de Blimunda."
+      ],
+      "correct": "à comparação, para intensificar a angústia de Blimunda perante a notícia.",
+      "hint": "O próprio texto nega uma das leituras.",
+      "explain": "Há «como» (comparação). A imagem violenta traduz o desespero de Blimunda ao saber da morte do padre; o texto diz «não como se rezasse»."
+    },
+    {
+      "id": "re51",
+      "g": 2,
+      "refs": [
+        "r-enumeracao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«As vendedeiras <b>gritavam</b> desbocadamente aos compradores, <b>provocavam-nos</b>, <b>sacudiam</b> os braços carregados de braceletes de ouro, <b>batiam</b> juras no peito»",
+      "ask": "A sucessão das ações destacadas contribui para",
+      "options": [
+        "realçar a tristeza silenciosa da multidão.",
+        "criticar a avareza dos compradores.",
+        "evidenciar a submissão das vendedeiras aos compradores.",
+        "sugerir a agitação e a vivacidade do mercado do peixe."
+      ],
+      "correct": "sugerir a agitação e a vivacidade do mercado do peixe.",
+      "hint": "Que ambiente criam tantos verbos de movimento e de som?",
+      "explain": "A enumeração de ações (gritar, provocar, sacudir, bater) cria um quadro de movimento e ruído: o mercado é vivo e agitado."
+    },
+    {
+      "id": "re52",
+      "g": 2,
+      "refs": [
+        "r-ironia"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«E um homem a quem falte a mão canhota <b>não tem muito de que se queixar se ainda lhe ficou a destra para pedir a quem passa</b>.»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à ironia, para elogiar a generosidade de quem dá esmola.",
+        "à hipérbole, para exagerar a gravidade do ferimento de Baltasar.",
+        "à ironia, para denunciar a miséria a que ficam votados os soldados mutilados.",
+        "à comparação, para aproximar Baltasar dos mendigos de Lisboa."
+      ],
+      "correct": "à ironia, para denunciar a miséria a que ficam votados os soldados mutilados.",
+      "hint": "A quem se dirige a crítica do narrador?",
+      "explain": "A falsa consolação (resta a mão para pedir) denuncia o abandono dos soldados que perderam o corpo na guerra: ironia com valor crítico."
+    },
+    {
+      "id": "re53",
+      "g": 2,
+      "refs": [
+        "r-personificacao"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«<b>as coisas obedecem mal quando lhes falta a carícia da pele humana</b>, cuidam que se sumiram os homens a quem se habituaram»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à ironia, para desvalorizar a ajuda de Blimunda.",
+        "à personificação, para mostrar que o gancho e o espigão são mais eficazes do que a mão.",
+        "à personificação, para sugerir a falta que a mão humana faz ao trabalho de Baltasar.",
+        "à hipérbole, para exagerar a dificuldade da construção da passarola."
+      ],
+      "correct": "à personificação, para sugerir a falta que a mão humana faz ao trabalho de Baltasar.",
+      "hint": "Lê a frase seguinte do excerto: «Por isso, Blimunda vem ajudar».",
+      "explain": "As ferramentas «obedecem mal» sem a carícia humana. A personificação mostra que o ferro não substitui a mão, e é por isso que Blimunda vem ajudar."
+    },
+    {
+      "id": "re54",
+      "g": 2,
+      "refs": [
+        "r-antitese"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«Tu és Sete-Sóis porque vês <b>às claras</b>, tu serás Sete-Luas porque vês <b>às escuras</b>»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à hipérbole, para engrandecer os poderes de Blimunda.",
+        "à antítese, para acentuar o conflito entre Baltasar e Blimunda.",
+        "à antítese, para sugerir a complementaridade entre Baltasar e Blimunda.",
+        "à ironia, para troçar das alcunhas dadas pelo povo."
+      ],
+      "correct": "à antítese, para sugerir a complementaridade entre Baltasar e Blimunda.",
+      "hint": "O Sol e a Lua opõem-se, mas um sem o outro…",
+      "explain": "Segundo os critérios do exame de 2023, as expressões sugerem que o Sol e a Lua formam um todo; a oposição exprime a complementaridade do casal."
+    },
+    {
+      "id": "re55",
+      "g": 2,
+      "refs": [
+        "r-metafora"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«Dormiram nessa noite <b>os sóis e as luas</b> abraçados, enquanto as estrelas giravam devagar no céu»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à hipérbole, para exagerar a duração da noite.",
+        "à metáfora, para sugerir a união amorosa de Baltasar e Blimunda.",
+        "à metáfora, para assinalar a passagem do tempo.",
+        "à comparação, para opor Baltasar a Blimunda."
+      ],
+      "correct": "à metáfora, para sugerir a união amorosa de Baltasar e Blimunda.",
+      "hint": "Quem são os «sóis» e as «luas»?",
+      "explain": "Os astros designam o casal (metáfora); abraçados, o Sol e a Lua formam um todo, o que traduz a união de Baltasar e Blimunda."
+    },
+    {
+      "id": "re56",
+      "g": 2,
+      "refs": [
+        "r-ironia"
+      ],
+      "context": "Memorial do Convento, cap. XVII — ficha #EstudoEmCasa (DGE). Ouvem-se ao longe os tiros de pólvora das pedreiras das obras do convento.",
+      "sentence": "«mas tristes vão os outros também, quem diria, <b>se voltam para a festa</b>.»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à antítese, para opor a música de Scarlatti ao silêncio de Mafra.",
+        "à ironia, para sugerir o sofrimento de quem trabalha nas obras do convento.",
+        "à ironia, para sugerir que o trabalho nas obras é uma diversão.",
+        "à apóstrofe, para interpelar os trabalhadores do convento."
+      ],
+      "correct": "à ironia, para sugerir o sofrimento de quem trabalha nas obras do convento.",
+      "hint": "O que é, na verdade, a «festa»?",
+      "explain": "A «festa» são os tiros de pólvora das obras. Ninguém fica triste por voltar a uma festa: a ironia revela a dureza do trabalho."
+    },
+    {
+      "id": "re57",
+      "g": 2,
+      "refs": [
+        "r-comparacao"
+      ],
+      "context": "Memorial do Convento, cap. XVII — excerto de uma ficha #EstudoEmCasa (DGE). Scarlatti vem a Mafra contar que o padre Bartolomeu morreu.",
+      "sentence": "«Numa volta do caminho, fora da vila, esperavam-no Blimunda e Baltasar […]. <b>Aproximaram-se da sege como quem ia pedir uma esmola</b>»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à ironia, para criticar a avareza de Scarlatti.",
+        "à hipérbole, para exagerar a pobreza de Baltasar.",
+        "à comparação, para sugerir a humildade do casal perante o músico.",
+        "à comparação, para revelar que o casal vivia da mendicidade."
+      ],
+      "correct": "à comparação, para sugerir a humildade do casal perante o músico.",
+      "hint": "O casal vai mesmo pedir esmola?",
+      "explain": "«Como quem» introduz a comparação: o casal aproxima-se com a timidez de quem pede, o que mostra a sua humildade perante Scarlatti (que, logo a seguir, lhes estende as mãos)."
+    },
+    {
+      "id": "re58",
+      "g": 2,
+      "refs": [
+        "r-litotes"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2023, 1.ª fase). Baltasar trabalha na passarola com o gancho e o espigão.",
+      "sentence": "«Nem sempre o trabalho corre bem. <b>Não é verdade que a mão esquerda não faça falta.</b>»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à ironia, para desvalorizar o ferimento de Baltasar.",
+        "à antítese, para opor a mão esquerda à direita.",
+        "à lítotes, para sugerir que a mão esquerda é dispensável.",
+        "à lítotes, para afirmar, de forma enfática, que a mão esquerda faz falta."
+      ],
+      "correct": "à lítotes, para afirmar, de forma enfática, que a mão esquerda faz falta.",
+      "hint": "Duas negações equivalem a uma afirmação.",
+      "explain": "Nega-se o contrário do que se quer dizer: a forma atenuada reforça a ideia de que a mão faz falta (lítotes)."
+    },
+    {
+      "id": "re59",
+      "g": 2,
+      "refs": [
+        "r-antitese"
+      ],
+      "context": "Memorial do Convento — excerto do Exame Nacional 639 (2026, 1.ª fase). Baltasar, acabado de chegar a Lisboa sem a mão esquerda, decide o que fazer.",
+      "sentence": "«Mas, no meio da <b>multidão suja</b>, eram <b>miraculosamente asseadas</b>»",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à ironia, para elogiar a limpeza de Lisboa.",
+        "à enumeração, para descrever a multidão do mercado.",
+        "à antítese, para criticar a falta de higiene das vendedeiras.",
+        "à antítese, para realçar o asseio das vendedeiras."
+      ],
+      "correct": "à antítese, para realçar o asseio das vendedeiras.",
+      "hint": "Quem é suja e quem é asseada?",
+      "explain": "A oposição entre a multidão suja e as vendedeiras asseadas faz sobressair o asseio delas (antítese)."
+    },
+    {
+      "id": "re60",
+      "g": 2,
+      "refs": [
+        "r-anafora"
+      ],
+      "sentence": "<b>Seiscentos homens</b> puxavam, <b>seiscentos homens</b> gemiam, <b>seiscentos homens</b> não sabiam para quê.",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à gradação, para diminuir a importância do trabalho.",
+        "à anáfora, para individualizar cada um dos trabalhadores.",
+        "à anáfora, para realçar o esforço coletivo de uma multidão anónima.",
+        "à apóstrofe, para interpelar os trabalhadores."
+      ],
+      "correct": "à anáfora, para realçar o esforço coletivo de uma multidão anónima.",
+      "hint": "A repetição destaca indivíduos ou o grupo?",
+      "explain": "A repetição de «seiscentos homens» no início de cada membro insiste no número, não nos nomes: anáfora, que realça a massa anónima e o seu esforço."
+    },
+    {
+      "id": "re61",
+      "g": 2,
+      "refs": [
+        "r-gradacao"
+      ],
+      "sentence": "Era <b>um descontentamento</b>, depois <b>uma revolta</b>, por fim <b>uma fúria</b> que nenhum feitor conseguia calar.",
+      "ask": "Na expressão destacada, evidencia-se o recurso",
+      "options": [
+        "à enumeração, para nomear os feitores das obras.",
+        "à gradação, para traduzir o crescendo da indignação dos trabalhadores.",
+        "à gradação, para sugerir que a revolta foi perdendo força.",
+        "à antítese, para opor os feitores aos trabalhadores."
+      ],
+      "correct": "à gradação, para traduzir o crescendo da indignação dos trabalhadores.",
+      "hint": "A intensidade sobe ou desce?",
+      "explain": "Cada termo é mais forte do que o anterior, até ao clímax («fúria»): gradação ascendente."
+    },
+    {
+      "id": "re70",
+      "g": 3,
+      "refs": [
+        "r-metafora",
+        "r-comparacao"
+      ],
+      "sentence": "1. «A passarola era uma ave de ferro.»<br>2. «A passarola subiu como uma ave assustada.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "Ambas: metáfora.",
+        "1: metáfora; 2: comparação.",
+        "1: comparação; 2: metáfora.",
+        "Ambas: personificação."
+      ],
+      "correct": "1: metáfora; 2: comparação.",
+      "hint": "Procura a partícula comparativa.",
+      "explain": "Em 1 a passarola é uma ave, sem partícula: metáfora. Em 2 há «como»: comparação."
+    },
+    {
+      "id": "re71",
+      "g": 3,
+      "refs": [
+        "r-antitese",
+        "r-oximoro"
+      ],
+      "sentence": "1. «Baltasar sorria por fora e chorava por dentro.»<br>2. «Era uma alegria triste a daquela despedida.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "Ambas: paradoxo.",
+        "1: antítese; 2: oxímoro.",
+        "Ambas: antítese.",
+        "1: oxímoro; 2: antítese."
+      ],
+      "correct": "1: antítese; 2: oxímoro.",
+      "hint": "Onde estão os opostos: em membros diferentes ou na mesma expressão?",
+      "explain": "Em 1 os opostos estão em membros paralelos (antítese). Em 2, «alegria triste» junta palavras incompatíveis numa só expressão (oxímoro)."
+    },
+    {
+      "id": "re72",
+      "g": 3,
+      "refs": [
+        "r-metonimia",
+        "r-sinedoque"
+      ],
+      "sentence": "1. «Baltasar bebeu dois copos e foi dormir.»<br>2. «Faltavam mãos para tanta obra.»",
+      "ask": "Que relação está na base de cada uma das expressões?",
+      "options": [
+        "Em ambas, uma relação de semelhança.",
+        "1: o autor designa a obra; 2: o lugar designa os habitantes.",
+        "1: a parte designa o todo; 2: o recipiente designa o conteúdo.",
+        "1: o recipiente designa o conteúdo; 2: a parte designa o todo."
+      ],
+      "correct": "1: o recipiente designa o conteúdo; 2: a parte designa o todo.",
+      "hint": "O que bebeu Baltasar? Quem faltava?",
+      "explain": "«Copos» designa o vinho (continente/conteúdo: metonímia). «Mãos» designa os trabalhadores (parte/todo: sinédoque). Nenhuma assenta em semelhança, o que as distingue da metáfora."
+    },
+    {
+      "id": "re73",
+      "g": 3,
+      "refs": [
+        "r-hiperbole",
+        "r-hiperbato"
+      ],
+      "sentence": "1. «Chorou um mar de lágrimas à porta do convento.»<br>2. «Ao convento chegou, enfim, a pedra.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "Ambas: hipérbole.",
+        "1: hipérbato; 2: hipérbole.",
+        "1: hipérbole; 2: hipérbato.",
+        "Ambas: hipérbato."
+      ],
+      "correct": "1: hipérbole; 2: hipérbato.",
+      "hint": "Uma exagera; a outra altera a ordem das palavras.",
+      "explain": "«Um mar de lágrimas» é um exagero (hipérbole). Em 2, o sujeito («a pedra») passa para o fim da frase (hipérbato)."
+    },
+    {
+      "id": "re74",
+      "g": 3,
+      "refs": [
+        "r-anafora",
+        "r-enumeracao"
+      ],
+      "sentence": "1. «Era a fome, era o frio, era o medo.»<br>2. «Na estrada iam bois, carros, homens e cordas.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "Só a segunda acumula elementos.",
+        "Ambas acumulam elementos, mas só a primeira repete a mesma palavra no início de cada membro.",
+        "Nenhuma é uma enumeração.",
+        "A primeira é uma gradação; a segunda, uma anáfora."
+      ],
+      "correct": "Ambas acumulam elementos, mas só a primeira repete a mesma palavra no início de cada membro.",
+      "hint": "A primeira também é uma lista… mas tem algo mais.",
+      "explain": "As duas enumeram. A primeira tem também anáfora (repetição de «era» no início de cada membro)."
+    },
+    {
+      "id": "re75",
+      "g": 3,
+      "refs": [
+        "r-personificacao",
+        "r-apostrofe"
+      ],
+      "sentence": "1. «A serra guardava, em silêncio, o segredo da passarola.»<br>2. «Ó Mafra, que fizeram de ti!»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "1: personificação; 2: apóstrofe.",
+        "1: sinestesia; 2: interrogação retórica.",
+        "Ambas: apóstrofe.",
+        "1: apóstrofe; 2: personificação."
+      ],
+      "correct": "1: personificação; 2: apóstrofe.",
+      "hint": "Numa delas, alguém é interpelado diretamente.",
+      "explain": "Em 1 a serra «guarda um segredo» (ação humana atribuída a algo inanimado). Em 2 interpela-se a vila com «Ó Mafra» (apóstrofe)."
+    },
+    {
+      "id": "re76",
+      "g": 3,
+      "refs": [
+        "r-ironia",
+        "r-litotes"
+      ],
+      "sentence": "1. «O caminho até Mafra não foi nada fácil.»<br>2. «Belo pagamento: um caldo ralo por um dia inteiro a puxar a pedra.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "1: eufemismo; 2: hipérbole.",
+        "1: lítotes; 2: ironia.",
+        "Ambas: ironia.",
+        "1: ironia; 2: lítotes."
+      ],
+      "correct": "1: lítotes; 2: ironia.",
+      "hint": "Em qual o sentido literal é o contrário da intenção?",
+      "explain": "Em 1 nega-se o contrário («não foi fácil» = foi muito difícil): lítotes. Em 2, «belo pagamento» quer dizer o oposto: ironia."
+    },
+    {
+      "id": "re77",
+      "g": 3,
+      "refs": [
+        "r-metafora",
+        "r-sinestesia"
+      ],
+      "sentence": "1. «A música de Scarlatti era um rio.»<br>2. «A música de Scarlatti tinha um som macio.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "A primeira junta sensações de sentidos diferentes; a segunda associa a música a outra realidade.",
+        "Ambas juntam sensações de sentidos diferentes.",
+        "Ambas são comparações.",
+        "A primeira associa a música a outra realidade; a segunda junta sensações de sentidos diferentes."
+      ],
+      "correct": "A primeira associa a música a outra realidade; a segunda junta sensações de sentidos diferentes.",
+      "hint": "«Macio» pertence a que sentido?",
+      "explain": "Em 1, a música é identificada com um rio (metáfora). Em 2, um som (audição) é «macio» (tato): sinestesia, que o DT considera um tipo de metáfora."
+    },
+    {
+      "id": "re78",
+      "g": 3,
+      "refs": [
+        "r-eufemismo",
+        "r-hiperbole"
+      ],
+      "sentence": "1. «O velho pedreiro foi chamado a Deus.»<br>2. «Trabalharam uma eternidade naquela parede.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "1: eufemismo; 2: hipérbole.",
+        "1: ironia; 2: lítotes.",
+        "Ambas: eufemismo.",
+        "1: hipérbole; 2: eufemismo."
+      ],
+      "correct": "1: eufemismo; 2: hipérbole.",
+      "hint": "Uma suaviza; a outra amplia.",
+      "explain": "«Foi chamado a Deus» suaviza «morreu» (eufemismo). «Uma eternidade» exagera a duração (hipérbole)."
+    },
+    {
+      "id": "re79",
+      "g": 3,
+      "refs": [
+        "r-quiasmo",
+        "r-anafora"
+      ],
+      "sentence": "1. «Partem os homens, as mulheres ficam.»<br>2. «Partem os homens, partem os bois, parte a pedra.»",
+      "ask": "O que distingue os recursos das duas frases?",
+      "options": [
+        "Ambas: anáfora.",
+        "Ambas: quiasmo.",
+        "1: anáfora; 2: quiasmo.",
+        "1: quiasmo; 2: anáfora."
+      ],
+      "correct": "1: quiasmo; 2: anáfora.",
+      "hint": "Em qual a ordem verbo/sujeito se inverte?",
+      "explain": "Em 1, verbo + sujeito / sujeito + verbo (quiasmo). Em 2, o verbo «partir» repete-se no início de cada membro (anáfora)."
+    },
+    {
+      "id": "re90",
+      "g": 4,
+      "refs": [
+        "r-metafora"
+      ],
+      "context": "Exame Nacional 639, 2022, 2.ª fase, Grupo II, item 4 — texto de Carlo Rovelli sobre o relativismo cultural.",
+      "sentence": "«Se a própria ciência não consegue dar-nos certezas, seríamos completamente obtusos se tomássemos por <b>ouro puro</b> aquilo que somos os únicos a acreditar ser verdadeiro.»",
+      "ask": "No contexto em que ocorre, a expressão «ouro puro» constitui",
+      "options": [
+        "uma anástrofe associada à ideia de verdade absoluta.",
+        "uma metáfora associada à ideia de verdade absoluta.",
+        "uma metonímia associada à ideia de relativização da verdade.",
+        "uma sinédoque associada à ideia de relativização da verdade."
+      ],
+      "correct": "uma metáfora associada à ideia de verdade absoluta.",
+      "hint": "O ouro puro é aquilo que não tem mistura.",
+      "explain": "Chave oficial (B): metáfora. Aquilo em que acreditamos é tomado por «ouro puro», isto é, verdade sem mistura, absoluta."
+    },
+    {
+      "id": "re91",
+      "g": 4,
+      "refs": [
+        "r-metafora",
+        "r-hiperbole"
+      ],
+      "context": "Exame Nacional 639, 2023, 1.ª fase, Grupo II, item 4 — texto de David Sobral sobre o céu estrelado.",
+      "sentence": "«Olhar o céu numa noite escura […] revela um <b>manto escuro</b> densamente estrelado» … «é hoje praticamente impossível vermos a <b>nossa própria casa celeste</b>, a Via Láctea.»",
+      "ask": "A fim de pôr em destaque a intrínseca e inquebrável relação do homem com o Universo, o autor recorre a",
+      "options": [
+        "uma metáfora, presente em «manto escuro».",
+        "uma metáfora, presente em «nossa própria casa celeste».",
+        "uma hipérbole, presente em «manto escuro».",
+        "uma hipérbole, presente em «nossa própria casa celeste»."
+      ],
+      "correct": "uma metáfora, presente em «nossa própria casa celeste».",
+      "hint": "Qual das duas expressões fala da relação do homem com o Universo?",
+      "explain": "Chave oficial (B). Chamar «casa» à Via Láctea faz do Universo o lugar a que pertencemos. «Manto escuro» também é metáfora, mas não realça essa relação."
+    },
+    {
+      "id": "re92",
+      "g": 4,
+      "refs": [
+        "r-comparacao",
+        "r-metafora"
+      ],
+      "context": "Exame Nacional 639, 2024, 1.ª fase, Grupo II, item 4 — texto de Roger Scruton sobre a beleza.",
+      "sentence": "«Ela fala-nos diretamente, <b>qual voz de um amigo íntimo</b>.» … «se o juízo acerca da sua beleza é destituído de <b>alicerces racionais</b>?»",
+      "ask": "Nas expressões destacadas está presente",
+      "options": [
+        "uma metonímia, no primeiro caso, e uma comparação, no segundo caso.",
+        "uma comparação, no primeiro caso, e uma metonímia, no segundo caso.",
+        "uma comparação, no primeiro caso, e uma metáfora, no segundo caso.",
+        "uma metonímia, no primeiro caso, e uma hipérbole, no segundo caso."
+      ],
+      "correct": "uma comparação, no primeiro caso, e uma metáfora, no segundo caso.",
+      "hint": "«Qual» pode funcionar como «como».",
+      "explain": "Chave oficial: «qual» (= como) introduz uma comparação; «alicerces» designa, sem partícula, os fundamentos do juízo: metáfora."
+    },
+    {
+      "id": "re93",
+      "g": 4,
+      "refs": [
+        "r-sinestesia"
+      ],
+      "context": "Exame Nacional 639, 2026, 1.ª fase, Grupo II, item 2 — texto sobre o som das cidades.",
+      "sentence": "«Existe um tipo de música cujos instrumentos não são nem piano, nem violino, nem guitarra, mas uma orquestra composta por edifícios, ruas, praças, fontanários e aves. A <b>paisagem sonora</b> característica de cada cidade ou bairro.»",
+      "ask": "Na expressão «paisagem sonora», evidencia-se o recurso",
+      "options": [
+        "à metonímia, para aproximar, sensorialmente, as imagens e os sons percecionados na cidade.",
+        "à aliteração, para sugerir a combinação harmoniosa de sons, próximos e longínquos, ouvidos na cidade.",
+        "à sinestesia, para descrever a simultaneidade de experiências sensoriais propiciadas pela cidade.",
+        "à hipérbole, para enfatizar o excesso de ruídos a que os transeuntes são expostos na cidade."
+      ],
+      "correct": "à sinestesia, para descrever a simultaneidade de experiências sensoriais propiciadas pela cidade.",
+      "hint": "«Paisagem» e «sonora» pertencem a sentidos diferentes.",
+      "explain": "Chave oficial: sinestesia. «Paisagem» (visão) junta-se a «sonora» (audição) numa só perceção da cidade."
+    },
+    {
+      "id": "re94",
+      "g": 4,
+      "refs": [
+        "r-interrogacao"
+      ],
+      "context": "Exame Nacional 639, 2024, 1.ª fase, Grupo II, item 2 — texto de Roger Scruton sobre a beleza.",
+      "sentence": "«<b>Como é possível dizer, por exemplo, que um certo tipo de música é superior ou inferior a outro, se os juízos comparativos refletem apenas o gosto daquele que os faz?</b>»",
+      "ask": "As interrogações utilizadas, no segundo e no terceiro parágrafos, constituem uma estratégia argumentativa que visa",
+      "options": [
+        "suscitar a reflexão sobre o tema abordado.",
+        "exprimir as dúvidas do autor do texto.",
+        "pôr em causa o conceito de beleza.",
+        "embelezar estilisticamente o discurso."
+      ],
+      "correct": "suscitar a reflexão sobre o tema abordado.",
+      "hint": "O autor espera que o leitor lhe responda?",
+      "explain": "Chave oficial: são interrogações retóricas, que levam o leitor a pensar no problema e não exprimem dúvidas reais do autor."
+    },
+    {
+      "id": "re95",
+      "g": 4,
+      "refs": [
+        "r-apostrofe",
+        "r-metafora",
+        "r-antitese"
+      ],
+      "context": "Exame Nacional 639, 2023, 1.ª fase, Grupo I, item 5 — soneto de Luís de Camões.",
+      "sentence": "Quem vê, Senhora, claro e manifesto / o lindo ser de vossos olhos belos, / se não perder a vista só em vê-los, / já não paga o que deve a vosso gesto.<br>Este me parecia preço honesto; / mas eu, por de vantagem merecê-los, / dei mais a vida e alma por querê-los, / donde já me não fica mais de resto.<br>Assi que a vida e alma e esperança / e tudo quanto tenho, tudo é vosso, / e o proveito disso eu só o levo.<br>Porque é tamanha bem-aventurança / o dar-vos quanto tenho e quanto posso / que, quanto mais vos pago, mais vos devo.",
+      "ask": "Identifique as duas afirmações falsas sobre o soneto.",
+      "options": [
+        "O sujeito poético dirige-se à Senhora através de uma apóstrofe.",
+        "A expressão «perder a vista» (verso 3) é usada com sentido metafórico.",
+        "O sujeito poético arrepende-se de desejar algo cujo preço elevado o impede de saldar a dívida.",
+        "O poema ilustra o estilo engenhoso do poeta, nomeadamente no último terceto, quando recorre à antítese e ao paralelismo alcançado através do jogo de palavras.",
+        "Entre a Senhora e o sujeito poético existe uma relação de igualdade."
+      ],
+      "correct": [
+        "O sujeito poético arrepende-se de desejar algo cujo preço elevado o impede de saldar a dívida.",
+        "Entre a Senhora e o sujeito poético existe uma relação de igualdade."
+      ],
+      "multi": true,
+      "hint": "Lê o último terceto: o sujeito poético lamenta pagar?",
+      "explain": "Chave oficial: são falsas a 3 e a 5 (C e E na prova). O sujeito poético não se arrepende (dar tudo é «tamanha bem-aventurança») e a relação é de vassalagem, não de igualdade. A apóstrofe («Senhora»), a metáfora e a antítese («pago»/«devo») estão presentes."
+    },
+    {
+      "id": "re96",
+      "g": 4,
+      "refs": [
+        "r-comparacao"
+      ],
+      "context": "Cesário Verde, «O Sentimento dum Ocidental» — Exame Nacional 639 (2026, 1.ª fase). Recurso aceite nos critérios de classificação do item 5.",
+      "sentence": "«Vêm sacudindo as ancas opulentas! / <b>Seus troncos varonis recordam-me pilastras</b>»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Comparação",
+        "Antítese",
+        "Ironia",
+        "Apóstrofe"
+      ],
+      "correct": "Comparação",
+      "hint": "O verbo «recordar» aproxima dois termos que estão ambos no verso.",
+      "explain": "Os critérios aceitam a comparação: troncos das varinas (comparado) e pilastras (comparante) estão ambos no texto, ligados por «recordam-me». Traduz o vigor físico das varinas."
+    },
+    {
+      "id": "re97",
+      "g": 4,
+      "refs": [
+        "r-metafora"
+      ],
+      "context": "Cesário Verde, «O Sentimento dum Ocidental» — Exame Nacional 639 (2026, 1.ª fase). Recurso aceite nos critérios de classificação do item 5.",
+      "sentence": "«E algumas, à cabeça, embalam nas canastras / Os filhos que depois <b>naufragam nas tormentas</b>.»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Quiasmo",
+        "Comparação",
+        "Metáfora",
+        "Apóstrofe"
+      ],
+      "correct": "Metáfora",
+      "hint": "O verbo «naufragar» é usado à letra?",
+      "explain": "Os critérios leem aqui uma metáfora, que sugere o destino cruel que condena os filhos das varinas desde a nascença."
+    },
+    {
+      "id": "re98",
+      "g": 4,
+      "refs": [
+        "r-metafora"
+      ],
+      "context": "Saramago, O Ano da Morte de Ricardo Reis — excerto do Exame Nacional 639 (2023, 1.ª fase). Ricardo Reis observa Marcenda à mesa.",
+      "sentence": "«agora agarra a esquerda e vai pousá-la sobre a mesa, com muito cuidado, <b>cristal fragilíssimo</b>, e ali a deixa ficar, ao lado do prato»",
+      "ask": "Que recurso expressivo está presente no segmento destacado?",
+      "options": [
+        "Anáfora",
+        "Ironia",
+        "Antítese",
+        "Metáfora"
+      ],
+      "correct": "Metáfora",
+      "hint": "A mão é comparada com «como»?",
+      "explain": "A mão de Marcenda é designada como «cristal fragilíssimo», sem partícula comparativa: metáfora, que sugere a sua fragilidade e o cuidado com que é tratada."
+    }
+  ]
+}

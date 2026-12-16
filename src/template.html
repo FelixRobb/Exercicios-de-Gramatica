@@ -364,7 +364,9 @@ try {
           <li>Orações adverbiais: a função sintática segue os exemplos do DT (modificador do grupo verbal ou da frase). Nas comparativas e consecutivas, as explicações descrevem o valor semântico sem atribuir uma função expressa.</li>
           <li>Enquadramento: <a href="https://iave.pt/wp-content/uploads/2025/11/IP-EX-Port639-2026.pdf" target="_blank" rel="noopener">Informação-Prova de Português 639 (IAVE, 2026)</a>.</li>
           <li>Formato dos exercícios inspirado em materiais de editoras e em provas oficiais: Porto Editora (<i>Letras em Dia 11</i>), Texto Editores (<i>Mensagens 11</i>), Leya (<i>Entre Nós e as Palavras 10</i>) e exames nacionais de Português 639 do IAVE. Os exemplos de evolução fonética seguem o DT, as soluções publicadas por essas editoras e o <a href="https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/sobre-transformacoes-foneticas/28456" target="_blank" rel="noopener">Ciberdúvidas</a>.</li>
-          <li>As frases são originais, situadas no universo de <i>Memorial do Convento</i>; não são transcrições do romance.</li>
+          <li>Recursos expressivos: definições do DT (a interrogação retórica não tem entrada no DT; usa-se a definição escolar). Os recursos indicados para <i>Memorial do Convento</i> seguem o <a href="https://www.dge.mec.pt/sites/default/files/Secundario/Documentos/Documentos_Disciplinas_novo/programa_metas_curriculares_portugues_secundario.pdf" target="_blank" rel="noopener">Programa e Metas Curriculares (12.º ano)</a>.</li>
+          <li>Transcrições textuais: os excertos de <i>Memorial do Convento</i> com a fonte indicada no exercício vêm dos exames nacionais 639 de <a href="https://iave.pt/wp-content/uploads/2023/06/EX-Port639-F1-2023-V2.pdf" target="_blank" rel="noopener">2023 (1.ª fase)</a> e de <a href="https://iave.pt/wp-content/uploads/2026/06/EX-Port639-F1-2026-V2_net.pdf" target="_blank" rel="noopener">2026 (1.ª fase)</a>. Os do cap. XVII vêm de uma <a href="https://estudoemcasaapoia.dge.mec.pt/sites/default/files/inline-files/56_Portugu%C3%AAs_12.%C2%BA_ano_Memorial%20do%20Convento%2C%20de%20Jos%C3%A9%20Saramago.%20Descida%20da%20passarola%20e%20a%20constru%C3%A7%C3%A3o%20do%20convento.pdf" target="_blank" rel="noopener">ficha #EstudoEmCasa da DGE</a>. O grupo «Itens de exames nacionais» reproduz itens de 2022 (2.ª fase), 2023, 2024 e 2026 (1.ª fase), com as chaves e os critérios oficiais.</li>
+          <li>As restantes frases são originais, situadas no universo de <i>Memorial do Convento</i>; não são transcrições do romance.</li>
           <li>O progresso fica guardado neste navegador.</li>
         </ul>
       </details>
@@ -656,7 +658,8 @@ function renderCard() {
       (hintOpen ? "<p>" + esc(q.hint) + "</p>" : "") + "</div>";
   } else {
     const ok = isRight(t, i);
-    const right = q.multi ? q.correct.join(", ") : q.correct;
+    const rights = [].concat(q.correct);
+    const right = rights.map((c) => c.replace(/\.$/, "")).join(rights.some((c) => /[,.]/.test(c)) ? "; " : ", ");
     h += '<div class="feedback ' + (ok ? "good" : "bad") + '"><span class="verdict">' + (ok ? "Certo." : "Errado.") + "</span> " +
       (ok ? "" : "Resposta certa: <b>" + esc(right) + "</b>.") +
       "<p>" + esc(q.explain) + "</p>" +
