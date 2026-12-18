@@ -239,23 +239,49 @@ try {
     padding: 3px 11px; font-size: .8rem; color: var(--accent); white-space: nowrap;
   }
   .practice:hover { border-color: var(--accent-line); background: var(--accent-bg); }
-  .sec-body { display: grid; grid-template-columns: minmax(200px, 5fr) minmax(0, 7fr); gap: 8px 28px; align-items: start; }
-  .ex-box { background: var(--ex-bg); border-radius: 8px; padding: 10px 14px; }
-  .ex { font-size: 1.05rem; line-height: 1.45; margin: 0; }
-  .ex + .ex { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--ex-line); }
-  .note { margin: 0 0 6px; font-size: .84rem; color: var(--muted); }
-  .exp { margin: 0; font-size: .95rem; line-height: 1.55; }
-  .tip { margin: 10px 0 0; font-size: .86rem; color: var(--muted); line-height: 1.5; }
-  .quote { margin-top: 10px; }
-  .quote summary { font-size: .8rem; color: var(--faint); width: fit-content; }
-  .quote summary:hover { color: var(--muted); }
-  .quote[open] summary { margin-bottom: 8px; }
-  .def + .def { margin-top: 10px; }
+  .kicker {
+    font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--faint); margin: 16px 0 6px;
+  }
+  .note { margin: 0 0 4px; font-size: .84rem; color: var(--muted); max-width: 75ch; }
+  .def { margin-top: 14px; }
+  .def + .def { margin-top: 12px; }
+  .def-label {
+    margin: 0 0 4px; font-size: .72rem; font-weight: 600; letter-spacing: .04em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .def-label.escolar { color: var(--muted); }
   .def blockquote {
     margin: 0; padding: 0 0 0 12px; border-left: 2px solid var(--quote-line);
-    font-size: .84rem; line-height: 1.5; color: var(--muted);
+    font-size: .84rem; line-height: 1.5; color: var(--muted); max-width: 75ch;
   }
   .def cite { display: block; font-style: normal; font-size: .75rem; color: var(--faint); margin: 3px 0 0 14px; }
+  .exp { margin: 0; font-size: .95rem; line-height: 1.55; max-width: 75ch; }
+  .examples { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; counter-reset: ex; }
+  .examples li {
+    list-style: none; position: relative; background: var(--ex-bg); border-radius: 8px;
+    padding: 10px 14px 10px 42px; counter-increment: ex;
+  }
+  .examples li::before {
+    content: counter(ex); position: absolute; left: 12px; top: 12px;
+    min-width: 1.35em; height: 1.35em; padding: 0 4px; border-radius: 999px;
+    background: var(--paper); color: var(--accent); font-size: .75rem; font-weight: 600;
+    display: flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums;
+  }
+  .ex-tag {
+    margin: 0 0 2px; font-size: .72rem; font-weight: 600; letter-spacing: .04em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .ex { font-size: 1.05rem; line-height: 1.45; margin: 0; }
+  .ex-why { margin: 6px 0 0; font-size: .88rem; line-height: 1.5; color: var(--muted); max-width: 75ch; }
+  .tips {
+    margin-top: 14px; background: var(--accent-bg); border: 1px solid var(--accent-line);
+    border-radius: 8px; padding: 10px 14px 12px; max-width: 75ch;
+  }
+  .tips .kicker { margin: 0 0 6px; color: var(--accent); }
+  .tips ul { margin: 0; padding-left: 1.15em; }
+  .tips li { margin: 0; font-size: .9rem; line-height: 1.45; }
+  .tips li + li { margin-top: 6px; }
   .sc { font-variant: small-caps; letter-spacing: .02em; }
 
   /* Painel lateral */
@@ -272,10 +298,12 @@ try {
   .close { background: none; border: 0; font-size: 1.3rem; line-height: 1; color: var(--muted); padding: 2px 6px; border-radius: 6px; }
   .close:hover { background: var(--hover); color: var(--ink); }
   #panel .sec { padding: 13px 14px 11px; }
-  #panel .sec-body { grid-template-columns: 1fr; gap: 8px; }
   #panel .sec h3 { font-size: .98rem; }
   #panel .ex { font-size: .98rem; }
-  #panel .exp { font-size: .9rem; }
+  #panel .exp, #panel .ex-why { font-size: .86rem; }
+  #panel .examples li { padding: 8px 12px 8px 38px; }
+  #panel .tips, #panel .exp, #panel .ex-why, #panel .def blockquote, #panel .note { max-width: none; }
+  #panel .tips li { font-size: .84rem; }
   #panel .mat-intro { font-size: .88rem; margin: 4px 0 12px; }
   #panel .sec-head { margin-top: 16px; }
   #panel .panel-head + .mat-intro + .sec-head, #panel .mat-intro + .sec-head { margin-top: 2px; }
@@ -305,7 +333,7 @@ try {
     nav { position: static; max-height: none; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
     .card { padding: 20px 18px; }
     .sec { padding: 14px 14px 12px; }
-    .sec-body { grid-template-columns: 1fr; gap: 8px; }
+    .examples li { padding: 10px 12px 10px 40px; }
     .sentence { font-size: 1.12rem; }
     .keys { display: none; }
   }
@@ -358,7 +386,7 @@ try {
       <details class="notes">
         <summary>Notas e fontes</summary>
         <ul>
-          <li>Definições citadas do <a href="https://area.dge.mec.pt/gramatica/DT_2008.pdf" target="_blank" rel="noopener">Dicionário Terminológico (DGE, 2008)</a>, com a grafia original (anterior ao Acordo Ortográfico), e do <a href="https://www.dge.mec.pt/sites/default/files/Formacao/es_gramatica.pdf" target="_blank" rel="noopener">Programa e Metas Curriculares de Português do Ensino Secundário</a> (gramática, 10.º–12.º anos).</li>
+          <li>Em cada ponto: a definição oficial (ou a definição escolar, quando o DT não tem entrada), o modo de reconhecer o fenómeno, vários exemplos e dicas. Definições citadas do <a href="https://area.dge.mec.pt/gramatica/DT_2008.pdf" target="_blank" rel="noopener">Dicionário Terminológico (DGE, 2008)</a>, com a grafia original (anterior ao Acordo Ortográfico), e do <a href="https://www.dge.mec.pt/sites/default/files/Formacao/es_gramatica.pdf" target="_blank" rel="noopener">Programa e Metas Curriculares de Português do Ensino Secundário</a> (gramática, 10.º–12.º anos).</li>
           <li>Sonorização, palatalização, vocalização e sinérese constam do Programa do 11.º ano, mas não têm entrada no DT; nesses casos, a matéria indica-o e apresenta a definição habitual nas gramáticas escolares. Nos exercícios, estes processos nunca aparecem como opção ao lado de «assimilação».</li>
           <li>Atos ilocutórios: taxinomia de Searle, tal como apresentada no DT (entrada «Acto ilocutório»). Os atos indiretos exigem interpretação do contexto.</li>
           <li>Orações adverbiais: a função sintática segue os exemplos do DT (modificador do grupo verbal ou da frase). Nas comparativas e consecutivas, as explicações descrevem o valor semântico sem atribuir uma função expressa.</li>
@@ -689,19 +717,35 @@ function practiceCount(topicId, secId) {
   return t ? refIdx(t, secId).length : 0;
 }
 
+function defKind(src) {
+  return /escolar|sem entrada|habitual/i.test(src) ? "Definição escolar" : "Definição oficial";
+}
+
 function sectionHTML(s, topicId, prefix) {
   const n = practiceCount(topicId, s.id);
-  const sources = [...new Set(s.def.map((d) => d.src.split(",")[0]))];
   let h = '<article class="sec" id="' + prefix + s.id + '"><div class="sec-top"><h3>' + esc(s.t) + "</h3>";
   if (n) h += '<button class="practice" data-practice="' + s.id + '">Praticar · ' + n + "</button>";
-  h += '</div><div class="sec-body"><div class="ex-box">' +
-    s.ex.split(" · ").map((p) => '<p class="ex">' + p + "</p>").join("") + "</div><div>";
+  h += "</div>";
   if (s.note) h += '<p class="note">' + esc(s.note) + "</p>";
-  h += '<p class="exp">' + s.exp + "</p>";
-  if (s.tip) h += '<p class="tip">' + s.tip + "</p>";
-  h += '</div></div><details class="quote"><summary>' + (s.def.length > 1 ? "Definições" : "Definição") + " · " + esc(sources.join(", ")) + "</summary>";
-  for (const d of s.def) h += '<div class="def"><blockquote>' + esc(d.txt) + "</blockquote><cite>" + esc(d.src) + "</cite></div>";
-  return h + "</details></article>";
+  h += '<p class="kicker">Como se reconhece</p><p class="exp">' + s.exp + "</p>";
+  h += '<p class="kicker">Exemplos</p><ol class="examples">';
+  for (const item of s.examples) {
+    h += "<li>" + (item.tag ? '<p class="ex-tag">' + esc(item.tag) + "</p>" : "") +
+      '<p class="ex">' + item.ex + "</p>" +
+      (item.why ? '<p class="ex-why">' + item.why + "</p>" : "") + "</li>";
+  }
+  h += "</ol>";
+  if (s.tips && s.tips.length) {
+    h += '<div class="tips"><p class="kicker">Dicas</p><ul>';
+    for (const tip of s.tips) h += "<li>" + tip + "</li>";
+    h += "</ul></div>";
+  }
+  for (const d of s.def) {
+    const escolar = defKind(d.src) !== "Definição oficial";
+    h += '<div class="def"><p class="def-label' + (escolar ? " escolar" : "") + '">' + defKind(d.src) + "</p>" +
+      "<blockquote>" + esc(d.txt) + "</blockquote><cite>" + esc(d.src) + "</cite></div>";
+  }
+  return h + "</article>";
 }
 
 function materiaHTML(m, prefix) {
